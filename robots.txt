@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theeventhorizon.news/sitemap.xml

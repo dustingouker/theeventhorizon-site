@@ -1,0 +1,702 @@
+{
+ "updated": "2026-12-16",
+ "bills": [
+  {
+   "j": "US",
+   "n": "S. 4160",
+   "t": "Prediction Markets Are Gambling Act",
+   "s": "Bars CFTC-registered exchanges from listing event contracts that resemble sports bets or casino-style games, and preserves state and tribal authority over gambling.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Sen. John Curtis (R-UT), Sen. Adam Schiff (D-CA); cosponsor Sen. Catherine Cortez Masto (D-NV)",
+   "i": "2026-03-23",
+   "la": "Introduced and referred to committee",
+   "ld": "2026-03-23",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "nt": "Every bill in the 119th Congress dies on Jan. 3, 2027. Watch for reintroduction in the 120th.",
+   "u": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-schiff-introduce-bipartisan-legislation-to-ban-sports-prediction-market-contracts-2/"
+  },
+  {
+   "j": "US",
+   "n": "H.R. 9856",
+   "t": "Prediction Markets Are Gambling Act (House)",
+   "s": "House companion: bans sports and casino-style event contracts on CFTC-registered exchanges while leaving weather and economic contracts alone.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Rep. Steven Horsford (D-NV), Rep. Mark Amodei (R-NV)",
+   "i": "2026-07-23",
+   "la": "Introduced and referred to committee",
+   "ld": "2026-07-23",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "nt": "Dies with the 119th Congress on Jan. 3, 2027 unless acted on.",
+   "u": "https://brightsideofnews.com/gambling/prediction-markets-bill-hr-9856/"
+  },
+  {
+   "j": "US",
+   "n": "S. 4469",
+   "t": "Prediction Market Act of 2026",
+   "s": "Creates a federal framework for event contracts under the Commodity Exchange Act: certification, disclosure and safeguards for exchanges, a trading ban for lawmakers and senior officials, and a CFTC Office of the Retail Advocate funded at $30 million a year for 2027–2031.",
+   "ty": [
+    "License and regulate",
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Sen. David McCormick (R-PA), Sen. Kirsten Gillibrand (D-NY)",
+   "i": "2026-04-30",
+   "la": "Referred to Senate Agriculture, Nutrition, and Forestry",
+   "ld": "2026-04-30",
+   "c": "Senate Agriculture, Nutrition, and Forestry",
+   "tp": [
+    "pm"
+   ],
+   "nt": "The industry-friendly framework bill. Dies Jan. 3, 2027.",
+   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026"
+  },
+  {
+   "j": "US",
+   "n": "PREDICT Act",
+   "t": "PREDICT Act",
+   "s": "Bars members of Congress and their families, the president, the vice president and certain appointees from trading political and policy prediction markets.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Rep. Adrian Smith (R-NE), Rep. Nikki Budzinski (D-IL)",
+   "i": "2026-03-25",
+   "la": "Introduced",
+   "ld": "2026-03-25",
+   "tp": [
+    "pm"
+   ],
+   "nt": "House bill number not yet captured.",
+   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026"
+  },
+  {
+   "j": "US",
+   "n": "Stop Corrupt Bets Act",
+   "t": "Stop Corrupt Bets Act",
+   "s": "Bars event contracts tied to elections, war and government activity.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Sen. Jeff Merkley (D-OR), Rep. Jamie Raskin (D-MD)",
+   "i": "2026-03-26",
+   "la": "Introduced in both chambers",
+   "ld": "2026-03-26",
+   "tp": [
+    "pm"
+   ],
+   "nt": "Bill numbers not yet captured.",
+   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026"
+  },
+  {
+   "j": "US",
+   "n": "FY2027 Intelligence Authorization",
+   "t": "Intelligence Authorization Act for FY2027: prediction market provision",
+   "s": "Would have defined prediction markets to include contracts on sports, military actions and elections, and barred intelligence officials from trading or manipulating them.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 3,
+   "o": "dropped",
+   "y": "2025–26",
+   "la": "Prediction market definition dropped after pushback from states",
+   "ld": "2026-12",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "nt": "States objected that a federal definition covering sports could undercut their gambling laws.",
+   "u": "https://wisevoter.com/world/us/2026/12/08/intelligence-bill-prediction-markets-definition"
+  },
+  {
+   "j": "MI",
+   "n": "SB 1252",
+   "t": "Prediction markets as sports betting",
+   "s": "Adds prediction market event-contract exchanges to the legal definition of sports betting, bringing them under Michigan's wagering license and the 8.4% tax on online sportsbooks.",
+   "ty": [
+    "Tax",
+    "License and regulate"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Sen. Jeff Irwin (D) and seven cosponsors",
+   "i": "2026-12-09",
+   "la": "Referred to Senate Regulatory Affairs",
+   "ld": "2026-12-09",
+   "c": "Senate Regulatory Affairs",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "nt": "The Legislature adjourns Dec. 18 and bills do not carry over. Expect a 2027 refile.",
+   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/"
+  },
+  {
+   "j": "NY",
+   "n": "S 10748",
+   "t": "FUTURES Act",
+   "s": "Licenses operators and taxes net trading fee revenue from New York users at 10% to fund pre-K, with age and identity checks, self-exclusion and advertising limits.",
+   "ty": [
+    "Tax",
+    "License and regulate",
+    "Minors and advertising"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Sen. Jeremy Cooney (D)",
+   "i": "2026-11-23",
+   "la": "Referred to Senate Rules",
+   "ld": "2026-11-23",
+   "c": "Senate Rules",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "nt": "New York's 2025–26 session ends Dec. 31; the bill must be refiled in January.",
+   "u": "https://sbcamericas.com/2026/11/25/ny-or-prediction-markets-taxes/"
+  },
+  {
+   "j": "NY",
+   "n": "S 8889 / A 11521",
+   "t": "License to operate a prediction market",
+   "s": "Requires a Department of Financial Services license to run a prediction market and sets conduct standards and enforcement.",
+   "ty": [
+    "License and regulate"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "In committee",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.nysenate.gov/legislation/bills/2025/S8889"
+  },
+  {
+   "j": "NY",
+   "n": "S 9414 / A 9251",
+   "t": "ORACLE Act",
+   "s": "Creates requirements and restrictions for prediction markets operating in New York.",
+   "ty": [
+    "License and regulate",
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "In committee",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "NY",
+   "n": "S 10410",
+   "t": "Legislators and staff on prediction markets",
+   "s": "Bars legislators and legislative staff from using nonpublic information to profit on prediction markets.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "In committee",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "NJ",
+   "n": "A 4689 / S 3692",
+   "t": "Prediction markets",
+   "s": "Bans certain prediction markets, allows athletic-event markets that follow sports wagering rules, and creates a public awareness campaign.",
+   "ty": [
+    "Ban or restrict",
+    "Minors and advertising"
+   ],
+   "st": 2,
+   "o": "pre",
+   "y": "2027",
+   "la": "In committee; carries into the second year of the 2026–27 session",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "nt": "New Jersey runs a two-year session, so this stays alive in 2027.",
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "NJ",
+   "n": "A 5336 / S 4447",
+   "t": "Prediction markets regulatory framework",
+   "s": "Imposes a surtax on income from operating prediction markets, for corporate operators and individual taxpayers.",
+   "ty": [
+    "Tax"
+   ],
+   "st": 2,
+   "o": "pre",
+   "y": "2027",
+   "la": "In committee; carries into 2027",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "IL",
+   "n": "SB 3019",
+   "t": "Exchange wager transaction tax",
+   "s": "Tax law that puts a 1.75% per-trade tax on exchange wagers, rising to 3.5% after five million wagers, and brings sports contracts under sports wagering law.",
+   "ty": [
+    "Tax"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "Signed into law",
+   "lit": "A federal court blocked it on Oct. 30, 2026. Illinois has appealed to the Seventh Circuit.",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/"
+  },
+  {
+   "j": "IL",
+   "n": "HB 5059",
+   "t": "Oracle Act",
+   "s": "Creates prediction market oversight, bars users under 21 and certain insiders, prohibits some market types and requires responsible gaming measures.",
+   "ty": [
+    "License and regulate",
+    "Minors and advertising"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "In committee",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "IL",
+   "n": "HB 5142",
+   "t": "Sports Wagering Act: event contracts",
+   "s": "Brings sports-event prediction markets and event contracts under the Sports Wagering Act.",
+   "ty": [
+    "License and regulate"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "In committee",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "KY",
+   "n": "HB 757",
+   "t": "Revenue measures",
+   "s": "Imposes a 14.25% excise tax on prediction market operators' transaction fees as part of a wider tax bill.",
+   "ty": [
+    "Tax"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "Signed into law",
+   "lit": "Industry has challenged the tax in court; no ruling yet.",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "KY",
+   "n": "HB 904",
+   "t": "Gaming",
+   "s": "Sets fantasy contest operator rules and bars racetracks from working with prediction market event-contract platforms.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "Signed into law",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "NC",
+   "n": "SB 257",
+   "t": "Appropriations Act",
+   "s": "Budget act with a 6% tax on prediction market operators' net trading fee revenue apportioned to North Carolina.",
+   "ty": [
+    "Tax"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "Signed into law",
+   "e": "2027-01-01",
+   "tp": [
+    "pm"
+   ],
+   "nt": "The model other states (Oregon, Colorado) say they will copy in 2027.",
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "NC",
+   "n": "HB 1171",
+   "t": "Gambling in prediction markets",
+   "s": "Prohibits gambling in prediction markets.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "In committee",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "MN",
+   "n": "SF 3432",
+   "t": "Public safety omnibus",
+   "s": "Omnibus public safety law that includes a ban on prediction market-related activities, with criminal penalties.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "Signed into law",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "MN",
+   "n": "HF 4240",
+   "t": "Elections",
+   "s": "Makes it a petty misdemeanor for a candidate to bet on the outcome of their own election, among other election changes.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "Signed into law",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "TN",
+   "n": "SB 1992",
+   "t": "Influencing an event you hold a contract on",
+   "s": "Creates a Class E felony for influencing an event's outcome while holding a prediction market contract that benefits from it.",
+   "ty": [
+    "Integrity and criminal"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "Signed into law",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "CT",
+   "n": "HB 5229",
+   "t": "Gaming",
+   "s": "Revises gaming rules, advertising limits and consumer protections, and orders a study of prediction market platforms.",
+   "ty": [
+    "Study",
+    "Minors and advertising"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "Signed into law",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "OH",
+   "n": "SB 430",
+   "t": "Regulated sports gaming",
+   "s": "Defines trading sports event contracts on a prediction market as sports gaming and requires platforms to be licensed by the Ohio Casino Control Commission.",
+   "ty": [
+    "License and regulate"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Sen. Bill DeMora (D)",
+   "i": "2026-04",
+   "la": "Referred to Select Committee on Gaming",
+   "ld": "2026-05",
+   "c": "Senate Select Committee on Gaming",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "nt": "Dies when the 136th General Assembly ends. DeMora says he will refile in 2027.",
+   "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/"
+  },
+  {
+   "j": "OH",
+   "n": "SB 479",
+   "t": "Election betting prohibition",
+   "s": "Adds election gambling to Ohio's prohibited gambling and makes trading election event contracts an offense.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 1,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Sen. Bill DeMora (D) and three Democratic cosponsors",
+   "i": "2026-10-13",
+   "la": "Introduced",
+   "ld": "2026-10-13",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/"
+  },
+  {
+   "j": "OH",
+   "n": "HB 887",
+   "t": "Public officials on prediction markets",
+   "s": "Bars public officials and employees from using prediction markets.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "In committee",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "TX",
+   "n": "HB 598",
+   "t": "Regulation of prediction-market event contracts",
+   "s": "Bans contracts on deaths, violence, war, disasters, court cases and similar subjects; requires geolocation and 21+ age verification; limits advertising; AG enforcement with penalties up to $25,000 per violation.",
+   "ty": [
+    "Ban or restrict",
+    "Minors and advertising"
+   ],
+   "st": 0,
+   "o": "pre",
+   "y": "2027",
+   "sp": "Rep. Suleman Bhojani (D)",
+   "i": "2026-11",
+   "la": "Prefiled for the 90th Legislature",
+   "c": "",
+   "e": "2027-09-01",
+   "tp": [
+    "pm"
+   ],
+   "nt": "Stops short of banning sports contracts. Lt. Gov. Dan Patrick made prediction markets a Senate interim charge, so expect more Texas bills.",
+   "u": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00598I.htm"
+  },
+  {
+   "j": "VA",
+   "n": "HB 271",
+   "t": "State Gaming Commission",
+   "s": "Creates a state gaming commission and orders a study of prediction markets due Oct. 1, 2029.",
+   "ty": [
+    "Study"
+   ],
+   "st": 2,
+   "o": "pre",
+   "y": "2027",
+   "la": "Carried over to the 2027 session",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "PA",
+   "n": "HB 2497",
+   "t": "Event outcome prediction wagering",
+   "s": "Would have created licensed event outcome prediction wagering, with a wagering tax and local share assessment.",
+   "ty": [
+    "Tax",
+    "License and regulate"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Died at the end of the 2025–26 session",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "PA",
+   "n": "HB 2711",
+   "t": "Prediction markets",
+   "s": "Would have created prediction market rules with civil penalties.",
+   "ty": [
+    "License and regulate"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Died at the end of the 2025–26 session",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "HI",
+   "n": "HB 2198",
+   "t": "Prediction markets as gambling",
+   "s": "Would have added markets on catastrophe, death, politics and sports to Hawaii's definition of gambling.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Failed at adjournment",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "CA",
+   "n": "AB 2617",
+   "t": "Protecting Kids from Online Gambling Act",
+   "s": "Would have barred offering or advertising online gambling or prediction market wagering to minors.",
+   "ty": [
+    "Minors and advertising"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Failed at adjournment",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "IA",
+   "n": "SF 2085",
+   "t": "Event-driven contracts",
+   "s": "Would have required a state permit and imposed taxes and fees on event contracts traded on designated contract markets.",
+   "ty": [
+    "Tax",
+    "License and regulate"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Failed at adjournment",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  }
+ ],
+ "watch": [
+  {
+   "j": "US",
+   "h": "Cruz bill on state authority",
+   "w": "Sen. Ted Cruz (R-TX), Senate Commerce chair",
+   "p": "Would stop federally regulated markets from offering gambling-type event contracts, including sports, unless a state or tribe authorizes them. Announced for after the midterms.",
+   "u": "https://news.bgov.com/securities-law/cruz-bill-would-allow-state-jurisdiction-over-prediction-markets"
+  },
+  {
+   "j": "OR",
+   "h": "Prediction market tax",
+   "w": "Senate Majority Leader Anthony Broadman (D), Rep. Lisa Fragala (D)",
+   "p": "A tax of about 8% modeled on North Carolina's, aimed at wildfire costs, plus possible penalties for manipulating a market you trade on. Session opens Jan. 19.",
+   "u": "https://sbcamericas.com/2026/11/25/ny-or-prediction-markets-taxes/"
+  },
+  {
+   "j": "CO",
+   "h": "Prediction market tax",
+   "w": "Sen. Matt Ball",
+   "p": "Plans a 2027 bill that may copy North Carolina's 6% tax.",
+   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/"
+  },
+  {
+   "j": "SC",
+   "h": "Prediction market tax and protections",
+   "w": "Rep. Heath Sessions (R)",
+   "p": "A tax on federally regulated operators with age limits and other protections, filed alongside a bill to legalize sports betting at 18% to 18.5%.",
+   "u": "https://www.covers.com/industry/south-carolina-lawmaker-eyes-sports-betting-legalization-prediction-market-tax-in-2027-dec-15-2026"
+  },
+  {
+   "j": "OH",
+   "h": "Refiling SB 430 and SB 479",
+   "w": "Sen. Bill DeMora (D)",
+   "p": "Says he will bring back his sports-contract licensing and election betting bills when the new General Assembly opens in January.",
+   "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/"
+  },
+  {
+   "j": "MI",
+   "h": "Refiling SB 1252",
+   "w": "Sen. Jeff Irwin (D)",
+   "p": "Michigan bills do not carry over past Dec. 18, so the sports-betting definition bill needs a new number in 2027.",
+   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/"
+  }
+ ]
+}

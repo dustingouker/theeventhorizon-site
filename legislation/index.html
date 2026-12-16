@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prediction markets legislation tracker | The Event Horizon</title>
+<meta name="description" content="Track every state and federal bill on prediction markets and event contracts: bans, taxes, licensing and insider-trading rules, plus what is coming in 2027. From The Event Horizon.">
+<meta property="og:title" content="Prediction markets legislation tracker">
+<meta property="og:description" content="Every state and federal bill on prediction markets and event contracts, from The Event Horizon.">
+<meta property="og:url" content="https://theeventhorizon.news/legislation/">
+<link rel="icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://theeventhorizon.news/legislation/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--sea:light-dark(#bfe3ee,#123240);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e9efe9);--mut:light-dark(#4d5f68,#9fb2b8);
+--line:light-dark(#d8dccd,#26404b);--brown:light-dark(#a8551b,#e08a4c);--mag:light-dark(#d6127e,#ff5aa8);
+--grn:light-dark(#1d8f4e,#2fb36a);--blu:light-dark(#1f5fbf,#4a8cf0);--yel:light-dark(#f2c230,#e3b521);--yelo:light-dark(#c99a00,#f2c230);--red:light-dark(#c8352a,#e5574b);--dead:var(--red);--card:light-dark(#ffffff,#132630);--acc:light-dark(#2f5bff,#7d96ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+[data-nl=cl]{--acc:light-dark(#0f7a4a,#3fd08c)}[data-nl=sp]{--acc:light-dark(#5b3fd1,#a492ff)}[data-nl=all]{--acc:var(--brown)}
+.embedded .tabs,.embedded #embed{display:none}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--land);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.4vw,50px)}h2{font-size:clamp(26px,3vw,36px)}h3{font-size:18px}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mock{font-size:13px;color:var(--mut)}
+a{color:var(--acc)}
+
+/* brand bar */
+.bb{background:#000;color:#f4f1ec;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px)}
+.bb a{color:inherit;text-decoration:none;font-weight:800;font-size:18px}
+.bb .sub{background:#2f5bff;color:#fff;border-radius:999px;padding:11px 16px 7px;font-size:15px;line-height:1;min-height:44px;display:inline-flex;align-items:center}
+footer{background:#000;color:#f4f1ec;padding:28px max(5vw,16px);font-size:15px}footer a{color:#9db2ff}
+/* top */
+.top{background:var(--sea)}
+.brand{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:20px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button,.ghost{display:inline-flex;align-items:center;justify-content:center;line-height:1;padding-top:11px!important;padding-bottom:7px!important}
+.tabs button{min-height:44px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font-weight:600}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--land)}
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.lede{font-size:17px;max-width:60ch;margin:10px 0 0}
+
+/* map */
+.map{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:4px;margin-top:18px}
+.t{aspect-ratio:1;border:0;border-radius:6px;background:var(--land);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:clamp(10px,1.4vw,15px);line-height:1;padding:0;position:relative;box-shadow:inset 0 0 0 1px var(--line)}
+.t small{font-weight:600;font-size:clamp(9px,1vw,12px);margin-top:3px}
+.t.enacted{background:var(--blu);color:#fff;box-shadow:none}
+.t.active{background:var(--grn);color:#fff;box-shadow:none}
+.t.pre{background:var(--yel);color:#13242e;box-shadow:none}
+.t.watch{background:var(--land);box-shadow:inset 0 0 0 3px var(--yelo)}
+.t.died{background:var(--red);color:#fff;box-shadow:none}
+.t.on{outline:3px solid var(--ink);outline-offset:1px;z-index:1}
+.t.fed{aspect-ratio:auto;flex-direction:row;gap:8px}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key i{width:14px;height:14px;border-radius:3px;display:inline-block}
+
+/* panel */
+.panel{background:var(--land);border-radius:10px;padding:20px;box-shadow:0 1px 0 var(--line)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;margin:14px 0 18px}
+.figs b{display:block;font-size:clamp(30px,3.6vw,42px);font-weight:800;line-height:1}
+.figs span{font-size:14px;color:var(--mut)}
+.figs div:first-child b{color:var(--acc)}
+.recent h3{margin-bottom:6px}
+.recent ol{list-style:none;margin:0;padding:0}
+.recent li{border-top:1px solid var(--line)}
+.recent button{width:100%;text-align:left;background:none;border:0;padding:10px 0;min-height:44px;display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:8px;font-size:15px}
+.recent time{color:var(--mut);font-size:13px;padding-top:2px}
+
+/* filters+table */
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:16px 0}
+.bar label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut);flex:1 1 150px}
+.bar input,.bar select{min-height:44px;font-size:16px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--card)}
+.bar .q{flex:2 1 240px}
+.ghost{min-height:44px;padding:8px 14px;border:1.5px solid var(--ink);border-radius:8px;background:none;font-weight:600}
+.count{font-size:14px;color:var(--mut);margin:0 0 8px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;padding:8px;border-bottom:2px solid var(--ink)}
+td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--card)}
+td .ti{font-weight:700;display:block}
+td .su{color:var(--mut);font-size:14px;display:block;max-width:60ch}
+.num{font-weight:800;white-space:nowrap}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:4px 9px 1px;border-radius:999px;white-space:nowrap}
+.p-enacted{background:var(--blu);color:#fff}.p-active{background:var(--grn);color:#fff}.p-pre{background:var(--yel);color:#13242e}.p-died,.p-dropped{background:var(--red);color:#fff}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin:0 4px 4px 0;white-space:nowrap}
+.flag{display:block;font-size:13px;color:var(--brown);font-weight:700;margin-top:4px}
+.empty{padding:40px 16px;text-align:center;border:2px dashed var(--line);border-radius:10px}
+
+/* watch */
+.wband{background:var(--ink);color:var(--land)}
+.wband .mock{color:color-mix(in srgb,var(--land) 70%,transparent)}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:20px}
+.w{border:1.5px solid color-mix(in srgb,var(--land) 30%,transparent);border-radius:10px;padding:16px}
+.w h3{font-size:17px;margin-bottom:4px}
+.w p{margin:6px 0 0;font-size:15px}
+.w .who{font-size:14px;opacity:.8}
+
+/* schema */
+.schema{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 32px;margin-top:16px}
+.schema div{border-top:1px solid var(--line);padding:10px 0}
+.schema b{display:block}
+.schema span{font-size:14px;color:var(--mut)}
+
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .2s}
+.scrim.open{opacity:1;pointer-events:auto}
+aside{position:fixed;top:0;right:0;bottom:0;width:min(520px,100%);background:var(--land);transform:translateX(100%);transition:transform .25s;overflow-y:auto;padding:20px max(20px,env(safe-area-inset-right,0px)) 40px 20px;box-shadow:-8px 0 30px rgb(0 0 0/.2);z-index:10}
+aside.open{transform:none}
+@media(prefers-reduced-motion:reduce){aside,.scrim{transition:none}}
+.x{float:right;min-width:44px;min-height:44px;border:0;background:var(--sea);border-radius:50%;font-size:22px;line-height:1}
+.jur{font-size:14px;color:var(--mut);font-weight:600}
+aside h2{font-size:clamp(24px,3vw,30px);margin:6px 0 10px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;margin:16px 0 6px}
+.steps div{height:8px;border-radius:2px;background:var(--dead)}
+.steps div.d{background:var(--acc)}
+.slab{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+dl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px 14px;margin:18px 0}
+dt{font-size:14px;color:var(--mut);font-weight:600}
+dd{margin:0}
+.note{background:var(--sea);border-radius:8px;padding:14px;font-size:15px}
+.note b{display:block;font-size:13px;margin-bottom:2px}
+
+dialog{border:0;border-radius:12px;padding:24px;max-width:min(560px,92vw);background:var(--land);color:var(--ink)}
+dialog::backdrop{background:rgb(0 0 0/.4)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13px;white-space:pre}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;font-size:13px;color:var(--mut)}.stack td:empty{display:none}dl{grid-template-columns:minmax(0,1fr)}dt{margin-top:6px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body data-nl="eh">
+<header class="bb"><a href="../" style="display:flex;align-items:center;gap:10px"><img src="../apple-touch-icon.png" alt="" width="36" height="36" style="border-radius:6px">The Event Horizon</a><a class="sub" href="https://nexteventhorizon.substack.com/subscribe">Subscribe free</a></header>
+
+<section class="band top">
+ <div class="in">
+  <div class="hero">
+   <div>
+    <h1 id="h1">Prediction markets legislation tracker</h1>
+    <p class="lede" id="lede">Every state and federal bill that bans, taxes, licenses or polices prediction markets and event contracts, from the 2025–26 sessions through what is coming in 2027.</p>
+    <div class="map" id="map" aria-label="Map of US states with tracked bills"></div>
+    <div class="key">
+     <span><i style="background:var(--grn)"></i>Active bill</span>
+     <span><i style="background:var(--blu)"></i>Law enacted</span>
+     <span><i style="background:var(--yel)"></i>Prefiled or carried into 2027</span>
+     <span><i style="box-shadow:inset 0 0 0 3px var(--yelo)"></i>Bill expected in 2027</span>
+     <span><i style="background:var(--red)"></i>Bills died</span>
+    </div>
+   </div>
+   <div class="panel">
+    <h3>At a glance</h3>
+    <div class="figs" id="figs"></div>
+    <div class="recent"><h3>Latest movement</h3><ol id="recent"></ol></div>
+   </div>
+  </div>
+  <p class="mock" id="upd">Loading bills…</p>
+ </div>
+</section>
+
+<section class="band" id="bills">
+ <div class="in">
+  <h2>Bills</h2>
+  <div class="bar">
+   <label class="q">Search<input id="q" type="search" placeholder="Bill number, sponsor, keyword"></label>
+   <label>Jurisdiction<select id="fj"></select></label>
+   <label>Status<select id="fs">
+    <option value="">Any status</option><option value="active">Active</option><option value="enacted">Enacted</option><option value="pre">Prefiled or carried into 2027</option><option value="died">Died, failed or dropped</option></select></label>
+   <label>Policy type<select id="ft"></select></label>
+   <label>Session<select id="fy"><option value="">All sessions</option><option value="2025–26">2025–26</option><option value="2027">2027</option></select></label>
+   <button class="ghost" id="clear">Clear</button>
+  </div>
+  <p class="count" id="count"></p>
+  <div id="tbl"></div>
+ </div>
+</section>
+
+<section class="band wband" id="watch">
+ <div class="in">
+  <h2>Expected in 2027</h2>
+  <p>Bills lawmakers have announced but not yet filed. Each becomes a full record once it has a number.</p>
+  <div class="wgrid" id="wgrid"></div>
+ </div>
+</section>
+
+<section class="band" id="about">
+ <div class="in">
+  <h2>About this tracker</h2>
+  <p class="lede">The Event Horizon tracks bills in Congress and all 50 states that ban, tax, license or police prediction markets and event contracts. Records come from legislature websites, bill text and NCSL, and are checked against news coverage. Know of a bill we are missing? Reply to any issue of the newsletter.</p>
+ </div>
+</section>
+<footer><p>© 2026 The Event Horizon · <a href="../">Home</a> · <a href="https://nexteventhorizon.substack.com/archive">Read past issues on Substack</a></p></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside id="drawer" aria-label="Bill details" aria-hidden="true"></aside>
+
+
+<script>
+{
+const NL={eh:{name:'Prediction markets',pub:'The Event Horizon',topic:'pm',hash:'prediction-markets',h1:'Prediction markets legislation tracker',lede:'Every state and federal bill that bans, taxes, licenses or polices prediction markets and event contracts, from the 2025–26 sessions through what is coming in 2027.'},
+cl:{name:'Sports betting and iGaming',pub:'The Closing Line',topic:'sb',hash:'sports-betting',h1:'Sports betting and online gambling tracker',lede:'Showing the prediction market bills that also touch sports wagering law. Full sports betting and iGaming coverage is the next build.'},
+sp:{name:'Digital rips',pub:'The Short Print',topic:'dr',hash:'digital-rips',h1:'Digital rips and collectibles tracker',lede:'Bills on digital pack breaks, rips and online collectibles will live here once that research is done.'},
+all:{name:'All gaming',pub:'',topic:'',hash:'all-gaming',h1:'Gaming legislation tracker',lede:'The aggregate view: every bill across prediction markets, sports betting, online gambling and collectibles.'}};
+
+const NAMES={US:'US Congress',AK:'Alaska',AL:'Alabama',AR:'Arkansas',AZ:'Arizona',CA:'California',CO:'Colorado',CT:'Connecticut',DC:'Washington, D.C.',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',IA:'Iowa',ID:'Idaho',IL:'Illinois',IN:'Indiana',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',MA:'Massachusetts',MD:'Maryland',ME:'Maine',MI:'Michigan',MN:'Minnesota',MO:'Missouri',MS:'Mississippi',MT:'Montana',NC:'North Carolina',ND:'North Dakota',NE:'Nebraska',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NV:'Nevada',NY:'New York',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'Virginia',VT:'Vermont',WA:'Washington',WI:'Wisconsin',WV:'West Virginia',WY:'Wyoming'};
+const T='AK00 ME100 VT91 NH101 WA02 ID12 MT22 ND32 MN42 IL52 WI62 MI72 NY82 RI92 MA102 OR03 NV13 WY23 SD33 IA43 IN53 OH63 PA73 NJ83 CT93 CA04 UT14 CO24 NE34 MO44 KY54 WV64 VA74 MD84 DE94 AZ15 NM25 KS35 AR45 TN55 NC65 SC75 DC85 OK36 LA46 MS56 AL66 GA76 HI07 TX37 FL87'.split(' ').map(s=>[s.slice(0,2),+(s.length==5?s.slice(2,4):s[2]),+s.at(-1)]);
+
+const NCSL='https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation';
+const STAGES=['Prefiled','Introduced','Committee','Passed one chamber','Passed both','Law'];
+const OUT={enacted:'Enacted',active:'Active',pre:'Prefiled for 2027',died:'Died',dropped:'Dropped'};
+
+// b: j jurisdiction, n number, t title, s summary, ty policy types, st stage index, o outcome, y session, sp sponsors, i introduced, la last action, ld last action date, c committee, e effective, lit litigation, tp topics, nt editor note, u source url
+let B=[];
+
+let W=[];
+
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MO=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+const fmt=d=>{if(!d)return'';const[y,m,dd]=d.split('-');return m?(dd?`${MO[m-1]} ${+dd}, ${y}`:`${MO[m-1]} ${y}`):y};
+const $=id=>document.getElementById(id);
+const S={nl:'eh',q:'',j:'',s:'',t:'',y:''};
+
+const inNL=b=>!NL[S.nl].topic||b.tp.includes(NL[S.nl].topic);
+const scope=()=>B.filter(inNL);
+const wscope=()=>W;
+const sOf=b=>b.o=='dropped'?'died':b.o;
+const RANK={enacted:4,active:3,pre:2,watch:1,died:0};
+function best(j){const bs=scope().filter(b=>b.j==j);let r=bs.length?bs.map(sOf).sort((a,b)=>RANK[b]-RANK[a])[0]:'';if(!r&&wscope().some(w=>w.j==j))r='watch';return[r,bs.length]}
+
+function drawMap(){
+ let h=T.map(([c,x,y])=>{const[r,n]=best(c);return`<button class="t ${r=='pre'?'pre':r} ${S.j==c?'on':''}" data-j="${c}" style="grid-column:${x+1};grid-row:${y+1}" aria-label="${esc(NAMES[c])}: ${n} bills">${c}${n?`<small>${n}</small>`:''}</button>`}).join('');
+ const[fr,fn]=best('US');
+ h+=`<button class="t fed ${fr} ${S.j=='US'?'on':''}" data-j="US" style="grid-column:5/9;grid-row:8" aria-label="US Congress: ${fn} bills">Congress${fn?`<small>${fn}</small>`:''}</button>`;
+ $('map').innerHTML=h;
+}
+function drawFigs(){
+ const s=scope();const js=new Set(s.map(b=>b.j));
+ const f=[[s.length,'bills tracked'],[js.size,'jurisdictions'],[s.filter(b=>b.o=='enacted').length,'laws enacted'],[s.filter(b=>b.o=='pre').length+wscope().length,'prefiled or expected for 2027']];
+ $('figs').innerHTML=f.map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+ const r=s.filter(b=>b.ld).sort((a,b)=>b.ld.localeCompare(a.ld)).slice(0,4);
+ $('recent').innerHTML=r.length?r.map(b=>`<li><button data-id="${B.indexOf(b)}"><time>${esc(fmt(b.ld))}</time><span><b>${esc(b.j)} ${esc(b.n)}</b> ${esc(b.la)}</span></button></li>`).join(''):'<li style="padding:10px 0">Nothing yet.</li>';
+}
+function drawSelects(){
+ const s=scope();const js=[...new Set(s.map(b=>b.j))].sort((a,b)=>a=='US'?-1:b=='US'?1:NAMES[a].localeCompare(NAMES[b]));
+ if(S.j&&!js.includes(S.j))js.push(S.j);
+ $('fj').innerHTML='<option value="">All jurisdictions</option>'+js.map(j=>`<option value="${j}">${esc(NAMES[j])}</option>`).join('');$('fj').value=S.j;
+ const ts=[...new Set(s.flatMap(b=>b.ty))].sort();
+ $('ft').innerHTML='<option value="">All policy types</option>'+ts.map(t=>`<option>${esc(t)}</option>`).join('');$('ft').value=ts.includes(S.t)?S.t:'';
+}
+function drawTable(){
+ const q=S.q.toLowerCase();
+ const r=scope().filter(b=>(!S.j||b.j==S.j)&&(!S.s||sOf(b)==S.s)&&(!S.t||b.ty.includes(S.t))&&(!S.y||b.y==S.y)&&(!q||[b.n,b.t,b.s,b.sp,NAMES[b.j]].join(' ').toLowerCase().includes(q)))
+  .sort((a,b)=>RANK[sOf(b)]-RANK[sOf(a)]||(a.j=='US'?-1:b.j=='US'?1:NAMES[a.j].localeCompare(NAMES[b.j])));
+ $('count').textContent=`${r.length} of ${scope().length} bills`+(S.j?` in ${NAMES[S.j]}`:'');
+ if(!scope().length){$('tbl').innerHTML=`<div class="empty"><h3>No bills tracked here yet</h3><p>${esc(NL[S.nl].lede)}</p></div>`;return}
+ if(!r.length){$('tbl').innerHTML='<div class="empty"><h3>No bills match these filters</h3><p>Try clearing a filter.</p></div>';return}
+ $('tbl').innerHTML=`<table class="stack"><thead><tr><th>Where</th><th>Bill</th><th>What it does</th><th>Policy</th><th>Status</th><th>Last action</th></tr></thead><tbody>${r.map(b=>`<tr data-id="${B.indexOf(b)}" tabindex="0"><td>${esc(NAMES[b.j])}</td><td class="num">${esc(b.n)}</td><td><span class="ti">${esc(b.t)}</span><span class="su">${esc(b.s)}</span></td><td>${b.ty.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</td><td><span class="pill p-${b.o}">${OUT[b.o]}</span>${b.lit?'<span class="flag">In court</span>':''}</td><td>${esc(b.la)}${b.ld?`<br><span class="su">${esc(fmt(b.ld))}</span>`:''}</td></tr>`).join('')}</tbody></table>`;
+}
+function drawWatch(){
+ const w=wscope();
+ $('wgrid').innerHTML=w.length?w.map(x=>`<div class="w"><div class="who">${esc(NAMES[x.j])}</div><h3>${esc(x.h)}</h3><div class="who">${esc(x.w)}</div><p>${esc(x.p)}</p><p><a href="${esc(x.u)}" style="color:inherit">Source</a></p></div>`).join(''):'<p>Nothing on the 2027 watchlist for this newsletter yet.</p>';
+}
+
+function open(i){
+ const b=B[i];if(!b)return;
+ const st=b.o=='enacted'?5:b.st;
+ const rows=[['Status',`<span class="pill p-${b.o}">${OUT[b.o]}</span>`],['Session',esc(b.y)],['Sponsors',esc(b.sp)],['Introduced',esc(fmt(b.i))],['Last action',esc(b.la)+(b.ld?` · ${esc(fmt(b.ld))}`:'')],['Committee',esc(b.c)],['Effective',esc(fmt(b.e))],['In court',esc(b.lit)],['Policy type',b.ty.map(t=>`<span class="tag">${esc(t)}</span>`).join('')],['Source',`<a href="${esc(b.u)}">${esc(new URL(b.u).hostname.replace('www.',''))}</a>`]].filter(r=>r[1]);
+ $('drawer').innerHTML=`<button class="x" id="dx" aria-label="Close">×</button><div class="jur">${esc(NAMES[b.j])}</div><h2>${esc(b.n)}: ${esc(b.t)}</h2><p>${esc(b.s)}</p>
+ <div class="steps">${STAGES.map((s,k)=>`<div class="${k<=st?'d':''}" title="${s}"></div>`).join('')}</div><div class="slab"><span>Prefiled</span><span>${b.o=='died'||b.o=='dropped'?'Stopped at: ':''}${STAGES[st]}</span><span>Law</span></div>
+ <dl>${rows.map(([a,v])=>`<dt>${a}</dt><dd>${v}</dd>`).join('')}</dl>${b.nt?`<div class="note"><b>Editor's note</b>${esc(b.nt)}</div>`:''}`;
+ $('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');$('scrim').classList.add('open');$('dx').focus();
+}
+function shut(){$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');$('scrim').classList.remove('open')}
+
+function setNL(k,push){
+ S.nl=k;document.body.dataset.nl=k;
+  $('h1').textContent=NL[k].h1;$('lede').textContent=NL[k].lede;
+ all();
+}
+function all(){drawMap();drawFigs();drawSelects();drawTable();drawWatch()}
+const OLD={'event-horizon':'prediction-markets','closing-line':'sports-betting','short-print':'digital-rips'};
+function fromHash(){let h=location.hash.slice(1);const em=h.startsWith('embed-');if(em)h=h.slice(6);h=OLD[h]||h;document.body.classList.toggle('embedded',em);const k=Object.keys(NL).find(k=>NL[k].hash==h);setNL(k||'eh',false)}
+
+$('map').addEventListener('click',e=>{const t=e.target.closest('.t');if(!t)return;S.j=S.j==t.dataset.j?'':t.dataset.j;drawMap();drawSelects();drawTable();if(S.j)$('bills').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+$('q').addEventListener('input',e=>{S.q=e.target.value;drawTable()});
+[['fj','j'],['fs','s'],['ft','t'],['fy','y']].forEach(([id,k])=>$(id).addEventListener('change',e=>{S[k]=e.target.value;if(k=='j')drawMap();drawTable()}));
+$('clear').addEventListener('click',()=>{S.q=S.j=S.s=S.t=S.y='';$('q').value='';$('fs').value='';$('fy').value='';all()});
+$('tbl').addEventListener('click',e=>{const r=e.target.closest('tr[data-id]');if(r&&!e.target.closest('a'))open(+r.dataset.id)});
+$('tbl').addEventListener('keydown',e=>{const r=e.target.closest('tr[data-id]');if(r&&(e.key=='Enter'||e.key==' ')){e.preventDefault();open(+r.dataset.id)}});
+$('recent').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)open(+b.dataset.id)});
+$('scrim').addEventListener('click',shut);
+$('drawer').addEventListener('click',e=>{if(e.target.id=='dx')shut()});
+addEventListener('keydown',e=>{if(e.key=='Escape')shut()});
+
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{B=d.bills;W=d.watch;$('upd').textContent='Updated '+fmt(d.updated)+'. Click a state or a bill for details.';setNL('eh',false)}).catch(()=>{$('upd').textContent='The bill list could not load. Refresh to try again.'});
+}
+</script>
+</body>
+</html>
