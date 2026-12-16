@@ -197,7 +197,7 @@ pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-r
 <section class="band" id="about">
  <div class="in">
   <h2>About this tracker</h2>
-  <p class="lede">The Event Horizon tracks bills in Congress and all 50 states that ban, tax, license or police prediction markets and event contracts. Records come from legislature websites, bill text and NCSL, and are checked against news coverage. Know of a bill we are missing? Reply to any issue of the newsletter.</p>
+  <p class="lede">The Event Horizon tracks bills in Congress and all 50 states that ban, tax, license or police prediction markets and event contracts. Status and last actions update daily from <a href="https://legiscan.com/">LegiScan</a> (bill data licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; summaries and notes are our own). Records are also checked against legislature websites, NCSL and news coverage. Know of a bill we are missing? Reply to any issue of the newsletter.</p>
  </div>
 </section>
 <footer><p>© 2026 The Event Horizon · <a href="../">Home</a> · <a href="https://nexteventhorizon.substack.com/archive">Read past issues on Substack</a></p></footer>
@@ -276,7 +276,7 @@ function drawWatch(){
 function open(i){
  const b=B[i];if(!b)return;
  const st=b.o=='enacted'?5:b.st;
- const rows=[['Status',`<span class="pill p-${b.o}">${OUT[b.o]}</span>`],['Session',esc(b.y)],['Sponsors',esc(b.sp)],['Introduced',esc(fmt(b.i))],['Last action',esc(b.la)+(b.ld?` · ${esc(fmt(b.ld))}`:'')],['Committee',esc(b.c)],['Effective',esc(fmt(b.e))],['In court',esc(b.lit)],['Policy type',b.ty.map(t=>`<span class="tag">${esc(t)}</span>`).join('')],['Source',`<a href="${esc(b.u)}">${esc(new URL(b.u).hostname.replace('www.',''))}</a>`]].filter(r=>r[1]);
+ const rows=[['Status',`<span class="pill p-${b.o}">${OUT[b.o]}</span>`],['Session',esc(b.y)],['Sponsors',esc(b.sp)],['Introduced',esc(fmt(b.i))],['Last action',esc(b.la)+(b.ld?` · ${esc(fmt(b.ld))}`:'')],['Committee',esc(b.c)],['Effective',esc(fmt(b.e))],['In court',esc(b.lit)],['Policy type',b.ty.map(t=>`<span class="tag">${esc(t)}</span>`).join('')],['Official page',b.sl?`<a href="${esc(b.sl)}">Legislature</a>`:''],['Source',`<a href="${esc(b.u)}">${esc(new URL(b.u).hostname.replace('www.',''))}</a>`+(b.ls?` · <a href="${esc(b.ls)}">LegiScan</a>`:'')]].filter(r=>r[1]);
  $('drawer').innerHTML=`<button class="x" id="dx" aria-label="Close">×</button><div class="jur">${esc(NAMES[b.j])}</div><h2>${esc(b.n)}: ${esc(b.t)}</h2><p>${esc(b.s)}</p>
  <div class="steps">${STAGES.map((s,k)=>`<div class="${k<=st?'d':''}" title="${s}"></div>`).join('')}</div><div class="slab"><span>Prefiled</span><span>${b.o=='died'||b.o=='dropped'?'Stopped at: ':''}${STAGES[st]}</span><span>Law</span></div>
  <dl>${rows.map(([a,v])=>`<dt>${a}</dt><dd>${v}</dd>`).join('')}</dl>${b.nt?`<div class="note"><b>Editor's note</b>${esc(b.nt)}</div>`:''}`;

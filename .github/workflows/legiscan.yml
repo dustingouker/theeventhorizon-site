@@ -1,0 +1,58 @@
+name: Daily LegiScan update
+
+on:
+  schedule:
+    - cron: "17 13 * * *"   # 5:17 AM Pacific (13:17 UTC) every day
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: legiscan
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check for API key
+        env:
+          LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
+        run: |
+          if [ -z "$LEGISCAN_API_KEY" ]; then
+            echo "::warning::LEGISCAN_API_KEY secret is not set yet; skipping."
+            echo "skip=1" >> "$GITHUB_ENV"
+          fi
+      - name: Run update
+        id: run
+        if: env.skip != '1'
+        env:
+          LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
+          REVIEW_MD: ${{ runner.temp }}/review.md
+        run: python3 scripts/update_legiscan.py
+      - name: Commit changes
+        if: env.skip != '1'
+        run: |
+          git config user.name "legiscan-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add legislation/data.json scripts/legiscan_review.json scripts/legiscan_state.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Daily LegiScan update $(date -u +%F)"
+            git push
+          fi
+      - name: Open review issue
+        if: env.skip != '1' && (steps.run.outputs.new != '0' || steps.run.outputs.updated != '0')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Legislation tracker: $(date -u +%b\ %-d) update (${{ steps.run.outputs.new }} new to review, ${{ steps.run.outputs.updated }} moved)" \
+            --body-file "${{ runner.temp }}/review.md"

@@ -4,3 +4,12 @@ Static site for The Event Horizon: homepage plus the prediction markets legislat
 
 - Bill records live in `legislation/data.json` (`bills` and `watch` arrays). Edit that file to update the tracker; the homepage counts read from it too.
 - Hosted on GitHub Pages from `main`, custom domain in `CNAME`.
+
+## Daily LegiScan update
+
+`.github/workflows/legiscan.yml` runs `scripts/update_legiscan.py` every morning (needs the `LEGISCAN_API_KEY` Actions secret).
+
+- Bills already on the tracker get their status, stage, last action, committee and LegiScan/legislature links refreshed. Summaries, policy types, categories and editor's notes are never touched.
+- New bills matching the terms in `scripts/legiscan_config.json` go to `scripts/legiscan_review.json` and a GitHub issue; nothing new is published until someone adds it to `data.json`.
+- `scripts/legiscan_state.json` stores change hashes so unchanged bills cost no API calls.
+- Run by hand: Actions tab → "Daily LegiScan update" → Run workflow.

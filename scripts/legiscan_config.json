@@ -1,0 +1,20 @@
+{
+  "note": "Search terms for the daily LegiScan run. Quoted phrases match exactly. Add or remove freely.",
+  "year": 2,
+  "max_pages_per_query": 3,
+  "min_relevance": 50,
+  "topics": {
+    "pm": [
+      "\"prediction market\"",
+      "\"prediction markets\"",
+      "\"event contract\"",
+      "\"event contracts\"",
+      "\"designated contract market\"",
+      "\"event-based contract\"",
+      "Kalshi",
+      "Polymarket",
+      "\"election betting\"",
+      "\"election wagering\""
+    ]
+  }
+}
