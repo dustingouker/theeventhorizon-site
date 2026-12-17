@@ -238,7 +238,8 @@ def main():
 
     # sitemap
     def last(bs):
-        return max((b.get("ld") or "" for b in bs), default=updated) or updated
+        m = max((b.get("ld") or "" for b in bs), default=updated) or updated
+        return min(m, updated) if updated else m  # never a future date
     urls = [(BASE + "/", updated), (BASE + "/legislation/", updated)]
     urls += [(f"{BASE}/legislation/{slug(j)}/", last(by[j])) for j in js]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
