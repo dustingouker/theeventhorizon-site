@@ -12,7 +12,7 @@ never overwritten.
 Usage: LEGISCAN_API_KEY=... python3 scripts/update_legiscan.py [--dry-run]
 Stdlib only.
 """
-import json, os, re, sys, time, datetime, urllib.parse, urllib.request
+import json, os, re, sys, time, datetime, urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "legislation", "data.json")
@@ -32,9 +32,18 @@ def api(op, **params):
     q = urllib.parse.urlencode({"key": key, "op": op, **params})
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(API + "?" + q, timeout=60) as r:
-                calls += 1
-                d = json.load(r)
+            req = urllib.request.Request(API + "?" + q, headers={
+                "User-Agent": "EventHorizonLegislationTracker/1.0 (+https://theeventhorizon.news/legislation/)",
+                "Accept": "application/json"})
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    calls += 1
+                    d = json.load(r)
+            except urllib.error.HTTPError as e:
+                body = e.read(500).decode("utf-8", "replace")
+                if e.code in (401, 403):
+                    sys.exit(f"LegiScan refused the request (HTTP {e.code}) for {op}. Response: {body!r}")
+                raise
             if d.get("status") != "OK":
                 msg = d.get("alert", {}).get("message") if isinstance(d.get("alert"), dict) else d.get("alert", d)
                 sys.exit(f"LegiScan returned an error for {op} ({params}): {msg}")
