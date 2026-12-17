@@ -19,7 +19,9 @@
     "sb"
    ],
    "nt": "Same definition states fought out of the intelligence bill. Whether it survives in the final NDAA decides whether sports and elections appear in a federal prediction market definition.",
-   "u": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589"
+   "u": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+   "lid": 2167272,
+   "ls": "https://legiscan.com/US/bill/HB11244/2025"
   },
   {
    "j": "US",
@@ -62,7 +64,9 @@
     "sb"
    ],
    "nt": "Every bill in the 119th Congress dies on Jan. 3, 2027. Watch for reintroduction in the 120th.",
-   "u": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-schiff-introduce-bipartisan-legislation-to-ban-sports-prediction-market-contracts-2/"
+   "u": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-schiff-introduce-bipartisan-legislation-to-ban-sports-prediction-market-contracts-2/",
+   "lid": 2137437,
+   "ls": "https://legiscan.com/US/bill/SB4160/2025"
   },
   {
    "j": "US",
@@ -77,8 +81,8 @@
    "y": "2025–26",
    "sp": "Rep. Steven Horsford (D-NV), Rep. Mark Amodei (R-NV)",
    "i": "2026-07-23",
-   "la": "Referred to the House Committee on Agriculture.",
-   "ld": "2026-07-22",
+   "la": "Introduced and referred to committee",
+   "ld": "2026-07-23",
    "tp": [
     "pm",
     "sb"
@@ -86,9 +90,9 @@
    "nt": "Dies with the 119th Congress on Jan. 3, 2027 unless acted on.",
    "u": "https://brightsideofnews.com/gambling/prediction-markets-bill-hr-9856/",
    "lid": 2156246,
-   "c": "Agriculture",
    "ls": "https://legiscan.com/US/bill/HB9856/2025",
-   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9856/all-info"
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9856/all-info",
+   "c": "Agriculture"
   },
   {
    "j": "US",
@@ -111,11 +115,13 @@
     "pm"
    ],
    "nt": "The industry-friendly framework bill. Dies Jan. 3, 2027.",
-   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026"
+   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026",
+   "lid": 2147313,
+   "ls": "https://legiscan.com/US/bill/SB4469/2025"
   },
   {
    "j": "US",
-   "n": "PREDICT Act",
+   "n": "H.R. 8076 (PREDICT Act)",
    "t": "PREDICT Act",
    "s": "Bars members of Congress and their families, the president, the vice president and certain appointees from trading political and policy prediction markets.",
    "ty": [
@@ -132,11 +138,13 @@
     "pm"
    ],
    "nt": "House bill number not yet captured.",
-   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026"
+   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026",
+   "lid": 2138493,
+   "ls": "https://legiscan.com/US/bill/HB8076/2025"
   },
   {
    "j": "US",
-   "n": "Stop Corrupt Bets Act",
+   "n": "H.R. 8123 / S. 4226 (STOP Corrupt Bets Act)",
    "t": "Stop Corrupt Bets Act",
    "s": "Bars event contracts tied to elections, war and government activity.",
    "ty": [
@@ -153,7 +161,9 @@
     "pm"
    ],
    "nt": "Bill numbers not yet captured.",
-   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026"
+   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026",
+   "lid": 2138981,
+   "ls": "https://legiscan.com/US/bill/HB8123/2025"
   },
   {
    "j": "US",
@@ -163,11 +173,11 @@
    "ty": [
     "Insider trading and ethics"
    ],
-   "st": 1,
+   "st": 2,
    "o": "active",
    "y": "2025–26",
-   "la": "Placed on the Union Calendar, Calendar No. 781.",
-   "ld": "2026-11-18",
+   "la": "Prediction market definition removed after pushback from states",
+   "ld": "2026-12-08",
    "tp": [
     "pm",
     "sb"
@@ -177,9 +187,9 @@
    "sp": "Rep. Rick Crawford (R-AR); Senate version Sen. Tom Cotton (R-AR)",
    "c": "House and Senate Intelligence committees (reported)",
    "lid": 2155637,
-   "i": "2026-07-09",
    "ls": "https://legiscan.com/US/bill/HB9624/2025",
-   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9624/all-info"
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9624/all-info",
+   "i": "2026-07-09"
   },
   {
    "j": "MI",
@@ -195,9 +205,9 @@
    "y": "2025–26",
    "sp": "Sen. Jeff Irwin (D) and seven cosponsors",
    "i": "2026-12-09",
-   "la": "Referred To Committee On Regulatory Affairs",
+   "la": "Referred to Senate Regulatory Affairs",
    "ld": "2026-12-09",
-   "c": "Regulatory Affairs",
+   "c": "Senate Regulatory Affairs",
    "tp": [
     "pm",
     "sb"
@@ -219,13 +229,13 @@
     "Minors and advertising"
    ],
    "st": 2,
-   "o": "died",
+   "o": "active",
    "y": "2025–26",
    "sp": "Sen. Jeremy Cooney (D)",
    "i": "2026-11-23",
-   "la": "REFERRED TO RULES",
+   "la": "Referred to Senate Rules",
    "ld": "2026-11-23",
-   "c": "Rules",
+   "c": "Senate Rules",
    "tp": [
     "pm",
     "sb"
@@ -245,20 +255,20 @@
     "License and regulate"
    ],
    "st": 2,
-   "o": "died",
+   "o": "active",
    "y": "2025–26",
-   "la": "referred to racing and wagering",
+   "la": "In committee",
    "tp": [
     "pm"
    ],
    "u": "https://www.nysenate.gov/legislation/bills/2025/S8889",
    "lid": 2152170,
-   "ld": "2026-05-28",
-   "i": "2026-05-28",
-   "c": "Racing and Wagering",
-   "sp": "Rep. John McDonald (D)",
    "ls": "https://legiscan.com/NY/bill/A11521/2025",
-   "sl": "https://www.nysenate.gov/legislation/bills/2025/A11521"
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/A11521",
+   "i": "2026-05-28",
+   "sp": "Rep. John McDonald (D)",
+   "c": "Racing and Wagering",
+   "ld": "2026-05-28"
   },
   {
    "j": "NY",
@@ -276,7 +286,9 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2051964,
+   "ls": "https://legiscan.com/NY/bill/A09251/2025"
   },
   {
    "j": "NY",
@@ -307,7 +319,7 @@
    "st": 2,
    "o": "pre",
    "y": "2027",
-   "la": "Introduced, Referred to Assembly Tourism, Gaming and the Arts Committee",
+   "la": "In committee; carries into the second year of the 2026–27 session",
    "tp": [
     "pm",
     "sb"
@@ -315,12 +327,12 @@
    "nt": "New Jersey runs a two-year session, so this stays alive in 2027.",
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2131673,
-   "ld": "2026-03-16",
-   "i": "2026-03-16",
-   "c": "Tourism, Gaming and the Arts",
-   "sp": "Rep. Balvir Singh (D), Rep. William Moen (D) and 1 cosponsor",
    "ls": "https://legiscan.com/NJ/bill/A4689/2026",
-   "sl": "https://www.njleg.state.nj.us/bill-search/2026/A4689"
+   "sl": "https://www.njleg.state.nj.us/bill-search/2026/A4689",
+   "i": "2026-03-16",
+   "sp": "Rep. Balvir Singh (D), Rep. William Moen (D) and 1 cosponsor",
+   "c": "Tourism, Gaming and the Arts",
+   "ld": "2026-03-16"
   },
   {
    "j": "NJ",
@@ -330,20 +342,20 @@
    "ty": [
     "Tax"
    ],
-   "st": 1,
+   "st": 2,
    "o": "pre",
    "y": "2027",
-   "la": "Reported from Assembly Comm. as a Substitute, 2nd Reading",
+   "la": "Reported from Assembly committee as a substitute",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2154532,
-   "ld": "2026-06-28",
+   "ls": "https://legiscan.com/NJ/bill/A5336/2026",
+   "sl": "https://www.njleg.state.nj.us/bill-search/2026/A5336",
    "i": "2026-06-28",
    "sp": "Rep. Craig Coughlin (D), Rep. Linda Carter (D), Rep. William Moen (D) and 5 cosponsors",
-   "ls": "https://legiscan.com/NJ/bill/A5336/2026",
-   "sl": "https://www.njleg.state.nj.us/bill-search/2026/A5336"
+   "ld": "2026-06-28"
   },
   {
    "j": "IL",
@@ -374,20 +386,20 @@
     "Minors and advertising"
    ],
    "st": 2,
-   "o": "died",
+   "o": "active",
    "y": "2025–26",
-   "la": "Rule 19(a) / Re-referred to Rules Committee",
+   "la": "In committee",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2107526,
-   "ld": "2026-03-27",
-   "i": "2026-02-04",
-   "c": "Rules",
-   "sp": "Rep. Edgar Gonzalez (D)",
    "ls": "https://legiscan.com/IL/bill/HB5059/2025",
-   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5059&GAID=18&DocTypeID=HB&LegId=166546&SessionID=114"
+   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5059&GAID=18&DocTypeID=HB&LegId=166546&SessionID=114",
+   "i": "2026-02-04",
+   "sp": "Rep. Edgar Gonzalez (D)",
+   "c": "Rules",
+   "ld": "2026-03-27"
   },
   {
    "j": "IL",
@@ -398,21 +410,21 @@
     "License and regulate"
    ],
    "st": 2,
-   "o": "died",
+   "o": "active",
    "y": "2025–26",
-   "la": "Rule 19(a) / Re-referred to Rules Committee",
+   "la": "In committee",
    "tp": [
     "pm",
     "sb"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2108558,
-   "ld": "2026-03-27",
-   "i": "2026-02-05",
-   "c": "Rules",
-   "sp": "Rep. Daniel Didech (D) and 2 cosponsors",
    "ls": "https://legiscan.com/IL/bill/HB5142/2025",
-   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5142&GAID=18&DocTypeID=HB&LegId=166744&SessionID=114"
+   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5142&GAID=18&DocTypeID=HB&LegId=166744&SessionID=114",
+   "i": "2026-02-05",
+   "sp": "Rep. Daniel Didech (D) and 2 cosponsors",
+   "c": "Rules",
+   "ld": "2026-03-27"
   },
   {
    "j": "KY",
@@ -425,18 +437,18 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "delivered to Secretary of State (Acts Ch. 161)",
+   "la": "Signed into law (Acts Ch. 161)",
    "lit": "Industry has challenged the tax in court; no ruling yet.",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2124229,
-   "ld": "2026-04-14",
+   "ls": "https://legiscan.com/KY/bill/HB757/2026",
+   "sl": "https://apps.legislature.ky.gov/record/26RS/hb757.html",
    "i": "2026-02-25",
    "sp": "Rep. Jason Petrie (R)",
-   "ls": "https://legiscan.com/KY/bill/HB757/2026",
-   "sl": "https://apps.legislature.ky.gov/record/26RS/hb757.html"
+   "ld": "2026-04-14"
   },
   {
    "j": "KY",
@@ -449,18 +461,18 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "delivered to Secretary of State (Acts Ch. 184)",
+   "la": "Signed into law (Acts Ch. 184)",
    "tp": [
     "pm",
     "sb"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2129364,
-   "ld": "2026-04-14",
+   "ls": "https://legiscan.com/KY/bill/HB904/2026",
+   "sl": "https://apps.legislature.ky.gov/record/26RS/hb904.html",
    "i": "2026-03-04",
    "sp": "Rep. Michael Meredith (R) and 1 cosponsor",
-   "ls": "https://legiscan.com/KY/bill/HB904/2026",
-   "sl": "https://apps.legislature.ky.gov/record/26RS/hb904.html"
+   "ld": "2026-04-14"
   },
   {
    "j": "NC",
@@ -479,7 +491,9 @@
     "pm"
    ],
    "nt": "The model other states (Oregon, Colorado) say they will copy in 2027.",
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 1996111,
+   "ls": "https://legiscan.com/NC/bill/S257/2025"
   },
   {
    "j": "NC",
@@ -496,7 +510,9 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2147127,
+   "ls": "https://legiscan.com/NC/bill/H1171/2025"
   },
   {
    "j": "MN",
@@ -509,17 +525,17 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Secretary of State, Filed",
+   "la": "Signed into law",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2026174,
-   "ld": "2026-05-26",
+   "ls": "https://legiscan.com/MN/bill/SF3432/2025",
+   "sl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3432/",
    "i": "2025-04-24",
    "sp": "Sen. Ronald Latz (D) and 8 cosponsors",
-   "ls": "https://legiscan.com/MN/bill/SF3432/2025",
-   "sl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3432/"
+   "ld": "2026-05-26"
   },
   {
    "j": "MN",
@@ -532,17 +548,17 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Secretary of State Chapter 102",
+   "la": "Signed into law",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2132982,
-   "ld": "2026-05-18",
+   "ls": "https://legiscan.com/MN/bill/HF4240/2025",
+   "sl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4240/",
    "i": "2026-03-12",
    "sp": "Rep. Mike Freiberg (D) and 1 cosponsor",
-   "ls": "https://legiscan.com/MN/bill/HF4240/2025",
-   "sl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4240/"
+   "ld": "2026-05-18"
   },
   {
    "j": "TN",
@@ -555,17 +571,17 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Effective date(s) 07/01/2026",
+   "la": "Signed into law; effective July 1, 2026",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2089777,
-   "ld": "2026-05-27",
+   "ls": "https://legiscan.com/TN/bill/SB1992/2025",
+   "sl": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1992&ga=114",
    "i": "2026-01-22",
    "sp": "Sen. Ferrell Haile (R) and 3 cosponsors",
-   "ls": "https://legiscan.com/TN/bill/SB1992/2025",
-   "sl": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1992&ga=114"
+   "ld": "2026-05-27"
   },
   {
    "j": "CT",
@@ -584,7 +600,9 @@
     "pm",
     "sb"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2118439,
+   "ls": "https://legiscan.com/CT/bill/HB05229/2026"
   },
   {
    "j": "OH",
@@ -599,9 +617,9 @@
    "y": "2025–26",
    "sp": "Sen. Bill DeMora (D)",
    "i": "2026-04",
-   "la": "Referred to committee: Select Committee on Gaming",
-   "ld": "2026-05-13",
-   "c": "Select Committee on Gaming",
+   "la": "Referred to Select Committee on Gaming",
+   "ld": "2026-05",
+   "c": "Senate Select Committee on Gaming",
    "tp": [
     "pm",
     "sb"
@@ -625,16 +643,16 @@
    "y": "2025–26",
    "sp": "Sen. Bill DeMora (D) and three Democratic cosponsors",
    "i": "2026-10-13",
-   "la": "Referred to committee: General Government",
+   "la": "Referred to Senate General Government Committee",
    "ld": "2026-11-10",
    "tp": [
     "pm"
    ],
    "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/",
    "lid": 2160318,
-   "c": "General Government",
    "ls": "https://legiscan.com/OH/bill/SB479/2025",
-   "sl": "https://www.legislature.ohio.gov/legislation/136/sb479"
+   "sl": "https://www.legislature.ohio.gov/legislation/136/sb479",
+   "c": "Senate General Government"
   },
   {
    "j": "OH",
@@ -647,18 +665,18 @@
    "st": 2,
    "o": "active",
    "y": "2025–26",
-   "la": "Referred to committee: General Government",
+   "la": "In committee",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2149468,
-   "ld": "2026-05-20",
-   "i": "2026-05-12",
-   "c": "General Government",
-   "sp": "Rep. Sean Brennan (D), Rep. Lauren McNally (D), Rep. Eric Synenberg (D) and 1 cosponsor",
    "ls": "https://legiscan.com/OH/bill/HB887/2025",
-   "sl": "https://www.legislature.ohio.gov/legislation/136/hb887"
+   "sl": "https://www.legislature.ohio.gov/legislation/136/hb887",
+   "i": "2026-05-12",
+   "sp": "Rep. Sean Brennan (D), Rep. Lauren McNally (D), Rep. Eric Synenberg (D) and 1 cosponsor",
+   "c": "General Government",
+   "ld": "2026-05-20"
   },
   {
    "j": "TX",
@@ -674,7 +692,7 @@
    "y": "2027",
    "sp": "Rep. Salman Bhojani (D)",
    "i": "2026-11",
-   "la": "Filed",
+   "la": "Prefiled for the 90th Legislature",
    "c": "",
    "e": "2027-09-01",
    "tp": [
@@ -683,9 +701,9 @@
    "nt": "Stops short of banning sports contracts. Texas convenes Jan. 12, 2027, and Lt. Gov. Dan Patrick made prediction markets a Senate interim charge, so expect more Texas bills.",
    "u": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00598I.htm",
    "lid": 2161770,
-   "ld": "2026-11-09",
    "ls": "https://legiscan.com/TX/bill/HB598/2027",
-   "sl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB598"
+   "sl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB598",
+   "ld": "2026-11-09"
   },
   {
    "j": "VA",
@@ -695,21 +713,21 @@
    "ty": [
     "Study"
    ],
-   "st": 3,
-   "o": "died",
+   "st": 2,
+   "o": "pre",
    "y": "2027",
-   "la": "Continued to next session in Finance and Appropriations (10-Y 4-N)",
+   "la": "Carried over to the 2027 session",
    "tp": [
     "pm",
     "sb"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2069903,
-   "ld": "2026-03-09",
+   "ls": "https://legiscan.com/VA/bill/HB271/2026",
+   "sl": "https://lis.virginia.gov/bill-details/20261/HB271",
    "i": "2026-01-09",
    "sp": "Rep. Paul Krizek (D) and 2 cosponsors",
-   "ls": "https://legiscan.com/VA/bill/HB271/2026",
-   "sl": "https://lis.virginia.gov/bill-details/20261/HB271"
+   "ld": "2026-03-09"
   },
   {
    "j": "PA",
@@ -721,20 +739,20 @@
     "License and regulate"
    ],
    "st": 2,
-   "o": "active",
+   "o": "died",
    "y": "2025–26",
-   "la": "Referred to Gaming Oversight",
+   "la": "Died at the end of the 2025–26 session",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2148504,
-   "ld": "2026-05-08",
-   "i": "2026-05-08",
-   "c": "Gaming Oversight",
-   "sp": "Rep. Danilo Burgos (D) and 11 cosponsors",
    "ls": "https://legiscan.com/PA/bill/HB2497/2025",
-   "sl": "https://www.palegis.us/legislation/bills/2025/hb2497"
+   "sl": "https://www.palegis.us/legislation/bills/2025/hb2497",
+   "i": "2026-05-08",
+   "sp": "Rep. Danilo Burgos (D) and 11 cosponsors",
+   "c": "Gaming Oversight",
+   "ld": "2026-05-08"
   },
   {
    "j": "PA",
@@ -745,20 +763,20 @@
     "License and regulate"
    ],
    "st": 2,
-   "o": "active",
+   "o": "died",
    "y": "2025–26",
-   "la": "Referred to Consumer Protection, Technology & Utilities",
+   "la": "Died at the end of the 2025–26 session",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2156209,
-   "ld": "2026-07-22",
-   "i": "2026-07-22",
-   "c": "Consumer Protection, Technology and Utilities",
-   "sp": "Rep. Tarik Khan (D) and 23 cosponsors",
    "ls": "https://legiscan.com/PA/bill/HB2711/2025",
-   "sl": "https://www.palegis.us/legislation/bills/2025/hb2711"
+   "sl": "https://www.palegis.us/legislation/bills/2025/hb2711",
+   "i": "2026-07-22",
+   "sp": "Rep. Tarik Khan (D) and 23 cosponsors",
+   "c": "Consumer Protection, Technology and Utilities",
+   "ld": "2026-07-22"
   },
   {
    "j": "HI",
@@ -771,19 +789,19 @@
    "st": 3,
    "o": "died",
    "y": "2025–26",
-   "la": "Referred to CPN/EDT, JDC/WAM.",
+   "la": "Passed the House 49-0; the Senate never held a hearing",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
-   "ld": "2026-03-12",
+   "ld": "2026-03-10",
    "sp": "Rep. Scot Matayoshi (D) and 15 House Democrats",
    "nt": "A legislative gaming working group reports before the 2027 session, so expect the issue back.",
    "lid": 2094047,
-   "i": "2026-01-26",
-   "c": "Commerce and Consumer Protection",
    "ls": "https://legiscan.com/HI/bill/HB2198/2026",
-   "sl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2198&year=2026"
+   "sl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2198&year=2026",
+   "i": "2026-01-26",
+   "c": "Commerce and Consumer Protection"
   },
   {
    "j": "CA",
@@ -794,21 +812,21 @@
     "Minors and advertising"
    ],
    "st": 2,
-   "o": "active",
+   "o": "died",
    "y": "2025–26",
-   "la": "Re-referred to Com. on G.O.",
+   "la": "Failed at adjournment",
    "tp": [
     "pm",
     "sb"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2121694,
-   "ld": "2026-03-17",
-   "i": "2026-02-20",
-   "c": "Governmental Organization",
-   "sp": "Rep. Mia Bonta (D), Rep. Pilar Schiavo (D)",
    "ls": "https://legiscan.com/CA/bill/AB2617/2025",
-   "sl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2617"
+   "sl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2617",
+   "i": "2026-02-20",
+   "sp": "Rep. Mia Bonta (D), Rep. Pilar Schiavo (D)",
+   "c": "Governmental Organization",
+   "ld": "2026-03-17"
   },
   {
    "j": "IA",
@@ -827,6 +845,997 @@
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+  },
+  {
+   "j": "US",
+   "n": "HB 11166",
+   "t": "PROTECT Our Democracy Act",
+   "s": "Bars the president, vice president, Cabinet, members of Congress and Supreme Court justices from trading prediction markets, bars senior officials from contracts on political and geopolitical events, and requires disclosure of trades.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on the Judiciary, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-11-30",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2164675,
+   "ls": "https://legiscan.com/US/bill/HB11166/2025",
+   "u": "https://legiscan.com/US/bill/HB11166/2025"
+  },
+  {
+   "j": "US",
+   "n": "SB 4060",
+   "t": "Prediction Markets Security and Integrity Act of 2026",
+   "s": "Prediction Markets Security and Integrity Act of 2026.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Read twice and referred to the Committee on the Judiciary.",
+   "ld": "2026-03-11",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2132705,
+   "ls": "https://legiscan.com/US/bill/SB4060/2025",
+   "u": "https://legiscan.com/US/bill/SB4060/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "SB 4188",
+   "t": "Public Integrity in Financial Prediction Markets Act of 2026 (Senate)",
+   "s": "Public Integrity in Financial Prediction Markets Act of 2026.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+   "ld": "2026-03-25",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2138559,
+   "ls": "https://legiscan.com/US/bill/SB4188/2025",
+   "u": "https://legiscan.com/US/bill/SB4188/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HB 7004",
+   "t": "Public Integrity in Financial Prediction Markets Act of 2026 (House)",
+   "s": "Public Integrity in Financial Prediction Markets Act of 2026.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-01-09",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2070162,
+   "ls": "https://legiscan.com/US/bill/HB7004/2025",
+   "u": "https://legiscan.com/US/bill/HB7004/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "SB 5828",
+   "t": "OPSEC Act (Operational Protection from Speculative Event Contracts)",
+   "s": "OPSEC Act Operational Protection from Speculative Event Contracts Act.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Read twice and referred to the Committee on Armed Services.",
+   "ld": "2026-11-30",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2164709,
+   "ls": "https://legiscan.com/US/bill/SB5828/2025",
+   "u": "https://legiscan.com/US/bill/SB5828/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HB 8148",
+   "t": "Prediction Market RISK Act",
+   "s": "Prediction Market RISK Act Prediction Market Restrictions on Insider Speculation and Knowledge-Trading Act.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-03-27",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2139239,
+   "ls": "https://legiscan.com/US/bill/HB8148/2025",
+   "u": "https://legiscan.com/US/bill/HB8148/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HB 8838",
+   "t": "Congressional Prediction Market Ban Act of 2026",
+   "s": "Congressional Prediction Market Ban Act of 2026.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the House Committee on House Administration.",
+   "ld": "2026-05-14",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2150047,
+   "ls": "https://legiscan.com/US/bill/HB8838/2025",
+   "u": "https://legiscan.com/US/bill/HB8838/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HB 11092",
+   "t": "Policing Insider Trading in Prediction Markets Act of 2026",
+   "s": "Policing Insider Trading in Prediction Markets Act of 2026.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-11-19",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2164294,
+   "ls": "https://legiscan.com/US/bill/HB11092/2025",
+   "u": "https://legiscan.com/US/bill/HB11092/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HB 9367",
+   "t": "Stop Lawmakers From Predicting Act",
+   "s": "Stop Lawmakers From Predicting Act.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Ordered to be Reported (Amended) by the Yeas and Nays: 5 - 4.",
+   "ld": "2026-06-24",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2154288,
+   "ls": "https://legiscan.com/US/bill/HB9367/2025",
+   "u": "https://legiscan.com/US/bill/HB9367/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HB 10732",
+   "t": "No Betting on Your Own Race Act",
+   "s": "No Betting on Your Own Race Act.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the House Committee on House Administration.",
+   "ld": "2026-10-05",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2160023,
+   "ls": "https://legiscan.com/US/bill/HB10732/2025",
+   "u": "https://legiscan.com/US/bill/HB10732/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "SB 4017",
+   "t": "End Prediction Market Corruption Act",
+   "s": "End Prediction Market Corruption Act.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+   "ld": "2026-03-05",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2130181,
+   "ls": "https://legiscan.com/US/bill/SB4017/2025",
+   "u": "https://legiscan.com/US/bill/SB4017/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "SR 708",
+   "t": "Senate rule barring senators from trading prediction markets",
+   "s": "A resolution amending rule XXXVII of the Standing Rules of the Senate to prohibit Senators from trading on prediction markets.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "Resolution agreed to in Senate with amendments by Unanimous Consent. (consideration: CR S2151-2152, S2161; text: CR S2151-2152)",
+   "ld": "2026-04-30",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2147385,
+   "ls": "https://legiscan.com/US/bill/SR708/2025",
+   "u": "https://legiscan.com/US/bill/SR708/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HR 1263",
+   "t": "House rule barring members from certain prediction market contracts",
+   "s": "Amending the Rules of the House of Representatives to prohibit Members of the House from entering into certain agreements, contracts, or transactions with respect to prediction markets.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the Committee on Ethics, and in addition to the Committees on the Judiciary, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-05-07",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2148736,
+   "ls": "https://legiscan.com/US/bill/HR1263/2025",
+   "u": "https://legiscan.com/US/bill/HR1263/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HR 1248",
+   "t": "House rule barring members, officers and staff from certain prediction market contracts",
+   "s": "Amending the Rules of the House of Representatives to prohibit Members, officers, and employees of the House of Representatives from participating in prediction markets in certain cases, and for other purposes.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the Committee on Ethics, and in addition to the Committees on the Judiciary, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-04-30",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2147381,
+   "ls": "https://legiscan.com/US/bill/HR1248/2025",
+   "u": "https://legiscan.com/US/bill/HR1248/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HB 10109",
+   "t": "Wildfire Event Contract Prohibition Act",
+   "s": "Wildfire Event Contract Prohibition Act.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the Committee on Agriculture, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-08-17",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2157441,
+   "ls": "https://legiscan.com/US/bill/HB10109/2025",
+   "u": "https://legiscan.com/US/bill/HB10109/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HB 10951",
+   "t": "No Bets on Wildfires Act",
+   "s": "No Bets on Wildfires Act.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-10-29",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2161502,
+   "ls": "https://legiscan.com/US/bill/HB10951/2025",
+   "u": "https://legiscan.com/US/bill/HB10951/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HB 7840",
+   "t": "Event Contract Enforcement Act",
+   "s": "Event Contract Enforcement Act.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+   "ld": "2026-04-03",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2130218,
+   "ls": "https://legiscan.com/US/bill/HB7840/2025",
+   "u": "https://legiscan.com/US/bill/HB7840/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HB 8771",
+   "t": "Campaign Event Contract Integrity Act",
+   "s": "Campaign Event Contract Integrity Act.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+   "ld": "2026-06-15",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2149402,
+   "ls": "https://legiscan.com/US/bill/HB8771/2025",
+   "u": "https://legiscan.com/US/bill/HB8771/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HJR 230",
+   "t": "Congressional disapproval of a CFTC rule",
+   "s": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+   "ty": [
+    "License and regulate"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-12-11",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2167596,
+   "ls": "https://legiscan.com/US/bill/HJR230/2025",
+   "u": "https://legiscan.com/US/bill/HJR230/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "US",
+   "n": "HJR 231",
+   "t": "Congressional disapproval of a CFTC rule",
+   "s": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+   "ty": [
+    "License and regulate"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-12-11",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2167595,
+   "ls": "https://legiscan.com/US/bill/HJR231/2025",
+   "u": "https://legiscan.com/US/bill/HJR231/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "NJ",
+   "n": "A 5862",
+   "t": "Public officials and candidates on prediction markets",
+   "s": "Restricts participation of certain public officers and employees, and candidates for public office, in certain prediction markets.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Introduced, Referred to Assembly Tourism, Gaming and the Arts Committee",
+   "ld": "2026-12-03",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2163575,
+   "ls": "https://legiscan.com/NJ/bill/A5862/2026",
+   "u": "https://legiscan.com/NJ/bill/A5862/2026",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "MN",
+   "n": "SF 4511",
+   "t": "Prediction market wagering ban (Senate)",
+   "s": "Certain wagers and other activities regarding prediction markets prohibition provision and certain criminal convictions disqualifying for receiving a lawful gambling license provision.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Senate file first reading, referred to Commerce Finance and Policy",
+   "ld": "2026-05-04",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2133787,
+   "ls": "https://legiscan.com/MN/bill/SF4511/2025",
+   "u": "https://legiscan.com/MN/bill/SF4511/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "MN",
+   "n": "HF 4437",
+   "t": "Prediction market wagering ban (House)",
+   "s": "Wagers and other activities regarding prediction markets prohibited, criminal convictions made a disqualification for receiving a lawful gambling license, and criminal penalties provided.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Committee report, to adopt as amended and re-refer to Commerce Finance and Policy",
+   "ld": "2026-04-07",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2135594,
+   "ls": "https://legiscan.com/MN/bill/HF4437/2025",
+   "u": "https://legiscan.com/MN/bill/HF4437/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "MN",
+   "n": "SF 4760",
+   "t": "Public safety omnibus",
+   "s": "Omnibus Public Safety policy bill.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "Secretary of State, Filed ",
+   "ld": "2026-05-18",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2137040,
+   "ls": "https://legiscan.com/MN/bill/SF4760/2025",
+   "u": "https://legiscan.com/MN/bill/SF4760/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "CT",
+   "n": "HB 5038",
+   "t": "Prediction market platforms: users and ads under 21",
+   "s": "An Act Prohibiting Prediction Market Platforms From Allowing Use By Or Advertising To Consumers Under The Age Of Twenty-one.",
+   "ty": [
+    "Minors and advertising"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Public Hearing 02/18",
+   "ld": "2026-02-13",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2107959,
+   "ls": "https://legiscan.com/CT/bill/HB05038/2026",
+   "u": "https://legiscan.com/CT/bill/HB05038/2026",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "NY",
+   "n": "A 11660",
+   "t": "State employees and nonpublic information",
+   "s": "Prohibits certain employees with the state from using nonpublic information to gain advantage on prediction markets; establishes penalties for using nonpublic information on prediction markets.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "referred to governmental operations",
+   "ld": "2026-07-29",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2157351,
+   "ls": "https://legiscan.com/NY/bill/A11660/2025",
+   "u": "https://legiscan.com/NY/bill/A11660/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "NY",
+   "n": "A 9635",
+   "t": "Prediction markets and officers of state agencies (Assembly)",
+   "s": "Restricts the use of prediction markets and/or mobile sports wagering platforms by officers or employees of a state agency, members of the legislature or legislative employees when using information acquired by such public officer in the course of their official duties.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "referred to governmental operations",
+   "ld": "2026-01-21",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2089310,
+   "ls": "https://legiscan.com/NY/bill/A09635/2025",
+   "u": "https://legiscan.com/NY/bill/A09635/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "NY",
+   "n": "S 9825",
+   "t": "Prediction markets and officers of state agencies (Senate)",
+   "s": "Restricts the use of prediction markets and/or mobile sports wagering platforms by officers or employees of a state agency, members of the legislature or legislative employees when using information acquired by such public officer in the course of their official duties.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "REFERRED TO ETHICS AND INTERNAL GOVERNANCE",
+   "ld": "2026-04-07",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2141505,
+   "ls": "https://legiscan.com/NY/bill/S09825/2025",
+   "u": "https://legiscan.com/NY/bill/S09825/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "NY",
+   "n": "A 10712",
+   "t": "No Gambling Ads for Kids Act (Assembly)",
+   "s": "Enacts the \"no gambling ads for kids act\" under which certain covered platforms and social media platforms are prohibited from advertising a service permitting gaming-related gambling, predictive market wagering, online sweepstakes gaming, sports-related gambling, and/or traditional online gambling to minors.",
+   "ty": [
+    "Minors and advertising"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "referred to consumer affairs and protection",
+   "ld": "2026-03-26",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2138836,
+   "ls": "https://legiscan.com/NY/bill/A10712/2025",
+   "u": "https://legiscan.com/NY/bill/A10712/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "NY",
+   "n": "S 10092",
+   "t": "No Gambling Ads for Kids Act (Senate)",
+   "s": "Enacts the \"no gambling ads for kids act\" under which certain covered platforms and social media platforms are prohibited from advertising a service permitting gaming-related gambling, predictive market wagering, online sweepstakes gaming, sports-related gambling, and/or traditional online gambling to minors.",
+   "ty": [
+    "Minors and advertising"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "referred to consumer affairs and protection",
+   "ld": "2026-06-01",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2146084,
+   "ls": "https://legiscan.com/NY/bill/S10092/2025",
+   "u": "https://legiscan.com/NY/bill/S10092/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "IN",
+   "n": "SB 39",
+   "t": "Prediction market wagers by judicial officers",
+   "s": "Prediction market wagers by judicial persons.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "pre",
+   "y": "2027",
+   "la": "First reading: referred to Committee on Judiciary",
+   "ld": "2027-01-19",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2169815,
+   "ls": "https://legiscan.com/IN/bill/SB0039/2027",
+   "u": "https://legiscan.com/IN/bill/SB0039/2027",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "PA",
+   "n": "SR 276",
+   "t": "Resolution urging Congress to ban insider trading and prediction market betting",
+   "s": "Urging the Congress of the United States to ban insider stock trading and betting in prediction markets.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to Banking & Insurance",
+   "ld": "2026-04-23",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2145506,
+   "ls": "https://legiscan.com/PA/bill/SR276/2025",
+   "u": "https://legiscan.com/PA/bill/SR276/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "CA",
+   "n": "AB 1840",
+   "t": "Political Reform Act: prediction market contracts",
+   "s": "Political Reform Act of 1974: prediction market contracts.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "In committee: Set, second hearing. Hearing canceled at the request of author.",
+   "ld": "2026-04-09",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2114708,
+   "ls": "https://legiscan.com/CA/bill/AB1840/2025",
+   "u": "https://legiscan.com/CA/bill/AB1840/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "CA",
+   "n": "AB 2446",
+   "t": "Attorney General investigations of prediction market wagering",
+   "s": "Attorney General: investigations: prediction market wagering.",
+   "ty": [
+    "Integrity and criminal"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Re-referred to Com. on G.O.",
+   "ld": "2026-03-24",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2121523,
+   "ls": "https://legiscan.com/CA/bill/AB2446/2025",
+   "u": "https://legiscan.com/CA/bill/AB2446/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "CA",
+   "n": "AB 80",
+   "t": "Political Reform Act: conflicts of interest and prediction markets",
+   "s": "Political Reform Act of 1974: conflicts of interest.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "pre",
+   "y": "2027",
+   "la": "From printer. May be heard in committee January 11.",
+   "ld": "2026-12-12",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2167590,
+   "ls": "https://legiscan.com/CA/bill/AB80/2027",
+   "u": "https://legiscan.com/CA/bill/AB80/2027",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "VT",
+   "n": "H 913",
+   "t": "Prohibiting certain prediction market securities",
+   "s": "An act relating to prohibiting certain prediction markets securities.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Read first time and referred to the Committee on Government Operations and Military Affairs",
+   "ld": "2026-02-25",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2123292,
+   "ls": "https://legiscan.com/VT/bill/H0913/2025",
+   "u": "https://legiscan.com/VT/bill/H0913/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "GA",
+   "n": "SB 571",
+   "t": "Online safety: age verification for gambling content",
+   "s": "Online Internet Safety; age verification to access gambling content on the internet; require.",
+   "ty": [
+    "Minors and advertising"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Senate Read and Referred",
+   "ld": "2026-02-25",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2123520,
+   "ls": "https://legiscan.com/GA/bill/SB571/2025",
+   "u": "https://legiscan.com/GA/bill/SB571/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "IL",
+   "n": "SB 4168",
+   "t": "Prediction Markets Regulation and Taxation Act",
+   "s": "PREDICTION MARKETS REGULATION.",
+   "ty": [
+    "License and regulate",
+    "Tax"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Added as Chief Co-Sponsor Sen. Cristina Castro",
+   "ld": "2026-03-11",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2129911,
+   "ls": "https://legiscan.com/IL/bill/SB4168/2025",
+   "u": "https://legiscan.com/IL/bill/SB4168/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "IL",
+   "n": "SB 4230",
+   "t": "Repeal of the exchange wager tax (Senate)",
+   "s": "SPORTS WAGERING-EXCHANGE TAX.",
+   "ty": [
+    "Tax"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to Assignments",
+   "ld": "2026-11-13",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2163364,
+   "ls": "https://legiscan.com/IL/bill/SB4230/2025",
+   "u": "https://legiscan.com/IL/bill/SB4230/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "IL",
+   "n": "HB 5811",
+   "t": "Sports wagering exchange tax (House)",
+   "s": "SPORTS WAGERING-EXCHANGE TAX.",
+   "ty": [
+    "Tax"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to Rules Committee",
+   "ld": "2026-11-17",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2157816,
+   "ls": "https://legiscan.com/IL/bill/HB5811/2025",
+   "u": "https://legiscan.com/IL/bill/HB5811/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "NH",
+   "n": "SB 18",
+   "t": "Threats or bribes to coaches, officials and athletes, including event contracts",
+   "s": "Relative to threats or bribes to coaches, officials, and student-athletes related to the outcome of or performance in a sporting event.",
+   "ty": [
+    "Integrity and criminal"
+   ],
+   "st": 2,
+   "o": "pre",
+   "y": "2027",
+   "la": "To Be Introduced 01/06/2027 and Referred to Judiciary; Senate Journal 2",
+   "ld": "2026-12-09",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2169221,
+   "ls": "https://legiscan.com/NH/bill/SB18/2027",
+   "u": "https://legiscan.com/NH/bill/SB18/2027",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "KY",
+   "n": "HB 869",
+   "t": "Economic development: prediction market language",
+   "s": "Removed a line from HB 757 saying Kentucky did not intend to legalize prediction market activity.",
+   "ty": [
+    "Tax"
+   ],
+   "st": 5,
+   "o": "enacted",
+   "y": "2025–26",
+   "la": "signed by Governor (Acts Ch. 198)",
+   "ld": "2026-04-27",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2128442,
+   "ls": "https://legiscan.com/KY/bill/HB869/2026",
+   "u": "https://legiscan.com/KY/bill/HB869/2026",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "MN",
+   "n": "SF 4223",
+   "t": "Candidates betting on their own elections",
+   "s": "Omnibus Elections policy provisions.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Third reading Passed as amended",
+   "ld": "2026-04-23",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2130570,
+   "ls": "https://legiscan.com/MN/bill/SF4223/2025",
+   "u": "https://legiscan.com/MN/bill/SF4223/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "IL",
+   "n": "HB 5814",
+   "t": "Exchange wager tax repeal and fantasy contests (House)",
+   "s": "SPORTS WAGERING-FANTASY MKT.",
+   "ty": [
+    "Tax"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to Rules Committee",
+   "ld": "2026-11-17",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "lid": 2158533,
+   "ls": "https://legiscan.com/IL/bill/HB5814/2025",
+   "u": "https://legiscan.com/IL/bill/HB5814/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "IL",
+   "n": "SB 4231",
+   "t": "Exchange wager tax repeal and fantasy contests (Senate)",
+   "s": "SPORTS WAGERING-FANTASY MKT.",
+   "ty": [
+    "Tax"
+   ],
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "la": "Referred to Assignments",
+   "ld": "2026-11-13",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "lid": 2163488,
+   "ls": "https://legiscan.com/IL/bill/SB4231/2025",
+   "u": "https://legiscan.com/IL/bill/SB4231/2025",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "VA",
+   "n": "SB 195",
+   "t": "State Gaming Commission with prediction market study (Senate)",
+   "s": "Gaming Commission; established, penalties, report.",
+   "ty": [
+    "Study"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Fiscal Impact Statement from Department of Planning and Budget (SB195)",
+   "ld": "2026-02-10",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "lid": 2070217,
+   "ls": "https://legiscan.com/VA/bill/SB195/2026",
+   "u": "https://legiscan.com/VA/bill/SB195/2026",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+  },
+  {
+   "j": "VA",
+   "n": "SB 609",
+   "t": "Lottery and Gaming Authority with prediction market study",
+   "s": "Virginia Lottery and Gaming Authority; established, definitions, prohibited acts, etc.",
+   "ty": [
+    "Study"
+   ],
+   "st": 2,
+   "o": "died",
+   "y": "2025–26",
+   "la": "Failed to Pass from conference",
+   "ld": "2026-03-14",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "lid": 2085762,
+   "ls": "https://legiscan.com/VA/bill/SB609/2026",
+   "u": "https://legiscan.com/VA/bill/SB609/2026",
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
   }
  ],
  "watch": [
@@ -836,13 +1845,6 @@
    "w": "Sen. Ted Cruz (R-TX), Senate Commerce chair",
    "p": "Would stop federally regulated markets from offering gambling-type event contracts, including sports, unless a state or tribe authorizes them. Announced for after the midterms.",
    "u": "https://news.bgov.com/securities-law/cruz-bill-would-allow-state-jurisdiction-over-prediction-markets"
-  },
-  {
-   "j": "US",
-   "h": "PROTECT Our Democracy Act",
-   "w": "Rep. Jason Crow (D-CO), Rep. Mike Levin (D-CA)",
-   "p": "Would bar the president, vice president, Cabinet, members of Congress and Supreme Court justices from trading prediction markets, and require top officials to disclose all trades. Announced Dec. 1; not yet confirmed as filed.",
-   "u": "https://theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189"
   },
   {
    "j": "OR",

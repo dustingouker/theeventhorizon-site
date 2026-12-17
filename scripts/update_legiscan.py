@@ -68,14 +68,22 @@ def save(path, obj):
         f.write("\n")
 
 
-def norm(num):
-    """'S. 4160' / 'SB 1252' / 'A 4689 / S 3692' -> list of keys like 'S4160'."""
+CANON = {"S": "SB", "H": "HB"}
+
+
+def norm(num, ours=True):
+    """'S. 4160' / 'SB 1252' / 'A 4689 / S 3692' / 'A09251' -> keys like 'SB4160', 'A9251'.
+    On our side 'H.R.' means a House bill (LegiScan HB); on LegiScan's side HR is a resolution."""
     out = []
     for part in str(num).split("/"):
-        k = re.sub(r"[^A-Z0-9]", "", part.upper())
-        k = re.sub(r"^HR(?=\d)", "HB", k)  # US House bills: LegiScan uses HB
-        if re.search(r"\d", k):
-            out.append(k)
+        m = re.match(r"\s*([A-Za-z][A-Za-z. ]*?)\s*0*(\d+)", part)
+        if not m:
+            continue
+        letters = re.sub(r"[^A-Z]", "", m.group(1).upper())
+        if ours and letters == "HR":
+            letters = "HB"
+        letters = CANON.get(letters, letters)
+        out.append(letters + m.group(2))
     return out
 
 
@@ -99,33 +107,50 @@ def sponsors(bill):
     return txt
 
 
-def stage_and_outcome(bill, rec):
+def stage_and_outcome(bill, rec, last_action=""):
+    """Never moves a bill backwards, and never revives one a person marked dead or dropped."""
     status = bill.get("status") or 1
     sess = bill.get("session") or {}
+    cur = rec.get("st", 0)
     if status == 4:
         return 5, "enacted"
     if status in (5, 6):
-        return rec.get("st", 2), "died"
-    st = {1: 2 if bill.get("committee") else 1, 2: 3, 3: 4}.get(status, rec.get("st", 1))
-    if sess.get("sine_die") == 1:
+        return cur, "died"
+    st = max(cur, {1: 2 if bill.get("committee") else 1, 2: 3, 3: 4}.get(status, cur))
+    if rec.get("o") in ("died", "dropped", "enacted"):
+        return st, rec["o"]
+    if re.search(r"continued to (the )?next session|carried over|carryover", last_action, re.I):
+        return st, "pre"
+    ended = sess.get("sine_die") == 1 and int(sess.get("year_end") or 9999) < datetime.date.today().year
+    if ended:
         return st, "died"
-    if sess.get("prefile") == 1:
+    if sess.get("prefile") == 1 and status == 1:
         return 0, "pre"
-    return st, rec.get("o") if rec.get("o") in ("pre",) and st <= 2 else "active"
+    return st, rec.get("o") if rec.get("o") == "pre" else "active"
+
+
+def tidy(action):
+    """'REFERRED TO RULES' -> 'Referred to rules'."""
+    action = (action or "").strip()
+    if action.isupper():
+        action = action.capitalize()
+    return action
 
 
 def apply_bill(rec, bill):
     """Update the factual fields of a tracker record from a getBill result."""
     changed = {}
     hist = sorted(bill.get("history") or [], key=lambda h: h.get("date", ""))
+    new = {}
+    la = ""
     if hist:
         last = hist[-1]
-        new = {"la": last.get("action", "").strip(), "ld": last.get("date", "")}
+        la = tidy(last.get("action"))
+        if last.get("date", "") > (rec.get("ld") or ""):  # keep a same-day or newer hand-written last action
+            new.update(la=la, ld=last.get("date", ""))
         if not rec.get("i"):
             new["i"] = hist[0].get("date", "")
-    else:
-        new = {}
-    st, o = stage_and_outcome(bill, rec)
+    st, o = stage_and_outcome(bill, rec, la)
     new.update({"st": st, "o": o})
     if bill.get("committee"):
         new["c"] = bill["committee"].get("name", "")
@@ -177,7 +202,7 @@ def main():
     for bid, h in hits.items():
         if bid in by_lid:
             continue
-        for k in norm(h.get("bill_number", "")):
+        for k in norm(h.get("bill_number", ""), ours=False):
             rec = by_num.get((h["state"], k))
             if rec and not rec.get("lid"):
                 rec["lid"] = int(bid)
