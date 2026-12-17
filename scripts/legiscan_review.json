@@ -1,0 +1,1642 @@
+{
+ "pending": [
+  {
+   "bill_id": 2051964,
+   "j": "NY",
+   "n": "A09251",
+   "t": "Provides for requirements and restrictions on prediction markets.",
+   "la": "print number 9251b",
+   "ld": "2026-08-17",
+   "ls": "https://legiscan.com/NY/bill/A09251/2025",
+   "sl": "https://legiscan.com/NY/text/A09251/2025",
+   "relevance": 100,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2132705,
+   "j": "US",
+   "n": "SB4060",
+   "t": "Prediction Markets Security and Integrity Act of 2026",
+   "la": "Read twice and referred to the Committee on the Judiciary.",
+   "ld": "2026-03-11",
+   "ls": "https://legiscan.com/US/bill/SB4060/2025",
+   "sl": "https://legiscan.com/US/text/SB4060/2025",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2153277,
+   "j": "NJ",
+   "n": "S4447",
+   "t": "Establishes surtax on certain incomes derived from operation of prediction markets.",
+   "la": "Reported from Senate Committee as a Substitute, 2nd Reading",
+   "ld": "2026-06-28",
+   "ls": "https://legiscan.com/NJ/bill/S4447/2026",
+   "sl": "https://legiscan.com/NJ/text/S4447/2026",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2120522,
+   "j": "NJ",
+   "n": "S3692",
+   "t": "Prohibits operation of certain prediction markets in this State; authorizes athletic event markets operating in compliance with sports wagering regulations; establishes public awareness campaign.",
+   "la": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+   "ld": "2026-02-24",
+   "ls": "https://legiscan.com/NJ/bill/S3692/2026",
+   "sl": "https://legiscan.com/NJ/text/S3692/2026",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2131701,
+   "j": "NY",
+   "n": "S09414",
+   "t": "Enacts the oversight and regulation of activity for contracts linked to events (ORACLE) act to provide for requirements and restrictions on prediction markets.",
+   "la": "REPORTED AND COMMITTED TO FINANCE",
+   "ld": "2026-05-20",
+   "ls": "https://legiscan.com/NY/bill/S09414/2025",
+   "sl": "https://legiscan.com/NY/text/S09414/2025",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2163575,
+   "j": "NJ",
+   "n": "A5862",
+   "t": "Restricts participation of certain public officers and employees, and candidates for public office, in certain prediction markets.",
+   "la": "Introduced, Referred to Assembly Tourism, Gaming and the Arts Committee",
+   "ld": "2026-12-03",
+   "ls": "https://legiscan.com/NJ/bill/A5862/2026",
+   "sl": "https://legiscan.com/NJ/text/A5862/2026",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2133787,
+   "j": "MN",
+   "n": "SF4511",
+   "t": "Certain wagers and other activities regarding prediction markets prohibition provision and certain criminal convictions disqualifying for receiving a lawful gambling license provision",
+   "la": "Senate file first reading, referred to Commerce Finance and Policy",
+   "ld": "2026-05-04",
+   "ls": "https://legiscan.com/MN/bill/SF4511/2025",
+   "sl": "https://legiscan.com/MN/text/SF4511/2025",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2107959,
+   "j": "CT",
+   "n": "HB05038",
+   "t": "An Act Prohibiting Prediction Market Platforms From Allowing Use By Or Advertising To Consumers Under The Age Of Twenty-one.",
+   "la": "Public Hearing 02/18",
+   "ld": "2026-02-13",
+   "ls": "https://legiscan.com/CT/bill/HB05038/2026",
+   "sl": "https://legiscan.com/CT/text/HB05038/2026",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2138559,
+   "j": "US",
+   "n": "SB4188",
+   "t": "Public Integrity in Financial Prediction Markets Act of 2026",
+   "la": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+   "ld": "2026-03-25",
+   "ls": "https://legiscan.com/US/bill/SB4188/2025",
+   "sl": "https://legiscan.com/US/text/SB4188/2025",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2129911,
+   "j": "IL",
+   "n": "SB4168",
+   "t": "PREDICTION MARKETS REGULATION",
+   "la": "Added as Chief Co-Sponsor Sen. Cristina Castro",
+   "ld": "2026-03-11",
+   "ls": "https://legiscan.com/IL/bill/SB4168/2025",
+   "sl": "https://legiscan.com/IL/text/SB4168/2025",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\"",
+    "\"event contracts\"",
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2155937,
+   "j": "US",
+   "n": "HB9706",
+   "t": "Facial Recognition to Protect Children Act",
+   "la": "Referred to the Committee on Agriculture, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-07-15",
+   "ls": "https://legiscan.com/US/bill/HB9706/2025",
+   "sl": "https://legiscan.com/US/text/HB9706/2025",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"designated contract market\"",
+    "\"event contract\"",
+    "\"event contracts\"",
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2164709,
+   "j": "US",
+   "n": "SB5828",
+   "t": "OPSEC Act Operational Protection from Speculative Event Contracts Act",
+   "la": "Read twice and referred to the Committee on Armed Services.",
+   "ld": "2026-11-30",
+   "ls": "https://legiscan.com/US/bill/SB5828/2025",
+   "sl": "https://legiscan.com/US/text/SB5828/2025",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2135594,
+   "j": "MN",
+   "n": "HF4437",
+   "t": "Wagers and other activities regarding prediction markets prohibited, criminal convictions made a disqualification for receiving a lawful gambling license, and criminal penalties provided.",
+   "la": "Committee report, to adopt as amended and re-refer to Commerce Finance and Policy",
+   "ld": "2026-04-07",
+   "ls": "https://legiscan.com/MN/bill/HF4437/2025",
+   "sl": "https://legiscan.com/MN/text/HF4437/2025",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2164675,
+   "j": "US",
+   "n": "HB11166",
+   "t": "PROTECT Our Democracy Act Prohibiting Representatives and Officials from Trading Event Contracts Threatening our Democracy Act",
+   "la": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on the Judiciary, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-11-30",
+   "ls": "https://legiscan.com/US/bill/HB11166/2025",
+   "sl": "https://legiscan.com/US/text/HB11166/2025",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"designated contract market\"",
+    "\"event contract\"",
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2131604,
+   "j": "SC",
+   "n": "S1001",
+   "t": "Retail Alcoholic Beverage Caterer License",
+   "la": "Scrivener's error corrected",
+   "ld": "2026-06-15",
+   "ls": "https://legiscan.com/SC/bill/S1001/2025",
+   "sl": "https://legiscan.com/SC/text/S1001/2025",
+   "relevance": 99,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2073201,
+   "j": "NY",
+   "n": "S08889",
+   "t": "Requires a license from the department of financial services to operate a prediction market; defines \"prediction market\" as any platform, electronic or physical, that allows participants to place wagers, trades, or financial positions on the outcome of future events, including but not limited to political, economic, weather, or other contingencies, where payouts are tied to event outcomes; provides for standards of conduct and enforcement authority by the department of financial services.",
+   "la": "REFERRED TO BANKS",
+   "ld": "2026-01-13",
+   "ls": "https://legiscan.com/NY/bill/S08889/2025",
+   "sl": "https://legiscan.com/NY/text/S08889/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2147127,
+   "j": "NC",
+   "n": "H1171",
+   "t": "Prohibit Gambling in Prediction Markets",
+   "la": "Ref To Com On Rules, Calendar, and Operations of the House",
+   "ld": "2026-05-04",
+   "ls": "https://legiscan.com/NC/bill/H1171/2025",
+   "sl": "https://legiscan.com/NC/text/H1171/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2139239,
+   "j": "US",
+   "n": "HB8148",
+   "t": "Prediction Market RISK Act Prediction Market Restrictions on Insider Speculation and Knowledge-Trading Act",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-03-27",
+   "ls": "https://legiscan.com/US/bill/HB8148/2025",
+   "sl": "https://legiscan.com/US/text/HB8148/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2070162,
+   "j": "US",
+   "n": "HB7004",
+   "t": "Public Integrity in Financial Prediction Markets Act of 2026",
+   "la": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-01-09",
+   "ls": "https://legiscan.com/US/bill/HB7004/2025",
+   "sl": "https://legiscan.com/US/text/HB7004/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2150047,
+   "j": "US",
+   "n": "HB8838",
+   "t": "Congressional Prediction Market Ban Act of 2026",
+   "la": "Referred to the House Committee on House Administration.",
+   "ld": "2026-05-14",
+   "ls": "https://legiscan.com/US/bill/HB8838/2025",
+   "sl": "https://legiscan.com/US/text/HB8838/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2164294,
+   "j": "US",
+   "n": "HB11092",
+   "t": "Policing Insider Trading in Prediction Markets Act of 2026",
+   "la": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-11-19",
+   "ls": "https://legiscan.com/US/bill/HB11092/2025",
+   "sl": "https://legiscan.com/US/text/HB11092/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2155314,
+   "j": "US",
+   "n": "HB9560",
+   "t": "No Profiting from Public Service Act",
+   "la": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-06-30",
+   "ls": "https://legiscan.com/US/bill/HB9560/2025",
+   "sl": "https://legiscan.com/US/text/HB9560/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2138981,
+   "j": "US",
+   "n": "HB8123",
+   "t": "STOP Corrupt Bets Act of 2026 Stop Trading On Predictions and Corrupt Bets Act of 2026",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-03-26",
+   "ls": "https://legiscan.com/US/bill/HB8123/2025",
+   "sl": "https://legiscan.com/US/text/HB8123/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2139036,
+   "j": "US",
+   "n": "SB4226",
+   "t": "STOP Corrupt Bets Act of 2026 Stop Trading On Predictions and Corrupt Bets Act of 2026",
+   "la": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+   "ld": "2026-03-26",
+   "ls": "https://legiscan.com/US/bill/SB4226/2025",
+   "sl": "https://legiscan.com/US/text/SB4226/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2138493,
+   "j": "US",
+   "n": "HB8076",
+   "t": "PREDICT Act Preventing Real-time Exploitation and Deceptive Insider Congressional Trading Act",
+   "la": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-03-25",
+   "ls": "https://legiscan.com/US/bill/HB8076/2025",
+   "sl": "https://legiscan.com/US/text/HB8076/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2158306,
+   "j": "US",
+   "n": "HB10450",
+   "t": "REVEAL Act Revealing Egregious Violators of Ethics and the Law Act",
+   "la": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-09-16",
+   "ls": "https://legiscan.com/US/bill/HB10450/2025",
+   "sl": "https://legiscan.com/US/text/HB10450/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2154288,
+   "j": "US",
+   "n": "HB9367",
+   "t": "Stop Lawmakers From Predicting Act",
+   "la": "Ordered to be Reported (Amended) by the Yeas and Nays: 5 - 4.",
+   "ld": "2026-06-24",
+   "ls": "https://legiscan.com/US/bill/HB9367/2025",
+   "sl": "https://legiscan.com/US/text/HB9367/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2160023,
+   "j": "US",
+   "n": "HB10732",
+   "t": "No Betting on Your Own Race Act",
+   "la": "Referred to the House Committee on House Administration.",
+   "ld": "2026-10-05",
+   "ls": "https://legiscan.com/US/bill/HB10732/2025",
+   "sl": "https://legiscan.com/US/text/HB10732/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\"",
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2142466,
+   "j": "MN",
+   "n": "HF4949",
+   "t": "Sports and events reimbursement program established, and reports required.",
+   "la": "Author added Davids",
+   "ld": "2026-05-04",
+   "ls": "https://legiscan.com/MN/bill/HF4949/2025",
+   "sl": "https://legiscan.com/MN/text/HF4949/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2142316,
+   "j": "MN",
+   "n": "SF5101",
+   "t": "Sports and events reimbursement program establishment",
+   "la": "Author added Frentz",
+   "ld": "2026-04-22",
+   "ls": "https://legiscan.com/MN/bill/SF5101/2025",
+   "sl": "https://legiscan.com/MN/text/SF5101/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2125381,
+   "j": "SC",
+   "n": "H5281",
+   "t": "Caterer License",
+   "la": "Referred to Committee on Judiciary",
+   "ld": "2026-02-26",
+   "ls": "https://legiscan.com/SC/bill/H5281/2025",
+   "sl": "https://legiscan.com/SC/text/H5281/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2157351,
+   "j": "NY",
+   "n": "A11660",
+   "t": "Prohibits certain employees with the state from using nonpublic information to gain advantage on prediction markets; establishes penalties for using nonpublic information on prediction markets.",
+   "la": "referred to governmental operations",
+   "ld": "2026-07-29",
+   "ls": "https://legiscan.com/NY/bill/A11660/2025",
+   "sl": "https://legiscan.com/NY/text/A11660/2025",
+   "relevance": 97,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2169815,
+   "j": "IN",
+   "n": "SB0039",
+   "t": "Prediction market wagers by judicial persons.",
+   "la": "First reading: referred to Committee on Judiciary",
+   "ld": "2027-01-19",
+   "ls": "https://legiscan.com/IN/bill/SB0039/2027",
+   "sl": "https://legiscan.com/IN/text/SB0039/2027",
+   "relevance": 97,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2145506,
+   "j": "PA",
+   "n": "SR276",
+   "t": "Urging the Congress of the United States to ban insider stock trading and betting in prediction markets.",
+   "la": "Referred to Banking & Insurance",
+   "ld": "2026-04-23",
+   "ls": "https://legiscan.com/PA/bill/SR276/2025",
+   "sl": "https://legiscan.com/PA/text/SR276/2025",
+   "relevance": 97,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2152349,
+   "j": "US",
+   "n": "HB9082",
+   "t": "Honesty and Trust in Service Act",
+   "la": "Referred to the House Committee on Armed Services.",
+   "ld": "2026-05-29",
+   "ls": "https://legiscan.com/US/bill/HB9082/2025",
+   "sl": "https://legiscan.com/US/text/HB9082/2025",
+   "relevance": 97,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2169221,
+   "j": "NH",
+   "n": "SB18",
+   "t": "Relative to threats or bribes to coaches, officials, and student-athletes related to the outcome of or performance in a sporting event.",
+   "la": "To Be Introduced 01/06/2027 and Referred to Judiciary; Senate Journal 2",
+   "ld": "2026-12-09",
+   "ls": "https://legiscan.com/NH/bill/SB18/2027",
+   "sl": "https://legiscan.com/NH/text/SB18/2027",
+   "relevance": 97,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\"",
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2114708,
+   "j": "CA",
+   "n": "AB1840",
+   "t": "Political Reform Act of 1974: prediction market contracts.",
+   "la": "In committee: Set, second hearing. Hearing canceled at the request of author.",
+   "ld": "2026-04-09",
+   "ls": "https://legiscan.com/CA/bill/AB1840/2025",
+   "sl": "https://legiscan.com/CA/text/AB1840/2025",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2150750,
+   "j": "US",
+   "n": "HB8912",
+   "t": "Campaign Funds Integrity Act of 2026",
+   "la": "Referred to the House Committee on House Administration.",
+   "ld": "2026-05-19",
+   "ls": "https://legiscan.com/US/bill/HB8912/2025",
+   "sl": "https://legiscan.com/US/text/HB8912/2025",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2092067,
+   "j": "TN",
+   "n": "HB2079",
+   "t": "AN ACT to amend Tennessee Code Annotated, Title 39, relative to criminal offenses against property.",
+   "la": "Comp. became Pub. Ch. 1109",
+   "ld": "2026-05-27",
+   "ls": "https://legiscan.com/TN/bill/HB2079/2025",
+   "sl": "https://legiscan.com/TN/text/HB2079/2025",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2118439,
+   "j": "CT",
+   "n": "HB05229",
+   "t": "An Act Concerning Gaming.",
+   "la": "Signed by the Governor",
+   "ld": "2026-05-19",
+   "ls": "https://legiscan.com/CT/bill/HB05229/2026",
+   "sl": "https://legiscan.com/CT/text/HB05229/2026",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2121523,
+   "j": "CA",
+   "n": "AB2446",
+   "t": "Attorney General: investigations: prediction market wagering.",
+   "la": "Re-referred to Com. on G.O.",
+   "ld": "2026-03-24",
+   "ls": "https://legiscan.com/CA/bill/AB2446/2025",
+   "sl": "https://legiscan.com/CA/text/AB2446/2025",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2167595,
+   "j": "US",
+   "n": "HJR231",
+   "t": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-12-11",
+   "ls": "https://legiscan.com/US/bill/HJR231/2025",
+   "sl": "https://legiscan.com/US/text/HJR231/2025",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2167596,
+   "j": "US",
+   "n": "HJR230",
+   "t": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-12-11",
+   "ls": "https://legiscan.com/US/bill/HJR230/2025",
+   "sl": "https://legiscan.com/US/text/HJR230/2025",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2157441,
+   "j": "US",
+   "n": "HB10109",
+   "t": "Wildfire Event Contract Prohibition Act",
+   "la": "Referred to the Committee on Agriculture, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-08-17",
+   "ls": "https://legiscan.com/US/bill/HB10109/2025",
+   "sl": "https://legiscan.com/US/text/HB10109/2025",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\"",
+    "\"event contracts\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2130218,
+   "j": "US",
+   "n": "HB7840",
+   "t": "Event Contract Enforcement Act",
+   "la": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+   "ld": "2026-04-03",
+   "ls": "https://legiscan.com/US/bill/HB7840/2025",
+   "sl": "https://legiscan.com/US/text/HB7840/2025",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\"",
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2093582,
+   "j": "UT",
+   "n": "SB0197",
+   "t": "Transportation Funding and Governance Amendments",
+   "la": "Governor Signed in Lieutenant Governor's office for filing",
+   "ld": "2026-03-26",
+   "ls": "https://legiscan.com/UT/bill/SB0197/2026",
+   "sl": "https://legiscan.com/UT/text/SB0197/2026",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2123292,
+   "j": "VT",
+   "n": "H0913",
+   "t": "An act relating to prohibiting certain prediction markets securities",
+   "la": "Read first time and referred to the Committee on Government Operations and Military Affairs",
+   "ld": "2026-02-25",
+   "ls": "https://legiscan.com/VT/bill/H0913/2025",
+   "sl": "https://legiscan.com/VT/text/H0913/2025",
+   "relevance": 95,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2157728,
+   "j": "US",
+   "n": "HB10199",
+   "t": "Sell Your Stocks or Step Down Act",
+   "la": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-08-31",
+   "ls": "https://legiscan.com/US/bill/HB10199/2025",
+   "sl": "https://legiscan.com/US/text/HB10199/2025",
+   "relevance": 95,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"designated contract market\"",
+    "\"event contract\"",
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2149402,
+   "j": "US",
+   "n": "HB8771",
+   "t": "Campaign Event Contract Integrity Act",
+   "la": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+   "ld": "2026-06-15",
+   "ls": "https://legiscan.com/US/bill/HB8771/2025",
+   "sl": "https://legiscan.com/US/text/HB8771/2025",
+   "relevance": 95,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\"",
+    "\"event contracts\"",
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2089310,
+   "j": "NY",
+   "n": "A09635",
+   "t": "Restricts the use of prediction markets and/or mobile sports wagering platforms by officers or employees of a state agency, members of the legislature or legislative employees when using information acquired by such public officer in the course of their official duties.",
+   "la": "referred to governmental operations",
+   "ld": "2026-01-21",
+   "ls": "https://legiscan.com/NY/bill/A09635/2025",
+   "sl": "https://legiscan.com/NY/text/A09635/2025",
+   "relevance": 95,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\"",
+    "Kalshi",
+    "Polymarket"
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2141505,
+   "j": "NY",
+   "n": "S09825",
+   "t": "Restricts the use of prediction markets and/or mobile sports wagering platforms by officers or employees of a state agency, members of the legislature or legislative employees when using information acquired by such public officer in the course of their official duties.",
+   "la": "REFERRED TO ETHICS AND INTERNAL GOVERNANCE",
+   "ld": "2026-04-07",
+   "ls": "https://legiscan.com/NY/bill/S09825/2025",
+   "sl": "https://legiscan.com/NY/text/S09825/2025",
+   "relevance": 95,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\"",
+    "Kalshi",
+    "Polymarket"
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2161502,
+   "j": "US",
+   "n": "HB10951",
+   "t": "No Bets on Wildfires Act",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-10-29",
+   "ls": "https://legiscan.com/US/bill/HB10951/2025",
+   "sl": "https://legiscan.com/US/text/HB10951/2025",
+   "relevance": 95,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2128442,
+   "j": "KY",
+   "n": "HB869",
+   "t": "AN ACT relating to fiscal matters and declaring an emergency.",
+   "la": "signed by Governor (Acts Ch. 198)",
+   "ld": "2026-04-27",
+   "ls": "https://legiscan.com/KY/bill/HB869/2026",
+   "sl": "https://legiscan.com/KY/text/HB869/2026",
+   "relevance": 94,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"designated contract market\"",
+    "\"event contract\"",
+    "\"event contracts\"",
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2147313,
+   "j": "US",
+   "n": "SB4469",
+   "t": "Prediction Market Act of 2026",
+   "la": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+   "ld": "2026-04-30",
+   "ls": "https://legiscan.com/US/bill/SB4469/2025",
+   "sl": "https://legiscan.com/US/text/SB4469/2025",
+   "relevance": 94,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\"",
+    "\"event contracts\"",
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2147385,
+   "j": "US",
+   "n": "SR708",
+   "t": "A resolution amending rule XXXVII of the Standing Rules of the Senate to prohibit Senators from trading on prediction markets.",
+   "la": "Resolution agreed to in Senate with amendments by Unanimous Consent. (consideration: CR S2151-2152, S2161; text: CR S2151-2152)",
+   "ld": "2026-04-30",
+   "ls": "https://legiscan.com/US/bill/SR708/2025",
+   "sl": "https://legiscan.com/US/text/SR708/2025",
+   "relevance": 94,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2148736,
+   "j": "US",
+   "n": "HR1263",
+   "t": "Amending the Rules of the House of Representatives to prohibit Members of the House from entering into certain agreements, contracts, or transactions with respect to prediction markets.",
+   "la": "Referred to the Committee on Ethics, and in addition to the Committees on the Judiciary, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-05-07",
+   "ls": "https://legiscan.com/US/bill/HR1263/2025",
+   "sl": "https://legiscan.com/US/text/HR1263/2025",
+   "relevance": 94,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2147381,
+   "j": "US",
+   "n": "HR1248",
+   "t": "Amending the Rules of the House of Representatives to prohibit Members, officers, and employees of the House of Representatives from participating in prediction markets in certain cases, and for other purposes.",
+   "la": "Referred to the Committee on Ethics, and in addition to the Committees on the Judiciary, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-04-30",
+   "ls": "https://legiscan.com/US/bill/HR1248/2025",
+   "sl": "https://legiscan.com/US/text/HR1248/2025",
+   "relevance": 93,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2123520,
+   "j": "GA",
+   "n": "SB571",
+   "t": "Online Internet Safety; age verification to access gambling content on the internet; require",
+   "la": "Senate Read and Referred",
+   "ld": "2026-02-25",
+   "ls": "https://legiscan.com/GA/bill/SB571/2025",
+   "sl": "https://legiscan.com/GA/text/SB571/2025",
+   "relevance": 93,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2167590,
+   "j": "CA",
+   "n": "AB80",
+   "t": "Political Reform Act of 1974: conflicts of interest.",
+   "la": "From printer. May be heard in committee January 11.",
+   "ld": "2026-12-12",
+   "ls": "https://legiscan.com/CA/bill/AB80/2027",
+   "sl": "https://legiscan.com/CA/text/AB80/2027",
+   "relevance": 93,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2153473,
+   "j": "US",
+   "n": "HB9222",
+   "t": "Drain the Swamp Act Restore Trust in Government Act",
+   "la": "Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, House Administration, Ways and Means, and Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-06-09",
+   "ls": "https://legiscan.com/US/bill/HB9222/2025",
+   "sl": "https://legiscan.com/US/text/HB9222/2025",
+   "relevance": 90,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2130181,
+   "j": "US",
+   "n": "SB4017",
+   "t": "End Prediction Market Corruption Act",
+   "la": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+   "ld": "2026-03-05",
+   "ls": "https://legiscan.com/US/bill/SB4017/2025",
+   "sl": "https://legiscan.com/US/text/SB4017/2025",
+   "relevance": 90,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\"",
+    "\"event contracts\"",
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2137437,
+   "j": "US",
+   "n": "SB4160",
+   "t": "Prediction Markets Are Gambling Act",
+   "la": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+   "ld": "2026-03-23",
+   "ls": "https://legiscan.com/US/bill/SB4160/2025",
+   "sl": "https://legiscan.com/US/text/SB4160/2025",
+   "relevance": 90,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2138836,
+   "j": "NY",
+   "n": "A10712",
+   "t": "Enacts the \"no gambling ads for kids act\" under which certain covered platforms and social media platforms are prohibited from advertising a service permitting gaming-related gambling, predictive market wagering, online sweepstakes gaming, sports-related gambling, and/or traditional online gambling to minors.",
+   "la": "referred to consumer affairs and protection",
+   "ld": "2026-03-26",
+   "ls": "https://legiscan.com/NY/bill/A10712/2025",
+   "sl": "https://legiscan.com/NY/text/A10712/2025",
+   "relevance": 89,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2146084,
+   "j": "NY",
+   "n": "S10092",
+   "t": "Enacts the \"no gambling ads for kids act\" under which certain covered platforms and social media platforms are prohibited from advertising a service permitting gaming-related gambling, predictive market wagering, online sweepstakes gaming, sports-related gambling, and/or traditional online gambling to minors.",
+   "la": "referred to consumer affairs and protection",
+   "ld": "2026-06-01",
+   "ls": "https://legiscan.com/NY/bill/S10092/2025",
+   "sl": "https://legiscan.com/NY/text/S10092/2025",
+   "relevance": 89,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2141726,
+   "j": "MN",
+   "n": "SF5052",
+   "t": "Omnibus Tax Bill",
+   "la": "Second reading",
+   "ld": "2026-05-04",
+   "ls": "https://legiscan.com/MN/bill/SF5052/2025",
+   "sl": "https://legiscan.com/MN/text/SF5052/2025",
+   "relevance": 89,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2150635,
+   "j": "US",
+   "n": "SB4555",
+   "t": "GAME Act of 2026 Gaming Advertisement to Minors Enforcement Act of 2026",
+   "la": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+   "ld": "2026-05-18",
+   "ls": "https://legiscan.com/US/bill/SB4555/2025",
+   "sl": "https://legiscan.com/US/text/SB4555/2025",
+   "relevance": 87,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2151420,
+   "j": "US",
+   "n": "HB8970",
+   "t": "Gambling Disorder Health Study Act",
+   "la": "Referred to the House Committee on Energy and Commerce.",
+   "ld": "2026-05-21",
+   "ls": "https://legiscan.com/US/bill/HB8970/2025",
+   "sl": "https://legiscan.com/US/text/HB8970/2025",
+   "relevance": 87,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2088662,
+   "j": "NY",
+   "n": "S09007",
+   "t": "Enacts into law major components of legislation necessary to implement the state health and mental hygiene budget for the 2026-2027 state fiscal year; extends provisions requiring the quarterly assessment of known and projected department of health state fund Medicaid expenditures (Part A); extends certain health provisions (Part B); extends certain provisions of law relating to the health care reform act; extends provisions relating to the distribution of pool allocations and graduate medical education; extends provisions relating to health care initiative pool distributions; extends payment provisions for general hospitals; extends provisions relating to assessments on covered lives; extends the personal care services worker recruitment and retention program (Part C); relates to insurance coverage for medical malpractice paid for by funds from the hospital excess liability pool; extends portions of the New York Health Care Reform Act of 1996 (Part D); makes technical corrections to certain provisions of law relating to the New York State Dental Foundation and other provisions of law (Part F); relates to automated external defibrillators (AEDs) (Part G); extends certain provisions relating to payments from the New York state medical indemnity fund (Part I); relates to temporary health care services agencies and protecting individuals engaged to provide health care services by such agencies (Part J); restores capital rate reductions for nursing homes (Part L); limits the amount payable for certain services provided to certain eligible persons who are also beneficiaries under part B of title XVII of the federal social security act or are also qualified Medicare beneficiaries; clarifies Medicaid requirements for biomarker testing (Part M); relates to hospital and nursing home fee-for-service reimbursement rates and reductions in hospital capital rate add-ons (Part O); directs the commissioners of the office of mental health, office for people with developmental disabilities, office of addiction services and supports, office of temporary and disability assistance, office of children and family services and the director of the state office for the aging to establish a state fiscal year 2026-2027 targeted inflationary increase for projecting for the effects of inflation upon rates of payments, contracts, or any other form of reimbursement for certain programs and services; requires such commissioners and director to provide funding to support a 2.7% targeted inflationary increase for such programs and services (Part P); changes \"substance use\" to substance-related and addictive disorder claims for purposes of the insurance law and public health law (Part R); relates to the effectiveness of provisions of law relating to Medicaid management; removes certain provisions providing for lower minimum amounts of certain state aid for the city of New York than the rest of the state (Part T); extends certain government rates for behavioral services referencing the office of addiction services and supports and relates to the effectiveness thereof (Part U); relates to the effectiveness of certain provisions of law relating to the closure or transfer of a state-operated individualized residential alternative (Part V); extends the care demonstration program (Part W); relates to medical assistance for needy persons age sixty-five or older and who are eligible for medical assistance but for their immigration status through the fee-for-service program (Part X); provides for an amended New York managed care organization provider tax at a rate of 0.35% effective January 1, 2027 (Part Y); provides that services provided in school-based health centers shall not be provided to medical assistance recipients through managed care programs (Part Z); extends provisions of law relating to reimbursement rates for medically fragile children and pediatric diagnostic and treatment centers (Part AA); amends provisions for dispute resolution for emergency services and surprise bills; provides for benchmarking of amounts allowed for health care services provider in the same or similar specialty and provided in the same geographical area (Part BB).",
+   "la": "SUBSTITUTED BY A10007C",
+   "ld": "2026-05-27",
+   "ls": "https://legiscan.com/NY/bill/S09007/2025",
+   "sl": "https://legiscan.com/NY/text/S09007/2025",
+   "relevance": 86,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2088881,
+   "j": "NY",
+   "n": "A10007",
+   "t": "Enacts into law major components of legislation necessary to implement the state health and mental hygiene budget for the 2026-2027 state fiscal year; extends provisions requiring the quarterly assessment of known and projected department of health state fund Medicaid expenditures (Part A); extends certain health provisions (Part B); extends certain provisions of law relating to the health care reform act; extends provisions relating to the distribution of pool allocations and graduate medical education; extends provisions relating to health care initiative pool distributions; extends payment provisions for general hospitals; extends provisions relating to assessments on covered lives; extends the personal care services worker recruitment and retention program (Part C); relates to insurance coverage for medical malpractice paid for by funds from the hospital excess liability pool; extends portions of the New York Health Care Reform Act of 1996 (Part D); makes technical corrections to certain provisions of law relating to the New York State Dental Foundation and other provisions of law (Part F); relates to automated external defibrillators (AEDs) (Part G); extends certain provisions relating to payments from the New York state medical indemnity fund (Part I); relates to temporary health care services agencies and protecting individuals engaged to provide health care services by such agencies (Part J); restores capital rate reductions for nursing homes (Part L); limits the amount payable for certain services provided to certain eligible persons who are also beneficiaries under part B of title XVII of the federal social security act or are also qualified Medicare beneficiaries; clarifies Medicaid requirements for biomarker testing (Part M); relates to hospital and nursing home fee-for-service reimbursement rates and reductions in hospital capital rate add-ons (Part O); directs the commissioners of the office of mental health, office for people with developmental disabilities, office of addiction services and supports, office of temporary and disability assistance, office of children and family services and the director of the state office for the aging to establish a state fiscal year 2026-2027 targeted inflationary increase for projecting for the effects of inflation upon rates of payments, contracts, or any other form of reimbursement for certain programs and services; requires such commissioners and director to provide funding to support a 2.7% targeted inflationary increase for such programs and services (Part P); changes \"substance use\" to substance-related and addictive disorder claims for purposes of the insurance law and public health law (Part R); relates to the effectiveness of provisions of law relating to Medicaid management; removes certain provisions providing for lower minimum amounts of certain state aid for the city of New York than the rest of the state (Part T); extends certain government rates for behavioral services referencing the office of addiction services and supports and relates to the effectiveness thereof (Part U); relates to the effectiveness of certain provisions of law relating to the closure or transfer of a state-operated individualized residential alternative (Part V); extends the care demonstration program (Part W); relates to medical assistance for needy persons age sixty-five or older and who are eligible for medical assistance but for their immigration status through the fee-for-service program (Part X); provides for an amended New York managed care organization provider tax at a rate of 0.35% effective January 1, 2027 (Part Y); provides that services provided in school-based health centers shall not be provided to medical assistance recipients through managed care programs (Part Z); extends provisions of law relating to reimbursement rates for medically fragile children and pediatric diagnostic and treatment centers (Part AA); amends provisions for dispute resolution for emergency services and surprise bills; provides for benchmarking of amounts allowed for health care services provider in the same or similar specialty and provided in the same geographical area (Part BB).",
+   "la": "signed chap.57",
+   "ld": "2026-05-28",
+   "ls": "https://legiscan.com/NY/bill/A10007/2025",
+   "sl": "https://legiscan.com/NY/text/A10007/2025",
+   "relevance": 86,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2137040,
+   "j": "MN",
+   "n": "SF4760",
+   "t": "Omnibus Public Safety policy bill",
+   "la": "Secretary of State, Filed ",
+   "ld": "2026-05-18",
+   "ls": "https://legiscan.com/MN/bill/SF4760/2025",
+   "sl": "https://legiscan.com/MN/text/SF4760/2025",
+   "relevance": 85,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2167272,
+   "j": "US",
+   "n": "HB11244",
+   "t": "STOP CSAM Act of 2026 Strengthening Transparency and Obligations to Protect Children Suffering from Abuse and Mistreatment Act of 2026 CHILD Act of 2026 Comprehensive Health and Integrity in Licensing and Documentation Act of 2026 Protecting Americans from Russian Litigation Act of 2026 TREY'S Law Terminating Restrictive Enforcement of Youth Settlements Law Carla Walker Act Tribal Warrant Fairness Act PROTECT Act Preservation of Rights and Ownership of Traditional Emblems, Crests, and Tributes Act Stop Sextortion Act Space Ready Act Chip Security Act Combating Organized Retail Crime Act of 2026 SHADOW Fleet Act of 2026 Sanctioning Harborers And Dodgers Of Western Sanctions Act of 2026 Dismantle SCAMS Act Dismantle Scam Compounds through Accountability and Mobilization against crime Syndicates Act Deter PRC Aggression Against Taiwan Act Strategic Subsea Cables Act of 2026 DETERRENT Act Defending Education Transparency and Ending Rogue Regimes Engaging in Nefarious Transactions Act Connected Vehicle Security Act of 2026 America’s Olympic and Paralympic Games Commemorative Coins Act Water Resources Development Act of 2026 Rotorcraft Operations Transparency and Oversight Reform Act Sam Graves Water Resources Development Act of 2026 Intelligence Authorization Act for Fiscal Year 2027",
+   "la": "Rule H. Res. 1699 failed passage of House.",
+   "ld": "2026-12-15",
+   "ls": "https://legiscan.com/US/bill/HB11244/2025",
+   "sl": "https://legiscan.com/US/text/HB11244/2025",
+   "relevance": 85,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2152779,
+   "j": "US",
+   "n": "SB4668",
+   "t": "Protect College Sports Act of 2026 HBCU Sports Media and Connectivity Program",
+   "la": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.",
+   "ld": "2026-12-17",
+   "ls": "https://legiscan.com/US/bill/SB4668/2025",
+   "sl": "https://legiscan.com/US/text/SB4668/2025",
+   "relevance": 85,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2151090,
+   "j": "US",
+   "n": "SB4615",
+   "t": "Intelligence Authorization Act for Fiscal Year 2027",
+   "la": "By Senator Cotton from Select Committee on Intelligence filed written report. Report No. 119-133. Additional and Minority views filed.",
+   "ld": "2026-08-05",
+   "ls": "https://legiscan.com/US/bill/SB4615/2025",
+   "sl": "https://legiscan.com/US/text/SB4615/2025",
+   "relevance": 84,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2164688,
+   "j": "US",
+   "n": "HB11170",
+   "t": "Protect College Sports Act of 2026 HBCU Sports Media and Connectivity Program",
+   "la": "Referred to the Committee on the Judiciary, and in addition to the Committees on Education and Workforce, Energy and Commerce, and Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "ld": "2026-11-30",
+   "ls": "https://legiscan.com/US/bill/HB11170/2025",
+   "sl": "https://legiscan.com/US/text/HB11170/2025",
+   "relevance": 82,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2166630,
+   "j": "NJ",
+   "n": "A5916",
+   "t": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.",
+   "la": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
+   "ld": "2026-12-14",
+   "ls": "https://legiscan.com/NJ/bill/A5916/2026",
+   "sl": "https://legiscan.com/NJ/text/A5916/2026",
+   "relevance": 81,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2157816,
+   "j": "IL",
+   "n": "HB5811",
+   "t": "SPORTS WAGERING-EXCHANGE TAX",
+   "la": "Referred to Rules Committee",
+   "ld": "2026-11-17",
+   "ls": "https://legiscan.com/IL/bill/HB5811/2025",
+   "sl": "https://legiscan.com/IL/text/HB5811/2025",
+   "relevance": 80,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2163364,
+   "j": "IL",
+   "n": "SB4230",
+   "t": "SPORTS WAGERING-EXCHANGE TAX",
+   "la": "Referred to Assignments",
+   "ld": "2026-11-13",
+   "ls": "https://legiscan.com/IL/bill/SB4230/2025",
+   "sl": "https://legiscan.com/IL/text/SB4230/2025",
+   "relevance": 80,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2167100,
+   "j": "NJ",
+   "n": "S5081",
+   "t": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.",
+   "la": "Reported from Senate Committee with Amendments, 2nd Reading",
+   "ld": "2026-12-14",
+   "ls": "https://legiscan.com/NJ/bill/S5081/2026",
+   "sl": "https://legiscan.com/NJ/text/S5081/2026",
+   "relevance": 79,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2156842,
+   "j": "US",
+   "n": "SB5238",
+   "t": "TABOO Act Transparency in the Administration’s Business Opportunities Overseas Act Real Courts, Rule of Law Act of 2026 Children’s Safe Welcome Act of 2026 Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
+   "la": "Read twice and referred to the Committee on the Judiciary.",
+   "ld": "2026-08-04",
+   "ls": "https://legiscan.com/US/bill/SB5238/2025",
+   "sl": "https://legiscan.com/US/text/SB5238/2025",
+   "relevance": 77,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\"",
+    "\"event contracts\"",
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2153939,
+   "j": "US",
+   "n": "SB4784",
+   "t": "National Defense Authorization Act for Fiscal Year 2027 Border Drone Threat Assessment Act Military Construction Authorization Act for Fiscal Year 2027",
+   "la": "Motion to proceed to consideration of measure made in Senate. (CR S4276)",
+   "ld": "2026-07-27",
+   "ls": "https://legiscan.com/US/bill/SB4784/2025",
+   "sl": "https://legiscan.com/US/text/SB4784/2025",
+   "relevance": 76,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contracts\"",
+    "\"prediction market\"",
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2130570,
+   "j": "MN",
+   "n": "SF4223",
+   "t": "Omnibus Elections policy provisions",
+   "la": "Third reading Passed as amended",
+   "ld": "2026-04-23",
+   "ls": "https://legiscan.com/MN/bill/SF4223/2025",
+   "sl": "https://legiscan.com/MN/text/SF4223/2025",
+   "relevance": 73,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2158533,
+   "j": "IL",
+   "n": "HB5814",
+   "t": "SPORTS WAGERING-FANTASY MKT",
+   "la": "Referred to Rules Committee",
+   "ld": "2026-11-17",
+   "ls": "https://legiscan.com/IL/bill/HB5814/2025",
+   "sl": "https://legiscan.com/IL/text/HB5814/2025",
+   "relevance": 70,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2163488,
+   "j": "IL",
+   "n": "SB4231",
+   "t": "SPORTS WAGERING-FANTASY MKT",
+   "la": "Referred to Assignments",
+   "ld": "2026-11-13",
+   "ls": "https://legiscan.com/IL/bill/SB4231/2025",
+   "sl": "https://legiscan.com/IL/text/SB4231/2025",
+   "relevance": 70,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2160841,
+   "j": "VA",
+   "n": "HB271",
+   "t": "Gaming Commission; established, penalties, report.",
+   "la": "Left in General Laws and Technology",
+   "ld": "2026-11-17",
+   "ls": "https://legiscan.com/VA/bill/HB271/2027",
+   "sl": "https://legiscan.com/VA/text/HB271/2027",
+   "relevance": 60,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2070217,
+   "j": "VA",
+   "n": "SB195",
+   "t": "Gaming Commission; established, penalties, report.",
+   "la": "Fiscal Impact Statement from Department of Planning and Budget (SB195)",
+   "ld": "2026-02-10",
+   "ls": "https://legiscan.com/VA/bill/SB195/2026",
+   "sl": "https://legiscan.com/VA/text/SB195/2026",
+   "relevance": 59,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 2085762,
+   "j": "VA",
+   "n": "SB609",
+   "t": "Virginia Lottery and Gaming Authority; established, definitions, prohibited acts, etc.",
+   "la": "Failed to Pass from conference",
+   "ld": "2026-03-14",
+   "ls": "https://legiscan.com/VA/bill/SB609/2026",
+   "sl": "https://legiscan.com/VA/text/SB609/2026",
+   "relevance": 55,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"prediction markets\""
+   ],
+   "found": "2026-12-17"
+  },
+  {
+   "bill_id": 1996111,
+   "j": "NC",
+   "n": "S257",
+   "t": "2026 Appropriations Act",
+   "la": "Ch. SL 2026-41",
+   "ld": "2026-07-07",
+   "ls": "https://legiscan.com/NC/bill/S257/2025",
+   "sl": "https://legiscan.com/NC/text/S257/2025",
+   "relevance": 54,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"designated contract market\"",
+    "\"event contract\"",
+    "\"event contracts\"",
+    "\"prediction market\""
+   ],
+   "found": "2026-12-17"
+  }
+ ],
+ "dismissed": []
+}

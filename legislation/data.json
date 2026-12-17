@@ -77,14 +77,18 @@
    "y": "2025–26",
    "sp": "Rep. Steven Horsford (D-NV), Rep. Mark Amodei (R-NV)",
    "i": "2026-07-23",
-   "la": "Introduced and referred to committee",
-   "ld": "2026-07-23",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-07-22",
    "tp": [
     "pm",
     "sb"
    ],
    "nt": "Dies with the 119th Congress on Jan. 3, 2027 unless acted on.",
-   "u": "https://brightsideofnews.com/gambling/prediction-markets-bill-hr-9856/"
+   "u": "https://brightsideofnews.com/gambling/prediction-markets-bill-hr-9856/",
+   "lid": 2156246,
+   "c": "Agriculture",
+   "ls": "https://legiscan.com/US/bill/HB9856/2025",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9856/all-info"
   },
   {
    "j": "US",
@@ -159,11 +163,11 @@
    "ty": [
     "Insider trading and ethics"
    ],
-   "st": 2,
+   "st": 1,
    "o": "active",
    "y": "2025–26",
-   "la": "Prediction market definition removed after pushback from states",
-   "ld": "2026-12-08",
+   "la": "Placed on the Union Calendar, Calendar No. 781.",
+   "ld": "2026-11-18",
    "tp": [
     "pm",
     "sb"
@@ -171,7 +175,11 @@
    "nt": "States, led by Pennsylvania regulators, warned the definition could be read as federal blessing of sports and election contracts. The same language then surfaced in the NDAA. Dies Jan. 3, 2027 unless enacted.",
    "u": "https://www.legalsportsreport.com/290663/prediction-market-definition-removed-from-one-unrelated-federal-bill-pops-up-in-another/",
    "sp": "Rep. Rick Crawford (R-AR); Senate version Sen. Tom Cotton (R-AR)",
-   "c": "House and Senate Intelligence committees (reported)"
+   "c": "House and Senate Intelligence committees (reported)",
+   "lid": 2155637,
+   "i": "2026-07-09",
+   "ls": "https://legiscan.com/US/bill/HB9624/2025",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9624/all-info"
   },
   {
    "j": "MI",
@@ -187,15 +195,18 @@
    "y": "2025–26",
    "sp": "Sen. Jeff Irwin (D) and seven cosponsors",
    "i": "2026-12-09",
-   "la": "Referred to Senate Regulatory Affairs",
+   "la": "Referred To Committee On Regulatory Affairs",
    "ld": "2026-12-09",
-   "c": "Senate Regulatory Affairs",
+   "c": "Regulatory Affairs",
    "tp": [
     "pm",
     "sb"
    ],
    "nt": "The Legislature adjourns Dec. 18 and bills do not carry over. Expect a 2027 refile.",
-   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/"
+   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/",
+   "lid": 2166929,
+   "ls": "https://legiscan.com/MI/bill/SB1252/2025",
+   "sl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1252"
   },
   {
    "j": "NY",
@@ -208,19 +219,22 @@
     "Minors and advertising"
    ],
    "st": 2,
-   "o": "active",
+   "o": "died",
    "y": "2025–26",
    "sp": "Sen. Jeremy Cooney (D)",
    "i": "2026-11-23",
-   "la": "Referred to Senate Rules",
+   "la": "REFERRED TO RULES",
    "ld": "2026-11-23",
-   "c": "Senate Rules",
+   "c": "Rules",
    "tp": [
     "pm",
     "sb"
    ],
    "nt": "New York's 2025–26 session ends Dec. 31; the bill must be refiled in January.",
-   "u": "https://sbcamericas.com/2026/11/25/ny-or-prediction-markets-taxes/"
+   "u": "https://sbcamericas.com/2026/11/25/ny-or-prediction-markets-taxes/",
+   "lid": 2164468,
+   "ls": "https://legiscan.com/NY/bill/S10748/2025",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/S10748"
   },
   {
    "j": "NY",
@@ -231,13 +245,20 @@
     "License and regulate"
    ],
    "st": 2,
-   "o": "active",
+   "o": "died",
    "y": "2025–26",
-   "la": "In committee",
+   "la": "referred to racing and wagering",
    "tp": [
     "pm"
    ],
-   "u": "https://www.nysenate.gov/legislation/bills/2025/S8889"
+   "u": "https://www.nysenate.gov/legislation/bills/2025/S8889",
+   "lid": 2152170,
+   "ld": "2026-05-28",
+   "i": "2026-05-28",
+   "c": "Racing and Wagering",
+   "sp": "Rep. John McDonald (D)",
+   "ls": "https://legiscan.com/NY/bill/A11521/2025",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/A11521"
   },
   {
    "j": "NY",
@@ -286,13 +307,20 @@
    "st": 2,
    "o": "pre",
    "y": "2027",
-   "la": "In committee; carries into the second year of the 2026–27 session",
+   "la": "Introduced, Referred to Assembly Tourism, Gaming and the Arts Committee",
    "tp": [
     "pm",
     "sb"
    ],
    "nt": "New Jersey runs a two-year session, so this stays alive in 2027.",
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2131673,
+   "ld": "2026-03-16",
+   "i": "2026-03-16",
+   "c": "Tourism, Gaming and the Arts",
+   "sp": "Rep. Balvir Singh (D), Rep. William Moen (D) and 1 cosponsor",
+   "ls": "https://legiscan.com/NJ/bill/A4689/2026",
+   "sl": "https://www.njleg.state.nj.us/bill-search/2026/A4689"
   },
   {
    "j": "NJ",
@@ -302,14 +330,20 @@
    "ty": [
     "Tax"
    ],
-   "st": 2,
+   "st": 1,
    "o": "pre",
    "y": "2027",
-   "la": "In committee; carries into 2027",
+   "la": "Reported from Assembly Comm. as a Substitute, 2nd Reading",
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2154532,
+   "ld": "2026-06-28",
+   "i": "2026-06-28",
+   "sp": "Rep. Craig Coughlin (D), Rep. Linda Carter (D), Rep. William Moen (D) and 5 cosponsors",
+   "ls": "https://legiscan.com/NJ/bill/A5336/2026",
+   "sl": "https://www.njleg.state.nj.us/bill-search/2026/A5336"
   },
   {
    "j": "IL",
@@ -340,13 +374,20 @@
     "Minors and advertising"
    ],
    "st": 2,
-   "o": "active",
+   "o": "died",
    "y": "2025–26",
-   "la": "In committee",
+   "la": "Rule 19(a) / Re-referred to Rules Committee",
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2107526,
+   "ld": "2026-03-27",
+   "i": "2026-02-04",
+   "c": "Rules",
+   "sp": "Rep. Edgar Gonzalez (D)",
+   "ls": "https://legiscan.com/IL/bill/HB5059/2025",
+   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5059&GAID=18&DocTypeID=HB&LegId=166546&SessionID=114"
   },
   {
    "j": "IL",
@@ -357,14 +398,21 @@
     "License and regulate"
    ],
    "st": 2,
-   "o": "active",
+   "o": "died",
    "y": "2025–26",
-   "la": "In committee",
+   "la": "Rule 19(a) / Re-referred to Rules Committee",
    "tp": [
     "pm",
     "sb"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2108558,
+   "ld": "2026-03-27",
+   "i": "2026-02-05",
+   "c": "Rules",
+   "sp": "Rep. Daniel Didech (D) and 2 cosponsors",
+   "ls": "https://legiscan.com/IL/bill/HB5142/2025",
+   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5142&GAID=18&DocTypeID=HB&LegId=166744&SessionID=114"
   },
   {
    "j": "KY",
@@ -377,12 +425,18 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Signed into law",
+   "la": "delivered to Secretary of State (Acts Ch. 161)",
    "lit": "Industry has challenged the tax in court; no ruling yet.",
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2124229,
+   "ld": "2026-04-14",
+   "i": "2026-02-25",
+   "sp": "Rep. Jason Petrie (R)",
+   "ls": "https://legiscan.com/KY/bill/HB757/2026",
+   "sl": "https://apps.legislature.ky.gov/record/26RS/hb757.html"
   },
   {
    "j": "KY",
@@ -395,12 +449,18 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Signed into law",
+   "la": "delivered to Secretary of State (Acts Ch. 184)",
    "tp": [
     "pm",
     "sb"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2129364,
+   "ld": "2026-04-14",
+   "i": "2026-03-04",
+   "sp": "Rep. Michael Meredith (R) and 1 cosponsor",
+   "ls": "https://legiscan.com/KY/bill/HB904/2026",
+   "sl": "https://apps.legislature.ky.gov/record/26RS/hb904.html"
   },
   {
    "j": "NC",
@@ -449,11 +509,17 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Signed into law",
+   "la": "Secretary of State, Filed",
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2026174,
+   "ld": "2026-05-26",
+   "i": "2025-04-24",
+   "sp": "Sen. Ronald Latz (D) and 8 cosponsors",
+   "ls": "https://legiscan.com/MN/bill/SF3432/2025",
+   "sl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3432/"
   },
   {
    "j": "MN",
@@ -466,11 +532,17 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Signed into law",
+   "la": "Secretary of State Chapter 102",
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2132982,
+   "ld": "2026-05-18",
+   "i": "2026-03-12",
+   "sp": "Rep. Mike Freiberg (D) and 1 cosponsor",
+   "ls": "https://legiscan.com/MN/bill/HF4240/2025",
+   "sl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4240/"
   },
   {
    "j": "TN",
@@ -483,11 +555,17 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Signed into law",
+   "la": "Effective date(s) 07/01/2026",
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2089777,
+   "ld": "2026-05-27",
+   "i": "2026-01-22",
+   "sp": "Sen. Ferrell Haile (R) and 3 cosponsors",
+   "ls": "https://legiscan.com/TN/bill/SB1992/2025",
+   "sl": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1992&ga=114"
   },
   {
    "j": "CT",
@@ -521,15 +599,18 @@
    "y": "2025–26",
    "sp": "Sen. Bill DeMora (D)",
    "i": "2026-04",
-   "la": "Referred to Select Committee on Gaming",
-   "ld": "2026-05",
-   "c": "Senate Select Committee on Gaming",
+   "la": "Referred to committee: Select Committee on Gaming",
+   "ld": "2026-05-13",
+   "c": "Select Committee on Gaming",
    "tp": [
     "pm",
     "sb"
    ],
    "nt": "Dies when the 136th General Assembly ends. DeMora says he will refile in 2027.",
-   "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/"
+   "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/",
+   "lid": 2145879,
+   "ls": "https://legiscan.com/OH/bill/SB430/2025",
+   "sl": "https://www.legislature.ohio.gov/legislation/136/sb430"
   },
   {
    "j": "OH",
@@ -539,17 +620,21 @@
    "ty": [
     "Ban or restrict"
    ],
-   "st": 1,
+   "st": 2,
    "o": "active",
    "y": "2025–26",
    "sp": "Sen. Bill DeMora (D) and three Democratic cosponsors",
    "i": "2026-10-13",
-   "la": "Introduced",
-   "ld": "2026-10-13",
+   "la": "Referred to committee: General Government",
+   "ld": "2026-11-10",
    "tp": [
     "pm"
    ],
-   "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/"
+   "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/",
+   "lid": 2160318,
+   "c": "General Government",
+   "ls": "https://legiscan.com/OH/bill/SB479/2025",
+   "sl": "https://www.legislature.ohio.gov/legislation/136/sb479"
   },
   {
    "j": "OH",
@@ -562,11 +647,18 @@
    "st": 2,
    "o": "active",
    "y": "2025–26",
-   "la": "In committee",
+   "la": "Referred to committee: General Government",
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2149468,
+   "ld": "2026-05-20",
+   "i": "2026-05-12",
+   "c": "General Government",
+   "sp": "Rep. Sean Brennan (D), Rep. Lauren McNally (D), Rep. Eric Synenberg (D) and 1 cosponsor",
+   "ls": "https://legiscan.com/OH/bill/HB887/2025",
+   "sl": "https://www.legislature.ohio.gov/legislation/136/hb887"
   },
   {
    "j": "TX",
@@ -582,14 +674,18 @@
    "y": "2027",
    "sp": "Rep. Salman Bhojani (D)",
    "i": "2026-11",
-   "la": "Prefiled for the 90th Legislature",
+   "la": "Filed",
    "c": "",
    "e": "2027-09-01",
    "tp": [
     "pm"
    ],
    "nt": "Stops short of banning sports contracts. Texas convenes Jan. 12, 2027, and Lt. Gov. Dan Patrick made prediction markets a Senate interim charge, so expect more Texas bills.",
-   "u": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00598I.htm"
+   "u": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00598I.htm",
+   "lid": 2161770,
+   "ld": "2026-11-09",
+   "ls": "https://legiscan.com/TX/bill/HB598/2027",
+   "sl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB598"
   },
   {
    "j": "VA",
@@ -599,15 +695,21 @@
    "ty": [
     "Study"
    ],
-   "st": 2,
-   "o": "pre",
+   "st": 3,
+   "o": "died",
    "y": "2027",
-   "la": "Carried over to the 2027 session",
+   "la": "Continued to next session in Finance and Appropriations (10-Y 4-N)",
    "tp": [
     "pm",
     "sb"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2069903,
+   "ld": "2026-03-09",
+   "i": "2026-01-09",
+   "sp": "Rep. Paul Krizek (D) and 2 cosponsors",
+   "ls": "https://legiscan.com/VA/bill/HB271/2026",
+   "sl": "https://lis.virginia.gov/bill-details/20261/HB271"
   },
   {
    "j": "PA",
@@ -619,13 +721,20 @@
     "License and regulate"
    ],
    "st": 2,
-   "o": "died",
+   "o": "active",
    "y": "2025–26",
-   "la": "Died at the end of the 2025–26 session",
+   "la": "Referred to Gaming Oversight",
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2148504,
+   "ld": "2026-05-08",
+   "i": "2026-05-08",
+   "c": "Gaming Oversight",
+   "sp": "Rep. Danilo Burgos (D) and 11 cosponsors",
+   "ls": "https://legiscan.com/PA/bill/HB2497/2025",
+   "sl": "https://www.palegis.us/legislation/bills/2025/hb2497"
   },
   {
    "j": "PA",
@@ -636,13 +745,20 @@
     "License and regulate"
    ],
    "st": 2,
-   "o": "died",
+   "o": "active",
    "y": "2025–26",
-   "la": "Died at the end of the 2025–26 session",
+   "la": "Referred to Consumer Protection, Technology & Utilities",
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2156209,
+   "ld": "2026-07-22",
+   "i": "2026-07-22",
+   "c": "Consumer Protection, Technology and Utilities",
+   "sp": "Rep. Tarik Khan (D) and 23 cosponsors",
+   "ls": "https://legiscan.com/PA/bill/HB2711/2025",
+   "sl": "https://www.palegis.us/legislation/bills/2025/hb2711"
   },
   {
    "j": "HI",
@@ -655,14 +771,19 @@
    "st": 3,
    "o": "died",
    "y": "2025–26",
-   "la": "Passed the House 49-0; the Senate never held a hearing",
+   "la": "Referred to CPN/EDT, JDC/WAM.",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
-   "ld": "2026-03-10",
+   "ld": "2026-03-12",
    "sp": "Rep. Scot Matayoshi (D) and 15 House Democrats",
-   "nt": "A legislative gaming working group reports before the 2027 session, so expect the issue back."
+   "nt": "A legislative gaming working group reports before the 2027 session, so expect the issue back.",
+   "lid": 2094047,
+   "i": "2026-01-26",
+   "c": "Commerce and Consumer Protection",
+   "ls": "https://legiscan.com/HI/bill/HB2198/2026",
+   "sl": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2198&year=2026"
   },
   {
    "j": "CA",
@@ -673,14 +794,21 @@
     "Minors and advertising"
    ],
    "st": 2,
-   "o": "died",
+   "o": "active",
    "y": "2025–26",
-   "la": "Failed at adjournment",
+   "la": "Re-referred to Com. on G.O.",
    "tp": [
     "pm",
     "sb"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "lid": 2121694,
+   "ld": "2026-03-17",
+   "i": "2026-02-20",
+   "c": "Governmental Organization",
+   "sp": "Rep. Mia Bonta (D), Rep. Pilar Schiavo (D)",
+   "ls": "https://legiscan.com/CA/bill/AB2617/2025",
+   "sl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2617"
   },
   {
    "j": "IA",
