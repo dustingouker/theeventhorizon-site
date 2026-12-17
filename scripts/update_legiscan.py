@@ -195,8 +195,11 @@ def main():
                     h = hits.setdefault(str(r["bill_id"]), {**r, "topics": set(), "terms": set()})
                     h["topics"].add(topic)
                     h["terms"].add(term)
-                if page >= int(summ.get("page_total", 1) or 1):
+                total = int(summ.get("page_total", 1) or 1)
+                if page >= total:
                     break
+            else:
+                print(f"WARNING: {term!r} has more than {page} pages of results; raise max_pages_per_query to see them all.")
 
     # 2. Link existing tracker records to LegiScan ids by state + number.
     for bid, h in hits.items():
