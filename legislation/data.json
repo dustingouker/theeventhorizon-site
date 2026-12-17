@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "bills": [
+  {
+   "j": "US",
+   "n": "H.R. 11244 (FY2027 NDAA)",
+   "t": "National Defense Authorization Act for FY2027: prediction market provision",
+   "s": "Bars service members, Defense Department employees and contractors from trading prediction markets on material nonpublic information, for up to two years after they leave. Defines prediction markets to include contracts on sports, military actions and elections.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "st": 3,
+   "o": "active",
+   "y": "2025–26",
+   "la": "House rejected the rule for the final NDAA text, 212-216",
+   "ld": "2026-12-15",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "nt": "Same definition states fought out of the intelligence bill. Whether it survives in the final NDAA decides whether sports and elections appear in a federal prediction market definition.",
+   "u": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589"
+  },
+  {
+   "j": "US",
+   "n": "No Betting on Patients Act",
+   "t": "No Betting on Patients Act",
+   "s": "Bars federally regulated prediction markets from listing or clearing contracts on clinical trials, FDA approvals, emergency use authorizations and related drug and device decisions, enforced through the Food, Drug, and Cosmetic Act.",
+   "ty": [
+    "Ban or restrict"
+   ],
+   "st": 1,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Rep. Alexandria Ocasio-Cortez (D-NY), Rep. Riley Moore (R-WV); Senate companion Sen. Angela Alsobrooks (D-MD), Sen. Jim Justice (R-WV)",
+   "i": "2026-12-16",
+   "la": "Introduced in the House; Senate companion announced",
+   "ld": "2026-12-16",
+   "tp": [
+    "pm"
+   ],
+   "nt": "Introduced weeks before the 119th Congress ends, so effectively a marker for 2027. Bill numbers not yet assigned in our records.",
+   "u": "https://www.lawcommentary.com/articles/aoc-kalshi-polymarket-ban-drug-trial-betting-bill"
+  },
   {
    "j": "US",
    "n": "S. 4160",
@@ -112,23 +153,25 @@
   },
   {
    "j": "US",
-   "n": "FY2027 Intelligence Authorization",
-   "t": "Intelligence Authorization Act for FY2027: prediction market provision",
-   "s": "Would have defined prediction markets to include contracts on sports, military actions and elections, and barred intelligence officials from trading or manipulating them.",
+   "n": "H.R. 9624 / S. 4615",
+   "t": "Intelligence Authorization Act for FY2027 (Sec. 303)",
+   "s": "Bars intelligence-community personnel from trading prediction markets on nonpublic information or manipulating them. A definition of prediction markets that covered sports, military actions and elections was stripped out after states objected.",
    "ty": [
     "Insider trading and ethics"
    ],
-   "st": 3,
-   "o": "dropped",
+   "st": 2,
+   "o": "active",
    "y": "2025–26",
-   "la": "Prediction market definition dropped after pushback from states",
-   "ld": "2026-12",
+   "la": "Prediction market definition removed after pushback from states",
+   "ld": "2026-12-08",
    "tp": [
     "pm",
     "sb"
    ],
-   "nt": "States objected that a federal definition covering sports could undercut their gambling laws.",
-   "u": "https://wisevoter.com/world/us/2026/12/08/intelligence-bill-prediction-markets-definition"
+   "nt": "States, led by Pennsylvania regulators, warned the definition could be read as federal blessing of sports and election contracts. The same language then surfaced in the NDAA. Dies Jan. 3, 2027 unless enacted.",
+   "u": "https://www.legalsportsreport.com/290663/prediction-market-definition-removed-from-one-unrelated-federal-bill-pops-up-in-another/",
+   "sp": "Rep. Rick Crawford (R-AR); Senate version Sen. Tom Cotton (R-AR)",
+   "c": "House and Senate Intelligence committees (reported)"
   },
   {
    "j": "MI",
@@ -537,7 +580,7 @@
    "st": 0,
    "o": "pre",
    "y": "2027",
-   "sp": "Rep. Suleman Bhojani (D)",
+   "sp": "Rep. Salman Bhojani (D)",
    "i": "2026-11",
    "la": "Prefiled for the 90th Legislature",
    "c": "",
@@ -545,7 +588,7 @@
    "tp": [
     "pm"
    ],
-   "nt": "Stops short of banning sports contracts. Lt. Gov. Dan Patrick made prediction markets a Senate interim charge, so expect more Texas bills.",
+   "nt": "Stops short of banning sports contracts. Texas convenes Jan. 12, 2027, and Lt. Gov. Dan Patrick made prediction markets a Senate interim charge, so expect more Texas bills.",
    "u": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00598I.htm"
   },
   {
@@ -609,14 +652,17 @@
    "ty": [
     "Ban or restrict"
    ],
-   "st": 2,
+   "st": 3,
    "o": "died",
    "y": "2025–26",
-   "la": "Failed at adjournment",
+   "la": "Passed the House 49-0; the Senate never held a hearing",
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation"
+   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "ld": "2026-03-10",
+   "sp": "Rep. Scot Matayoshi (D) and 15 House Democrats",
+   "nt": "A legislative gaming working group reports before the 2027 session, so expect the issue back."
   },
   {
    "j": "CA",
@@ -664,6 +710,13 @@
    "u": "https://news.bgov.com/securities-law/cruz-bill-would-allow-state-jurisdiction-over-prediction-markets"
   },
   {
+   "j": "US",
+   "h": "PROTECT Our Democracy Act",
+   "w": "Rep. Jason Crow (D-CO), Rep. Mike Levin (D-CA)",
+   "p": "Would bar the president, vice president, Cabinet, members of Congress and Supreme Court justices from trading prediction markets, and require top officials to disclose all trades. Announced Dec. 1; not yet confirmed as filed.",
+   "u": "https://theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189"
+  },
+  {
    "j": "OR",
    "h": "Prediction market tax",
    "w": "Senate Majority Leader Anthony Broadman (D), Rep. Lisa Fragala (D)",
@@ -697,6 +750,13 @@
    "w": "Sen. Jeff Irwin (D)",
    "p": "Michigan bills do not carry over past Dec. 18, so the sports-betting definition bill needs a new number in 2027.",
    "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/"
+  },
+  {
+   "j": "HI",
+   "h": "Return of the prediction market ban",
+   "w": "Rep. Scot Matayoshi (D); gaming working group co-chaired by Sen. Lynn DeCoite (D)",
+   "p": "HB 2198 passed the House 49-0 in 2026 but died in the Senate. A legislative working group on gaming reports before the 2027 session.",
+   "u": "https://www.civilbeat.org/2026/11/beth-fukumoto-hawaii-legislature-gambling/"
   }
  ]
 }
