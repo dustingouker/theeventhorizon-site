@@ -2634,6 +2634,191 @@
    "ls": "https://legiscan.com/US/bill/HB8800/2025",
    "sl": "https://www.congress.gov/bill/119th-congress/house-bill/8800/all-info",
    "im": "incidental"
+  },
+  {
+   "j": "US",
+   "n": "S. 4035",
+   "t": "DEATH BETS Act",
+   "s": "Amends the Commodity Exchange Act to ban contracts on terrorism, assassinations, war and the deaths of individuals. The Senate added language saying it does not affect the sports event contract litigation or expand CFTC authority over sports contracts.",
+   "ty": [
+    "Ban"
+   ],
+   "im": "targeted",
+   "st": 3,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Sen. Adam Schiff (D-CA)",
+   "la": "Passed the Senate by voice vote (amended)",
+   "ld": "2026-11-19",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://defirate.com/news/united-states-senate-passes-amended-death-bets-act/",
+   "nt": "The first prediction market bill to pass either chamber. Now in the House, where the companion is H.R. 7942. Dies Jan. 3, 2027 unless the House acts."
+  },
+  {
+   "j": "US",
+   "n": "H.R. 7942",
+   "t": "DEATH BETS Act (House)",
+   "s": "House companion: bans contracts on terrorism, assassinations, war and the deaths of individuals.",
+   "ty": [
+    "Ban"
+   ],
+   "im": "targeted",
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Rep. Mike Levin (D-CA)",
+   "la": "Referred to subcommittee",
+   "ld": "2026-04-03",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+  },
+  {
+   "j": "US",
+   "n": "S. 4115",
+   "t": "BETS OFF Act",
+   "s": "Bans contracts on terrorism, assassination, war and certain government actions, and on events whose outcome government officials could control or know in advance.",
+   "ty": [
+    "Ban",
+    "Insider trading and ethics"
+   ],
+   "im": "targeted",
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Sen. Chris Murphy (D-CT)",
+   "la": "Referred to Judiciary",
+   "ld": "2026-03-17",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-casar-introduce-bicameral-bill-to-ban-prediction-markets-on-government-actions-war-and-events-ripe-for-rigging"
+  },
+  {
+   "j": "US",
+   "n": "H.R. 7955",
+   "t": "BETS OFF Act (House)",
+   "s": "House companion: bans contracts on war, terrorism, government actions and events officials could control or know in advance.",
+   "ty": [
+    "Ban",
+    "Insider trading and ethics"
+   ],
+   "im": "targeted",
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Rep. Greg Casar (D-TX)",
+   "la": "Referred to Judiciary, Agriculture and Financial Services",
+   "ld": "2026-04-03",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+  },
+  {
+   "j": "US",
+   "n": "H.R. 7477",
+   "t": "Fair Markets and Sports Integrity Act",
+   "s": "Bars CFTC-regulated exchanges from offering contracts on sporting events or casino-style games such as slots, blackjack and poker, defining both terms in the Commodity Exchange Act.",
+   "ty": [
+    "Ban"
+   ],
+   "im": "market",
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Rep. Dina Titus (D-NV)",
+   "la": "Referred to subcommittee",
+   "ld": "2026-03-20",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+  },
+  {
+   "j": "US",
+   "n": "H.R. 10125",
+   "t": "NO PROFIT Act",
+   "s": "Ethics bill restricting officials from profiting on prediction markets; referred to Financial Services, Agriculture, and Energy and Commerce.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "im": "targeted",
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Rep. Jim Himes (D-CT)",
+   "la": "Referred to Financial Services, Agriculture, and Energy and Commerce",
+   "ld": "2026-08-20",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
+   "nt": "Sen. Ruben Gallego (D-AZ) has announced a Senate version that has not been filed."
+  },
+  {
+   "j": "US",
+   "n": "H.R. 10137",
+   "t": "No Insider Trading on National Security Act of 2026",
+   "s": "Bars trading on prediction markets using national security information; referred to Armed Services.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "im": "targeted",
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Rep. George Whitesides (D-CA)",
+   "la": "Referred to Armed Services",
+   "ld": "2026-08-20",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+  },
+  {
+   "j": "US",
+   "n": "H.R. 9429",
+   "t": "Public Service Accountability Act",
+   "s": "Bars members of Congress, senior officials in all three branches and their families from trading event contracts while in federal service, and restricts their trading of stocks and derivatives. Violators forfeit profits and pay a 10% civil penalty.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "im": "targeted",
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Rep. Maggie Goodlander (D-NH)",
+   "la": "Referred to Oversight, House Administration and Judiciary",
+   "ld": "2026-06-24",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+  },
+  {
+   "j": "US",
+   "n": "H.R. 11236",
+   "t": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+   "s": "Stock-trading ban for members of Congress, the president and judges that also covers prediction markets.",
+   "ty": [
+    "Insider trading and ethics"
+   ],
+   "im": "incidental",
+   "st": 2,
+   "o": "active",
+   "y": "2025–26",
+   "sp": "Rep. Anna Paulina Luna (R-FL)",
+   "la": "Failed on a suspension vote in the House",
+   "ld": "2026-12-09",
+   "tp": [
+    "pm"
+   ],
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
   }
  ],
  "watch": [

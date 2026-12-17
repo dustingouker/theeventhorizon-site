@@ -14,7 +14,10 @@
       "Kalshi",
       "Polymarket",
       "\"election betting\"",
-      "\"election wagering\""
+      "\"election wagering\"",
+      "\"casino-style game\"",
+      "\"registered entity\" AND (terrorism OR assassination OR war)",
+      "\"event contract\" AND (official OR officer OR Member)"
     ]
   },
   "auto_add_terms": [
