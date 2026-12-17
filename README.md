@@ -1,6 +1,6 @@
-# theeventhorizon.news
+# data.theeventhorizon.news
 
-Static site for The Event Horizon: homepage plus the prediction markets legislation tracker at `/legislation/`.
+Data site for The Event Horizon (trackers and tools; the newsletter itself lives on Substack): hub page plus the prediction markets legislation tracker at `/legislation/`.
 
 - Bill records live in `legislation/data.json` (`bills` and `watch` arrays). Edit that file to update the tracker; the homepage counts read from it too.
 - Hosted on GitHub Pages from `main`, custom domain in `CNAME`.
@@ -19,3 +19,9 @@ Static site for The Event Horizon: homepage plus the prediction markets legislat
 - `im` impact: `market` (decides whether/how platforms operate), `targeted` (who can trade, which contracts, ads/age), `incidental` (mention in a broader bill), `unrated` (auto-added, needs a rating).
 - `es` for enacted bills: `in_effect`, `later` (with `e` effective date), `blocked` (court order).
 - `xl`: extra LegiScan ids for companion or carried-over versions of the same bill.
+
+## Domain layout
+
+- `theeventhorizon.news` is the Substack newsletter (custom domain).
+- `data.theeventhorizon.news` is this repo. New non-newsletter projects go in their own folder here (e.g. `/legislation/`), not on a new subdomain.
+- Porkbun DNS: `data` CNAME → `dustingouker.github.io`.

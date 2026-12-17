@@ -33,7 +33,7 @@ def api(op, **params):
     for attempt in range(3):
         try:
             req = urllib.request.Request(API + "?" + q, headers={
-                "User-Agent": "EventHorizonLegislationTracker/1.0 (+https://theeventhorizon.news/legislation/)",
+                "User-Agent": "EventHorizonLegislationTracker/1.0 (+https://data.theeventhorizon.news/legislation/)",
                 "Accept": "application/json"})
             try:
                 with urllib.request.urlopen(req, timeout=60) as r:
