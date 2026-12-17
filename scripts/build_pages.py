@@ -162,8 +162,9 @@ def page(j, bills, watch, all_js, updated):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}/logo.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{BASE}/legislation/og.png">
+<meta name="twitter:image" content="{BASE}/legislation/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
