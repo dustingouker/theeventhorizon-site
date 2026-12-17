@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Prediction markets legislation tracker | The Event Horizon</title>
+<title>Prediction markets legislation tracker (beta) | The Event Horizon</title>
 <meta name="description" content="Track every state and federal bill on prediction markets and event contracts: bans, taxes, licensing and insider-trading rules, plus what is coming in 2027. From The Event Horizon.">
 <meta property="og:title" content="Prediction markets legislation tracker">
 <meta property="og:description" content="Every state and federal bill on prediction markets and event contracts, from The Event Horizon.">
@@ -150,7 +150,7 @@ pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-r
  <div class="in">
   <div class="hero">
    <div>
-    <h1 id="h1">Prediction markets legislation tracker</h1>
+    <h1 id="h1">Prediction markets legislation tracker (beta)</h1>
     <p class="lede" id="lede">Every state and federal bill that bans, taxes, licenses or polices prediction markets and event contracts, from the 2025–26 sessions through what is coming in 2027. The map shows the bills that shape the market; switch to all bills to see the rest.</p>
     <div class="map" id="map" aria-label="Map of US states with tracked bills"></div>
     <div class="seg" role="group" aria-label="Which bills color the map"><button id="mm" aria-pressed="true">Market-shaping bills</button><button id="ma" aria-pressed="false">All bills</button></div>
@@ -212,10 +212,10 @@ pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-r
 
 <script>
 {
-const NL={eh:{name:'Prediction markets',pub:'The Event Horizon',topic:'pm',hash:'prediction-markets',h1:'Prediction markets legislation tracker',lede:'Every state and federal bill that bans, taxes, licenses or polices prediction markets and event contracts, from the 2025–26 sessions through what is coming in 2027. The map shows the bills that shape the market; switch to all bills to see the rest.'},
-cl:{name:'Sports betting and iGaming',pub:'The Closing Line',topic:'sb',hash:'sports-betting',h1:'Sports betting and online gambling tracker',lede:'Showing the prediction market bills that also touch sports wagering law. Full sports betting and iGaming coverage is the next build.'},
-sp:{name:'Digital rips',pub:'The Short Print',topic:'dr',hash:'digital-rips',h1:'Digital rips and collectibles tracker',lede:'Bills on digital pack breaks, rips and online collectibles will live here once that research is done.'},
-all:{name:'All gaming',pub:'',topic:'',hash:'all-gaming',h1:'Gaming legislation tracker',lede:'The aggregate view: every bill across prediction markets, sports betting, online gambling and collectibles.'}};
+const NL={eh:{name:'Prediction markets',pub:'The Event Horizon',topic:'pm',hash:'prediction-markets',h1:'Prediction markets legislation tracker (beta)',lede:'Every state and federal bill that bans, taxes, licenses or polices prediction markets and event contracts, from the 2025–26 sessions through what is coming in 2027. The map shows the bills that shape the market; switch to all bills to see the rest.'},
+cl:{name:'Sports betting and iGaming',pub:'The Closing Line',topic:'sb',hash:'sports-betting',h1:'Sports betting and online gambling tracker (beta)',lede:'Showing the prediction market bills that also touch sports wagering law. Full sports betting and iGaming coverage is the next build.'},
+sp:{name:'Digital rips',pub:'The Short Print',topic:'dr',hash:'digital-rips',h1:'Digital rips and collectibles tracker (beta)',lede:'Bills on digital pack breaks, rips and online collectibles will live here once that research is done.'},
+all:{name:'All gaming',pub:'',topic:'',hash:'all-gaming',h1:'Gaming legislation tracker (beta)',lede:'The aggregate view: every bill across prediction markets, sports betting, online gambling and collectibles.'}};
 
 const NAMES={US:'US Congress',AK:'Alaska',AL:'Alabama',AR:'Arkansas',AZ:'Arizona',CA:'California',CO:'Colorado',CT:'Connecticut',DC:'Washington, D.C.',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',IA:'Iowa',ID:'Idaho',IL:'Illinois',IN:'Indiana',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',MA:'Massachusetts',MD:'Maryland',ME:'Maine',MI:'Michigan',MN:'Minnesota',MO:'Missouri',MS:'Mississippi',MT:'Montana',NC:'North Carolina',ND:'North Dakota',NE:'Nebraska',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NV:'Nevada',NY:'New York',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'Virginia',VT:'Vermont',WA:'Washington',WI:'Wisconsin',WV:'West Virginia',WY:'Wyoming'};
 const T='AK00 ME100 VT91 NH101 WA02 ID12 MT22 ND32 MN42 IL52 WI62 MI72 NY82 RI92 MA102 OR03 NV13 WY23 SD33 IA43 IN53 OH63 PA73 NJ83 CT93 CA04 UT14 CO24 NE34 MO44 KY54 WV64 VA74 MD84 DE94 AZ15 NM25 KS35 AR45 TN55 NC65 SC75 DC85 OK36 LA46 MS56 AL66 GA76 HI07 TX37 FL87'.split(' ').map(s=>[s.slice(0,2),+(s.length==5?s.slice(2,4):s[2]),+s.at(-1)]);
