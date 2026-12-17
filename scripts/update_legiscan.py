@@ -224,7 +224,32 @@ def main():
         if ch:
             log.append(f"{rec['j']} {rec['n']}: " + "; ".join(f"{k} -> {v[1]}" for k, v in ch.items() if k in ("o", "la", "st")))
 
-    # 4. Queue new, unknown bills for review.
+    # 4. New bills: add straight to the tracker when they name prediction markets
+    #    (house rule: any mention counts); queue the rest, e.g. a lone "event contract", for review.
+    auto_terms = set(cfg.get("auto_add_terms", []))
+    auto = []
+    for bid, h in sorted(hits.items(), key=lambda x: -x[1].get("relevance", 0)):
+        if bid in by_lid or bid in pending_ids or bid in dismissed or not (h["terms"] & auto_terms):
+            continue
+        m = re.match(r"([A-Z]+)0*(\d+)", h.get("bill_number", ""))
+        rec = {"j": h["state"], "n": f"{m.group(1)} {m.group(2)}" if m else h.get("bill_number", ""),
+               "t": h.get("title", "")[:120], "s": h.get("title", "").rstrip(".") + ".", "ty": [], "st": 1, "o": "active",
+               "y": str(datetime.date.today().year + (1 if datetime.date.today().month == 12 else 0)),
+               "tp": sorted(h["topics"]), "lid": int(bid), "u": h.get("url", ""),
+               "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own."}
+        bill = api("getBill", id=bid)["bill"]
+        if bill.get("description"):
+            rec["s"] = bill["description"].rstrip(".") + "."
+        sess = bill.get("session") or {}
+        rec["y"] = sess.get("session_name") or rec["y"]
+        apply_bill(rec, bill)
+        state["hash"][bid] = bill.get("change_hash")
+        bills.append(rec)
+        by_lid[bid] = rec
+        auto.append(rec)
+        log.append(f"{rec['j']} {rec['n']}: added ({rec['t'][:80]})")
+
+    # 5. Queue the rest for review.
     added = []
     for bid, h in sorted(hits.items(), key=lambda x: -x[1].get("relevance", 0)):
         if bid in by_lid or bid in pending_ids or bid in dismissed:
@@ -242,7 +267,7 @@ def main():
     if log or added:
         data["updated"] = datetime.date.today().isoformat()
 
-    print(f"API calls: {calls}. Search hits: {len(hits)}. Tracked bills updated: {len(log)}. New bills for review: {len(added)}.")
+    print(f"API calls: {calls}. Search hits: {len(hits)}. Added automatically: {len(auto)}. Tracked bills updated: {len(log) - len(auto)}. New bills for review: {len(added)}.")
     for line in log:
         print("  updated", line)
     for a in added:
@@ -260,9 +285,9 @@ def main():
     if summary:
         with open(summary, "w") as f:
             if log:
-                f.write("### Tracked bills that moved\n\n" + "\n".join(f"- {l}" for l in log) + "\n\n")
+                f.write("### Added or moved\n\n" + "\n".join(f"- {l}" for l in log) + "\n\n")
             if added:
-                f.write("### New bills to review\n\nThese matched the search terms but are not on the tracker yet. "
+                f.write("### Bills to review\n\nThese matched only looser terms (like a lone \"event contract\"), which often means something else. "
                         "Say which to add (and which to dismiss) and they will be written up.\n\n")
                 for a in added:
                     f.write(f"- [ ] **{a['j']} {a['n']}**: {a['t']} ({a['ld']}: {a['la']}) [LegiScan]({a['ls']}), matched {', '.join(a['matched'])}\n")

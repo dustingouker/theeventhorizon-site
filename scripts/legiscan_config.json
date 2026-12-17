@@ -1,5 +1,5 @@
 {
-  "note": "Search terms for the daily LegiScan run. Quoted phrases match exactly. Add or remove freely.",
+  "note": "Search terms for the daily LegiScan run. Bills matching any auto_add_terms go straight onto the tracker (any mention of prediction markets counts); others go to review.",
   "year": 2,
   "max_pages_per_query": 3,
   "min_relevance": 50,
@@ -16,5 +16,13 @@
       "\"election betting\"",
       "\"election wagering\""
     ]
-  }
+  },
+  "auto_add_terms": [
+    "\"prediction market\"",
+    "\"prediction markets\"",
+    "\"designated contract market\"",
+    "\"event contracts\"",
+    "Kalshi",
+    "Polymarket"
+  ]
 }
