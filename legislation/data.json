@@ -21,7 +21,10 @@
    "nt": "Same definition states fought out of the intelligence bill. Whether it survives in the final NDAA decides whether sports and elections appear in a federal prediction market definition.",
    "u": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
    "lid": 2167272,
-   "ls": "https://legiscan.com/US/bill/HB11244/2025"
+   "ls": "https://legiscan.com/US/bill/HB11244/2025",
+   "i": "2026-12-08",
+   "sp": "Rep. Mike D. Rogers (R-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/11244/all-info"
   },
   {
    "j": "US",
@@ -66,7 +69,9 @@
    "nt": "Every bill in the 119th Congress dies on Jan. 3, 2027. Watch for reintroduction in the 120th.",
    "u": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-schiff-introduce-bipartisan-legislation-to-ban-sports-prediction-market-contracts-2/",
    "lid": 2137437,
-   "ls": "https://legiscan.com/US/bill/SB4160/2025"
+   "ls": "https://legiscan.com/US/bill/SB4160/2025",
+   "c": "Agriculture, Nutrition, And Forestry",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4160/all-info"
   },
   {
    "j": "US",
@@ -110,14 +115,15 @@
    "i": "2026-04-30",
    "la": "Referred to Senate Agriculture, Nutrition, and Forestry",
    "ld": "2026-04-30",
-   "c": "Senate Agriculture, Nutrition, and Forestry",
+   "c": "Agriculture, Nutrition, And Forestry",
    "tp": [
     "pm"
    ],
    "nt": "The industry-friendly framework bill. Dies Jan. 3, 2027.",
    "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026",
    "lid": 2147313,
-   "ls": "https://legiscan.com/US/bill/SB4469/2025"
+   "ls": "https://legiscan.com/US/bill/SB4469/2025",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4469/all-info"
   },
   {
    "j": "US",
@@ -140,7 +146,9 @@
    "nt": "House bill number not yet captured.",
    "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026",
    "lid": 2138493,
-   "ls": "https://legiscan.com/US/bill/HB8076/2025"
+   "ls": "https://legiscan.com/US/bill/HB8076/2025",
+   "c": "Oversight And Government Reform",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/8076/all-info"
   },
   {
    "j": "US",
@@ -163,7 +171,9 @@
    "nt": "Bill numbers not yet captured.",
    "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026",
    "lid": 2138981,
-   "ls": "https://legiscan.com/US/bill/HB8123/2025"
+   "ls": "https://legiscan.com/US/bill/HB8123/2025",
+   "c": "Agriculture",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/8123/all-info"
   },
   {
    "j": "US",
@@ -282,13 +292,18 @@
    "st": 2,
    "o": "active",
    "y": "2025–26",
-   "la": "In committee",
+   "la": "print number 9251b",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2051964,
-   "ls": "https://legiscan.com/NY/bill/A09251/2025"
+   "ls": "https://legiscan.com/NY/bill/A09251/2025",
+   "ld": "2026-08-17",
+   "i": "2025-11-07",
+   "c": "Consumer Affairs and Protection",
+   "sp": "Rep. Clyde Vanel (D) and 3 cosponsors",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/A9251"
   },
   {
    "j": "NY",
@@ -368,13 +383,19 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Signed into law",
+   "la": "Added as Co-Sponsor Sen. Mary Edly-Allen",
    "lit": "A federal court blocked it on Oct. 30, 2026. Illinois has appealed to the Seventh Circuit.",
    "tp": [
     "pm",
     "sb"
    ],
-   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/"
+   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/",
+   "lid": 2102117,
+   "ld": "2026-06-30",
+   "i": "2026-01-29",
+   "sp": "Sen. Celina Villanueva (D), Rep. Curtis Tarver (D) and 6 cosponsors",
+   "ls": "https://legiscan.com/IL/bill/SB3019/2025",
+   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3019&GAID=18&DocTypeID=SB&LegId=165557&SessionID=114"
   },
   {
    "j": "IL",
@@ -485,7 +506,7 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Signed into law",
+   "la": "Ch. SL 2026-41",
    "e": "2027-01-01",
    "tp": [
     "pm"
@@ -493,7 +514,11 @@
    "nt": "The model other states (Oregon, Colorado) say they will copy in 2027.",
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 1996111,
-   "ls": "https://legiscan.com/NC/bill/S257/2025"
+   "ls": "https://legiscan.com/NC/bill/S257/2025",
+   "ld": "2026-07-07",
+   "i": "2025-03-10",
+   "sp": "Sen. William Jackson (R), Sen. Ralph Hise (R), Sen. Michael Lee (R) and 1 cosponsor",
+   "sl": "https://www.ncleg.gov/BillLookUp/2025/S257"
   },
   {
    "j": "NC",
@@ -506,13 +531,18 @@
    "st": 2,
    "o": "active",
    "y": "2025–26",
-   "la": "In committee",
+   "la": "Ref To Com On Rules, Calendar, and Operations of the House",
    "tp": [
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2147127,
-   "ls": "https://legiscan.com/NC/bill/H1171/2025"
+   "ls": "https://legiscan.com/NC/bill/H1171/2025",
+   "ld": "2026-05-04",
+   "i": "2026-04-30",
+   "c": "Rules, Calendar, and Operations of the House",
+   "sp": "Rep. Mary Harrison (D), Rep. Marcia Morey (D), Rep. Deb Butler (D) and 6 cosponsors",
+   "sl": "https://www.ncleg.gov/BillLookUp/2025/H1171"
   },
   {
    "j": "MN",
@@ -595,14 +625,18 @@
    "st": 5,
    "o": "enacted",
    "y": "2025–26",
-   "la": "Signed into law",
+   "la": "Signed by the Governor",
    "tp": [
     "pm",
     "sb"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "lid": 2118439,
-   "ls": "https://legiscan.com/CT/bill/HB05229/2026"
+   "ls": "https://legiscan.com/CT/bill/HB05229/2026",
+   "ld": "2026-05-19",
+   "i": "2026-02-18",
+   "sp": "Jnt General Law Committee () and 16 cosponsors",
+   "sl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB05229&which_year=2026"
   },
   {
    "j": "OH",
@@ -864,7 +898,11 @@
    ],
    "lid": 2164675,
    "ls": "https://legiscan.com/US/bill/HB11166/2025",
-   "u": "https://legiscan.com/US/bill/HB11166/2025"
+   "u": "https://legiscan.com/US/bill/HB11166/2025",
+   "i": "2026-11-30",
+   "c": "Oversight And Government Reform",
+   "sp": "Rep. Jason Crow (D-US) and 1 cosponsor",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/11166/all-info"
   },
   {
    "j": "US",
@@ -885,7 +923,11 @@
    "lid": 2132705,
    "ls": "https://legiscan.com/US/bill/SB4060/2025",
    "u": "https://legiscan.com/US/bill/SB4060/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-11",
+   "c": "Judiciary",
+   "sp": "Sen. Richard Blumenthal (D-US) and 1 cosponsor",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4060/all-info"
   },
   {
    "j": "US",
@@ -906,7 +948,11 @@
    "lid": 2138559,
    "ls": "https://legiscan.com/US/bill/SB4188/2025",
    "u": "https://legiscan.com/US/bill/SB4188/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-25",
+   "c": "Homeland Security And Governmental Affairs",
+   "sp": "Sen. Elissa Slotkin (D-US) and 3 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4188/all-info"
   },
   {
    "j": "US",
@@ -927,7 +973,11 @@
    "lid": 2070162,
    "ls": "https://legiscan.com/US/bill/HB7004/2025",
    "u": "https://legiscan.com/US/bill/HB7004/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-01-09",
+   "c": "Oversight And Government Reform",
+   "sp": "Rep. Ritchie Torres (D-US) and 45 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/7004/all-info"
   },
   {
    "j": "US",
@@ -948,7 +998,11 @@
    "lid": 2164709,
    "ls": "https://legiscan.com/US/bill/SB5828/2025",
    "u": "https://legiscan.com/US/bill/SB5828/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-11-30",
+   "c": "Armed Services",
+   "sp": "Sen. Elissa Slotkin (D-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/5828/all-info"
   },
   {
    "j": "US",
@@ -969,7 +1023,11 @@
    "lid": 2139239,
    "ls": "https://legiscan.com/US/bill/HB8148/2025",
    "u": "https://legiscan.com/US/bill/HB8148/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-27",
+   "c": "Agriculture",
+   "sp": "Rep. Seth Moulton (D-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/8148/all-info"
   },
   {
    "j": "US",
@@ -990,7 +1048,11 @@
    "lid": 2150047,
    "ls": "https://legiscan.com/US/bill/HB8838/2025",
    "u": "https://legiscan.com/US/bill/HB8838/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-05-14",
+   "c": "Administration",
+   "sp": "Rep. Eugene Vindman (D-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/8838/all-info"
   },
   {
    "j": "US",
@@ -1011,7 +1073,11 @@
    "lid": 2164294,
    "ls": "https://legiscan.com/US/bill/HB11092/2025",
    "u": "https://legiscan.com/US/bill/HB11092/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-11-19",
+   "c": "Judiciary",
+   "sp": "Rep. Sean Casten (D-US) and 1 cosponsor",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/11092/all-info"
   },
   {
    "j": "US",
@@ -1032,7 +1098,10 @@
    "lid": 2154288,
    "ls": "https://legiscan.com/US/bill/HB9367/2025",
    "u": "https://legiscan.com/US/bill/HB9367/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-06-18",
+   "sp": "Rep. Bryan Steil (R-US) and 8 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9367/all-info"
   },
   {
    "j": "US",
@@ -1053,7 +1122,11 @@
    "lid": 2160023,
    "ls": "https://legiscan.com/US/bill/HB10732/2025",
    "u": "https://legiscan.com/US/bill/HB10732/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-10-05",
+   "c": "Administration",
+   "sp": "Rep. Donald Davis (D-US) and 1 cosponsor",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/10732/all-info"
   },
   {
    "j": "US",
@@ -1074,7 +1147,11 @@
    "lid": 2130181,
    "ls": "https://legiscan.com/US/bill/SB4017/2025",
    "u": "https://legiscan.com/US/bill/SB4017/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-05",
+   "c": "Agriculture, Nutrition, And Forestry",
+   "sp": "Sen. Jeff Merkley (D-US) and 4 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4017/all-info"
   },
   {
    "j": "US",
@@ -1095,7 +1172,10 @@
    "lid": 2147385,
    "ls": "https://legiscan.com/US/bill/SR708/2025",
    "u": "https://legiscan.com/US/bill/SR708/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-04-30",
+   "sp": "Sen. Bernie Moreno (R-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-resolution/708/all-info"
   },
   {
    "j": "US",
@@ -1116,7 +1196,11 @@
    "lid": 2148736,
    "ls": "https://legiscan.com/US/bill/HR1263/2025",
    "u": "https://legiscan.com/US/bill/HR1263/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-05-07",
+   "c": "Ethics",
+   "sp": "Rep. Ashley Hinson (R-US) and 2 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-resolution/1263/all-info"
   },
   {
    "j": "US",
@@ -1137,7 +1221,11 @@
    "lid": 2147381,
    "ls": "https://legiscan.com/US/bill/HR1248/2025",
    "u": "https://legiscan.com/US/bill/HR1248/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-04-30",
+   "c": "Ethics",
+   "sp": "Rep. Dina Titus (D-US) and 28 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-resolution/1248/all-info"
   },
   {
    "j": "US",
@@ -1158,7 +1246,11 @@
    "lid": 2157441,
    "ls": "https://legiscan.com/US/bill/HB10109/2025",
    "u": "https://legiscan.com/US/bill/HB10109/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-08-17",
+   "c": "Agriculture",
+   "sp": "Rep. Michael Baumgartner (R-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/10109/all-info"
   },
   {
    "j": "US",
@@ -1179,7 +1271,11 @@
    "lid": 2161502,
    "ls": "https://legiscan.com/US/bill/HB10951/2025",
    "u": "https://legiscan.com/US/bill/HB10951/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-10-29",
+   "c": "Agriculture",
+   "sp": "Rep. George Whitesides (D-US) and 4 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/10951/all-info"
   },
   {
    "j": "US",
@@ -1200,7 +1296,11 @@
    "lid": 2130218,
    "ls": "https://legiscan.com/US/bill/HB7840/2025",
    "u": "https://legiscan.com/US/bill/HB7840/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-05",
+   "c": "Subcommittee on Commodity Markets, Digital Assets, and Rural Development",
+   "sp": "Rep. Blake Moore (R-US) and 7 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/7840/all-info"
   },
   {
    "j": "US",
@@ -1221,7 +1321,11 @@
    "lid": 2149402,
    "ls": "https://legiscan.com/US/bill/HB8771/2025",
    "u": "https://legiscan.com/US/bill/HB8771/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-05-12",
+   "c": "Subcommittee on Commodity Markets, Digital Assets, and Rural Development",
+   "sp": "Rep. Ritchie Torres (D-US) and 1 cosponsor",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/8771/all-info"
   },
   {
    "j": "US",
@@ -1242,7 +1346,11 @@
    "lid": 2167596,
    "ls": "https://legiscan.com/US/bill/HJR230/2025",
    "u": "https://legiscan.com/US/bill/HJR230/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-12-11",
+   "c": "Agriculture",
+   "sp": "Rep. Steven Horsford (D-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/230/all-info"
   },
   {
    "j": "US",
@@ -1263,7 +1371,11 @@
    "lid": 2167595,
    "ls": "https://legiscan.com/US/bill/HJR231/2025",
    "u": "https://legiscan.com/US/bill/HJR231/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-12-11",
+   "c": "Agriculture",
+   "sp": "Rep. Dina Titus (D-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/231/all-info"
   },
   {
    "j": "NJ",
@@ -1284,7 +1396,11 @@
    "lid": 2163575,
    "ls": "https://legiscan.com/NJ/bill/A5862/2026",
    "u": "https://legiscan.com/NJ/bill/A5862/2026",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-12-03",
+   "c": "Tourism, Gaming and the Arts",
+   "sp": "Rep. William Moen (D)",
+   "sl": "https://www.njleg.state.nj.us/bill-search/2026/A5862"
   },
   {
    "j": "MN",
@@ -1294,7 +1410,7 @@
    "ty": [
     "Ban or restrict"
    ],
-   "st": 2,
+   "st": 3,
    "o": "died",
    "y": "2025–26",
    "la": "Senate file first reading, referred to Commerce Finance and Policy",
@@ -1305,7 +1421,11 @@
    "lid": 2133787,
    "ls": "https://legiscan.com/MN/bill/SF4511/2025",
    "u": "https://legiscan.com/MN/bill/SF4511/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-17",
+   "c": "Commerce Finance & Policy",
+   "sp": "Sen. John Marty (D) and 9 cosponsors",
+   "sl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4511/"
   },
   {
    "j": "MN",
@@ -1326,7 +1446,11 @@
    "lid": 2135594,
    "ls": "https://legiscan.com/MN/bill/HF4437/2025",
    "u": "https://legiscan.com/MN/bill/HF4437/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-18",
+   "c": "Commerce Finance & Policy",
+   "sp": "Rep. Emma Greenman (D) and 4 cosponsors",
+   "sl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4437/"
   },
   {
    "j": "MN",
@@ -1347,7 +1471,10 @@
    "lid": 2137040,
    "ls": "https://legiscan.com/MN/bill/SF4760/2025",
    "u": "https://legiscan.com/MN/bill/SF4760/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-23",
+   "sp": "Sen. Ronald Latz (D) and 3 cosponsors",
+   "sl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4760/"
   },
   {
    "j": "CT",
@@ -1368,7 +1495,10 @@
    "lid": 2107959,
    "ls": "https://legiscan.com/CT/bill/HB05038/2026",
    "u": "https://legiscan.com/CT/bill/HB05038/2026",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-02-05",
+   "c": "General Law",
+   "sl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB05038&which_year=2026"
   },
   {
    "j": "NY",
@@ -1389,7 +1519,11 @@
    "lid": 2157351,
    "ls": "https://legiscan.com/NY/bill/A11660/2025",
    "u": "https://legiscan.com/NY/bill/A11660/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-07-29",
+   "c": "Governmental Operations",
+   "sp": "Rep. Keith Powers (D)",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/A11660"
   },
   {
    "j": "NY",
@@ -1410,7 +1544,11 @@
    "lid": 2089310,
    "ls": "https://legiscan.com/NY/bill/A09635/2025",
    "u": "https://legiscan.com/NY/bill/A09635/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-01-21",
+   "c": "Governmental Operations",
+   "sp": "Rep. Phillip Steck (D)",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/A9635"
   },
   {
    "j": "NY",
@@ -1431,7 +1569,11 @@
    "lid": 2141505,
    "ls": "https://legiscan.com/NY/bill/S09825/2025",
    "u": "https://legiscan.com/NY/bill/S09825/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-04-07",
+   "c": "Ethics and Internal Governance",
+   "sp": "Sen. James Skoufis (D)",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/S9825"
   },
   {
    "j": "NY",
@@ -1452,7 +1594,11 @@
    "lid": 2138836,
    "ls": "https://legiscan.com/NY/bill/A10712/2025",
    "u": "https://legiscan.com/NY/bill/A10712/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-26",
+   "c": "Consumer Affairs and Protection",
+   "sp": "Rep. Phillip Steck (D) and 6 cosponsors",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/A10712"
   },
   {
    "j": "NY",
@@ -1462,7 +1608,7 @@
    "ty": [
     "Minors and advertising"
    ],
-   "st": 2,
+   "st": 3,
    "o": "active",
    "y": "2025–26",
    "la": "referred to consumer affairs and protection",
@@ -1473,7 +1619,11 @@
    "lid": 2146084,
    "ls": "https://legiscan.com/NY/bill/S10092/2025",
    "u": "https://legiscan.com/NY/bill/S10092/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-04-28",
+   "c": "Consumer Affairs and Protection",
+   "sp": "Sen. Samra Brouk (D) and 2 cosponsors",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/S10092"
   },
   {
    "j": "IN",
@@ -1494,7 +1644,11 @@
    "lid": 2169815,
    "ls": "https://legiscan.com/IN/bill/SB0039/2027",
    "u": "https://legiscan.com/IN/bill/SB0039/2027",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2027-01-19",
+   "c": "Judiciary",
+   "sp": "Sen. Mike Bohacek (R)",
+   "sl": "https://iga.in.gov/legislative/2027/bills/senate/39/details"
   },
   {
    "j": "PA",
@@ -1515,7 +1669,11 @@
    "lid": 2145506,
    "ls": "https://legiscan.com/PA/bill/SR276/2025",
    "u": "https://legiscan.com/PA/bill/SR276/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-04-23",
+   "c": "Banking & Insurance",
+   "sp": "Sen. Lindsey Williams (D) and 9 cosponsors",
+   "sl": "https://www.palegis.us/legislation/bills/2025/sr276"
   },
   {
    "j": "CA",
@@ -1536,7 +1694,11 @@
    "lid": 2114708,
    "ls": "https://legiscan.com/CA/bill/AB1840/2025",
    "u": "https://legiscan.com/CA/bill/AB1840/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-02-11",
+   "c": "Elections",
+   "sp": "Rep. Kate Sanchez (R)",
+   "sl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1840"
   },
   {
    "j": "CA",
@@ -1557,7 +1719,11 @@
    "lid": 2121523,
    "ls": "https://legiscan.com/CA/bill/AB2446/2025",
    "u": "https://legiscan.com/CA/bill/AB2446/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-02-20",
+   "c": "Governmental Organization",
+   "sp": "Rep. LaShae Sharp-Collins (D)",
+   "sl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2446"
   },
   {
    "j": "CA",
@@ -1578,7 +1744,10 @@
    "lid": 2167590,
    "ls": "https://legiscan.com/CA/bill/AB80/2027",
    "u": "https://legiscan.com/CA/bill/AB80/2027",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-12-11",
+   "sp": "Rep. Carl DeMaio (R)",
+   "sl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB80"
   },
   {
    "j": "VT",
@@ -1599,7 +1768,11 @@
    "lid": 2123292,
    "ls": "https://legiscan.com/VT/bill/H0913/2025",
    "u": "https://legiscan.com/VT/bill/H0913/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-02-25",
+   "c": "Government Operations and Military Affairs",
+   "sp": "Rep. Thomas Stevens (D) and 12 cosponsors",
+   "sl": "https://legislature.vermont.gov/bill/status/2026/H.913"
   },
   {
    "j": "GA",
@@ -1620,7 +1793,11 @@
    "lid": 2123520,
    "ls": "https://legiscan.com/GA/bill/SB571/2025",
    "u": "https://legiscan.com/GA/bill/SB571/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-02-24",
+   "c": "Children and Families",
+   "sp": "Sen. Shawn Still (R), Sen. Jason Anavitarte (R), Sen. John Albers (R) and 2 cosponsors",
+   "sl": "https://www.legis.ga.gov/legislation/73570"
   },
   {
    "j": "IL",
@@ -1642,7 +1819,11 @@
    "lid": 2129911,
    "ls": "https://legiscan.com/IL/bill/SB4168/2025",
    "u": "https://legiscan.com/IL/bill/SB4168/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-05",
+   "c": "Assignments",
+   "sp": "Sen. Michael Hastings (D) and 1 cosponsor",
+   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4168&GAID=18&DocTypeID=SB&LegId=168046&SessionID=114"
   },
   {
    "j": "IL",
@@ -1663,7 +1844,11 @@
    "lid": 2163364,
    "ls": "https://legiscan.com/IL/bill/SB4230/2025",
    "u": "https://legiscan.com/IL/bill/SB4230/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-11-13",
+   "c": "Assignments",
+   "sp": "Sen. Neil Anderson (R)",
+   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4230&GAID=18&DocTypeID=SB&LegId=168931&SessionID=114"
   },
   {
    "j": "IL",
@@ -1684,7 +1869,11 @@
    "lid": 2157816,
    "ls": "https://legiscan.com/IL/bill/HB5811/2025",
    "u": "https://legiscan.com/IL/bill/HB5811/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-09-02",
+   "c": "Rules",
+   "sp": "Rep. Travis Weaver (R) and 20 cosponsors",
+   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5811&GAID=18&DocTypeID=HB&LegId=168884&SessionID=114"
   },
   {
    "j": "NH",
@@ -1705,7 +1894,11 @@
    "lid": 2169221,
    "ls": "https://legiscan.com/NH/bill/SB18/2027",
    "u": "https://legiscan.com/NH/bill/SB18/2027",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-12-09",
+   "c": "Judiciary",
+   "sp": "Sen. David Watters (D) and 5 cosponsors",
+   "sl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=283&sy=2027&sortoption=&txtsessionyear=2027&txtbillnumber=SB18"
   },
   {
    "j": "KY",
@@ -1726,7 +1919,10 @@
    "lid": 2128442,
    "ls": "https://legiscan.com/KY/bill/HB869/2026",
    "u": "https://legiscan.com/KY/bill/HB869/2026",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-03",
+   "sp": "Rep. Adam Bowling (R) and 1 cosponsor",
+   "sl": "https://apps.legislature.ky.gov/record/26RS/hb869.html"
   },
   {
    "j": "MN",
@@ -1747,7 +1943,10 @@
    "lid": 2130570,
    "ls": "https://legiscan.com/MN/bill/SF4223/2025",
    "u": "https://legiscan.com/MN/bill/SF4223/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-03-09",
+   "sp": "Sen. Bonnie Westlin (D) and 1 cosponsor",
+   "sl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4223/"
   },
   {
    "j": "IL",
@@ -1769,7 +1968,11 @@
    "lid": 2158533,
    "ls": "https://legiscan.com/IL/bill/HB5814/2025",
    "u": "https://legiscan.com/IL/bill/HB5814/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-09-14",
+   "c": "Rules",
+   "sp": "Rep. Travis Weaver (R) and 20 cosponsors",
+   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5814&GAID=18&DocTypeID=HB&LegId=168901&SessionID=114"
   },
   {
    "j": "IL",
@@ -1791,7 +1994,11 @@
    "lid": 2163488,
    "ls": "https://legiscan.com/IL/bill/SB4231/2025",
    "u": "https://legiscan.com/IL/bill/SB4231/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-11-13",
+   "c": "Assignments",
+   "sp": "Sen. Neil Anderson (R)",
+   "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4231&GAID=18&DocTypeID=SB&LegId=168932&SessionID=114"
   },
   {
    "j": "VA",
@@ -1813,7 +2020,10 @@
    "lid": 2070217,
    "ls": "https://legiscan.com/VA/bill/SB195/2026",
    "u": "https://legiscan.com/VA/bill/SB195/2026",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-01-09",
+   "sp": "Sen. Lashrecse Aird (D) and 1 cosponsor",
+   "sl": "https://lis.virginia.gov/bill-details/20261/SB195"
   },
   {
    "j": "VA",
@@ -1823,7 +2033,7 @@
    "ty": [
     "Study"
    ],
-   "st": 2,
+   "st": 3,
    "o": "died",
    "y": "2025–26",
    "la": "Failed to Pass from conference",
@@ -1835,7 +2045,10 @@
    "lid": 2085762,
    "ls": "https://legiscan.com/VA/bill/SB609/2026",
    "u": "https://legiscan.com/VA/bill/SB609/2026",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "i": "2026-01-14",
+   "sp": "Sen. Louise Lucas (D) and 1 cosponsor",
+   "sl": "https://lis.virginia.gov/bill-details/20261/SB609"
   },
   {
    "j": "US",
@@ -1857,7 +2070,10 @@
    "lid": 2152779,
    "ls": "https://legiscan.com/US/bill/SB4668/2025",
    "u": "https://legiscan.com/US/bill/SB4668/2025",
-   "nt": "Passed the Senate 77-22 on Sept. 28 and the House, amended, 218-205 on Dec. 15. The event contract clause was added in committee."
+   "nt": "Passed the Senate 77-22 on Sept. 28 and the House, amended, 218-205 on Dec. 15. The event contract clause was added in committee.",
+   "i": "2026-06-02",
+   "sp": "Sen. Ted Cruz (R-US) and 9 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668/all-info"
   },
   {
    "j": "US",
@@ -1879,7 +2095,11 @@
    "lid": 2164688,
    "ls": "https://legiscan.com/US/bill/HB11170/2025",
    "u": "https://legiscan.com/US/bill/HB11170/2025",
-   "nt": "House companion; the Senate bill S. 4668 is the vehicle that passed both chambers."
+   "nt": "House companion; the Senate bill S. 4668 is the vehicle that passed both chambers.",
+   "i": "2026-11-30",
+   "c": "Judiciary",
+   "sp": "Rep. August Pfluger (R-US) and 11 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/11170/all-info"
   },
   {
    "j": "US",
@@ -1901,7 +2121,11 @@
    "lid": 2150635,
    "ls": "https://legiscan.com/US/bill/SB4555/2025",
    "u": "https://legiscan.com/US/bill/SB4555/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-05-18",
+   "c": "Commerce, Science, And Transportation",
+   "sp": "Sen. Katie Boyd Britt (R-US) and 9 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4555/all-info"
   },
   {
    "j": "US",
@@ -1923,7 +2147,11 @@
    "lid": 2151420,
    "ls": "https://legiscan.com/US/bill/HB8970/2025",
    "u": "https://legiscan.com/US/bill/HB8970/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-05-21",
+   "c": "Energy And Commerce",
+   "sp": "Rep. Daniel Goldman (D-US) and 1 cosponsor",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/8970/all-info"
   },
   {
    "j": "US",
@@ -1945,7 +2173,10 @@
    "lid": 2153939,
    "ls": "https://legiscan.com/US/bill/SB4784/2025",
    "u": "https://legiscan.com/US/bill/SB4784/2025",
-   "nt": "Senate NDAA; the final text moved as H.R. 11244."
+   "nt": "Senate NDAA; the final text moved as H.R. 11244.",
+   "i": "2026-06-15",
+   "sp": "Sen. Roger Wicker (R-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784/all-info"
   },
   {
    "j": "MN",
@@ -1966,7 +2197,10 @@
    "lid": 2141726,
    "ls": "https://legiscan.com/MN/bill/SF5052/2025",
    "u": "https://legiscan.com/MN/bill/SF5052/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-04-09",
+   "sp": "Sen. Ann Rest (D)",
+   "sl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/5052/"
   },
   {
    "j": "NJ",
@@ -1988,7 +2222,10 @@
    "lid": 2166630,
    "ls": "https://legiscan.com/NJ/bill/A5916/2026",
    "u": "https://legiscan.com/NJ/bill/A5916/2026",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-12-07",
+   "sp": "Rep. Maureen Rowan (D), Rep. Louis Greenwald (D), Rep. William Moen (D)",
+   "sl": "https://www.njleg.state.nj.us/bill-search/2026/A5916"
   },
   {
    "j": "NJ",
@@ -2010,7 +2247,10 @@
    "lid": 2167100,
    "ls": "https://legiscan.com/NJ/bill/S5081/2026",
    "u": "https://legiscan.com/NJ/bill/S5081/2026",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-12-10",
+   "sp": "Rep. John Burzichelli (D), Sen. Michael Testa (R)",
+   "sl": "https://www.njleg.state.nj.us/bill-search/2026/S5081"
   },
   {
    "j": "US",
@@ -2031,7 +2271,11 @@
    "lid": 2155937,
    "ls": "https://legiscan.com/US/bill/HB9706/2025",
    "u": "https://legiscan.com/US/bill/HB9706/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-07-15",
+   "c": "Agriculture",
+   "sp": "Rep. Josh Gottheimer (D-US) and 9 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9706/all-info"
   },
   {
    "j": "TN",
@@ -2041,8 +2285,8 @@
    "ty": [
     "Integrity and criminal"
    ],
-   "st": 2,
-   "o": "died",
+   "st": 5,
+   "o": "enacted",
    "y": "2025–26",
    "la": "Comp. became Pub. Ch. 1109",
    "ld": "2026-05-27",
@@ -2052,7 +2296,10 @@
    "lid": 2092067,
    "ls": "https://legiscan.com/TN/bill/HB2079/2025",
    "u": "https://legiscan.com/TN/bill/HB2079/2025",
-   "nt": "House companion of SB 1992, which became law."
+   "nt": "House companion of SB 1992, which became law.",
+   "i": "2026-01-23",
+   "sp": "Rep. Mary Littleton (R) and 2 cosponsors",
+   "sl": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2079&ga=114"
   },
   {
    "j": "US",
@@ -2073,7 +2320,11 @@
    "lid": 2155314,
    "ls": "https://legiscan.com/US/bill/HB9560/2025",
    "u": "https://legiscan.com/US/bill/HB9560/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-06-30",
+   "c": "Oversight And Government Reform",
+   "sp": "Rep. Kristen McDonald Rivet (D-US) and 3 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9560/all-info"
   },
   {
    "j": "US",
@@ -2094,7 +2345,11 @@
    "lid": 2158306,
    "ls": "https://legiscan.com/US/bill/HB10450/2025",
    "u": "https://legiscan.com/US/bill/HB10450/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-09-16",
+   "c": "Oversight And Government Reform",
+   "sp": "Rep. Mariannette Miller-Meeks (R-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/10450/all-info"
   },
   {
    "j": "US",
@@ -2115,7 +2370,11 @@
    "lid": 2152349,
    "ls": "https://legiscan.com/US/bill/HB9082/2025",
    "u": "https://legiscan.com/US/bill/HB9082/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-05-29",
+   "c": "Armed Services",
+   "sp": "Rep. Eugene Vindman (D-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9082/all-info"
   },
   {
    "j": "US",
@@ -2136,7 +2395,11 @@
    "lid": 2150750,
    "ls": "https://legiscan.com/US/bill/HB8912/2025",
    "u": "https://legiscan.com/US/bill/HB8912/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-05-19",
+   "c": "Administration",
+   "sp": "Rep. Ritchie Torres (D-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/8912/all-info"
   },
   {
    "j": "US",
@@ -2157,7 +2420,11 @@
    "lid": 2157728,
    "ls": "https://legiscan.com/US/bill/HB10199/2025",
    "u": "https://legiscan.com/US/bill/HB10199/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-08-31",
+   "c": "Oversight And Government Reform",
+   "sp": "Rep. Eugene Vindman (D-US)",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/10199/all-info"
   },
   {
    "j": "US",
@@ -2178,7 +2445,11 @@
    "lid": 2153473,
    "ls": "https://legiscan.com/US/bill/HB9222/2025",
    "u": "https://legiscan.com/US/bill/HB9222/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-06-09",
+   "c": "Judiciary",
+   "sp": "Rep. Greg Landsman (D-US) and 2 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9222/all-info"
   },
   {
    "j": "US",
@@ -2199,7 +2470,192 @@
    "lid": 2156842,
    "ls": "https://legiscan.com/US/bill/SB5238/2025",
    "u": "https://legiscan.com/US/bill/SB5238/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own."
+   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "i": "2026-08-04",
+   "c": "Judiciary",
+   "sp": "Sen. Jeff Merkley (D-US) and 2 cosponsors",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/5238/all-info"
+  },
+  {
+   "j": "NJ",
+   "n": "S 4447",
+   "t": "Establishes surtax on certain incomes derived from operation of prediction markets.",
+   "s": "Establishes surtax on certain incomes derived from operation of prediction markets.",
+   "ty": [],
+   "st": 1,
+   "o": "active",
+   "y": "2026-2027 Regular Session",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2153277,
+   "u": "https://legiscan.com/NJ/bill/S4447/2026",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "Reported from Senate Committee as a Substitute, 2nd Reading",
+   "ld": "2026-06-28",
+   "i": "2026-06-11",
+   "sp": "Rep. Nicholas Scutari (D), Rep. Paul Sarlo (D)",
+   "ls": "https://legiscan.com/NJ/bill/S4447/2026",
+   "sl": "https://www.njleg.state.nj.us/bill-search/2026/S4447"
+  },
+  {
+   "j": "NJ",
+   "n": "S 3692",
+   "t": "Prohibits operation of certain prediction markets in this State; authorizes athletic event markets operating in complian",
+   "s": "Prohibits operation of certain prediction markets in this State; authorizes athletic event markets operating in compliance with sports wagering regulations; establishes public awareness campaign.",
+   "ty": [],
+   "st": 2,
+   "o": "active",
+   "y": "2026-2027 Regular Session",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2120522,
+   "u": "https://legiscan.com/NJ/bill/S3692/2026",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+   "ld": "2026-02-24",
+   "i": "2026-02-24",
+   "c": "State Government, Wagering, Tourism & Historic Preservation",
+   "sp": "Rep. Shirley Turner (D), Rep. John McKeon (D) and 1 cosponsor",
+   "ls": "https://legiscan.com/NJ/bill/S3692/2026",
+   "sl": "https://www.njleg.state.nj.us/bill-search/2026/S3692"
+  },
+  {
+   "j": "NY",
+   "n": "S 9414",
+   "t": "Enacts the oversight and regulation of activity for contracts linked to events (ORACLE) act to provide for requirements ",
+   "s": "Enacts the oversight and regulation of activity for contracts linked to events (ORACLE) act to provide for requirements and restrictions on prediction markets.",
+   "ty": [],
+   "st": 2,
+   "o": "active",
+   "y": "2025-2026 General Assembly",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2131701,
+   "u": "https://legiscan.com/NY/bill/S09414/2025",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "Reported and committed to finance",
+   "ld": "2026-05-20",
+   "i": "2026-03-10",
+   "c": "Finance",
+   "sp": "Sen. Joseph Addabbo (D)",
+   "ls": "https://legiscan.com/NY/bill/S09414/2025",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/S9414"
+  },
+  {
+   "j": "NY",
+   "n": "S 8889",
+   "t": "Requires a license from the department of financial services to operate a prediction market; defines \"prediction market\"",
+   "s": "Requires a license from the department of financial services to operate a prediction market; defines \"prediction market\" as any platform, electronic or physical, that allows participants to place wagers, trades, or financial positions on the outcome of future events, including but not limited to political, economic, weather, or other contingencies, where payouts are tied to event outcomes; provides for standards of conduct and enforcement authority by the department of financial services.",
+   "ty": [],
+   "st": 2,
+   "o": "active",
+   "y": "2025-2026 General Assembly",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2073201,
+   "u": "https://legiscan.com/NY/bill/S08889/2025",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "Referred to banks",
+   "ld": "2026-01-13",
+   "i": "2026-01-13",
+   "c": "Banks",
+   "sp": "Sen. Jeremy Cooney (D)",
+   "ls": "https://legiscan.com/NY/bill/S08889/2025",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/S8889"
+  },
+  {
+   "j": "US",
+   "n": "SB 4226",
+   "t": "STOP Corrupt Bets Act of 2026 Stop Trading On Predictions and Corrupt Bets Act of 2026",
+   "s": "A bill to amend the Commodity Exchange Act to prohibit certain event contracts on prediction markets, and for other purposes.",
+   "ty": [],
+   "st": 2,
+   "o": "active",
+   "y": "119th Congress",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2139036,
+   "u": "https://legiscan.com/US/bill/SB4226/2025",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+   "ld": "2026-03-26",
+   "i": "2026-03-26",
+   "c": "Agriculture, Nutrition, And Forestry",
+   "sp": "Sen. Jeff Merkley (D-US) and 4 cosponsors",
+   "ls": "https://legiscan.com/US/bill/SB4226/2025",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4226/all-info"
+  },
+  {
+   "j": "US",
+   "n": "SB 4615",
+   "t": "Intelligence Authorization Act for Fiscal Year 2027",
+   "s": "An original bill to authorize appropriations for fiscal year 2027 for intelligence and intelligence-related activities of the United States Government, the Intelligence Community Management Account, and the Central Intelligence Agency Retirement and Disability System, and for other purposes.",
+   "ty": [],
+   "st": 1,
+   "o": "active",
+   "y": "119th Congress",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2151090,
+   "u": "https://legiscan.com/US/bill/SB4615/2025",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "By Senator Cotton from Select Committee on Intelligence filed written report. Report No. 119-133. Additional and Minority views filed.",
+   "ld": "2026-08-05",
+   "i": "2026-05-20",
+   "sp": "Sen. Tom Cotton (R-US)",
+   "ls": "https://legiscan.com/US/bill/SB4615/2025",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4615/all-info"
+  },
+  {
+   "j": "VA",
+   "n": "HB 271",
+   "t": "Gaming Commission; established, penalties, report.",
+   "s": "Virginia Gaming Commission established; penalties. Establishes the Virginia Gaming Commission as an independent agency of the Commonwealth, exclusive of the legislative, executive, or judicial branches of government, to oversee and regulate all forms of legal gambling in the Commonwealth except for the state lottery. The bill sets eligibility requirements for the appointment of a Commissioner and Virginia Gaming Commission Board members, provides powers and duties of such Commissioner and Board members, and provides for the transfer of current employees of relevant state agencies to the Commission. The bill contains numerous technical amendments.",
+   "ty": [],
+   "st": 3,
+   "o": "active",
+   "y": "2027 Regular Session",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2160841,
+   "u": "https://legiscan.com/VA/bill/HB271/2027",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "Left in General Laws and Technology",
+   "ld": "2026-11-17",
+   "i": "2026-01-09",
+   "c": "General Laws and Technology",
+   "sp": "Rep. Paul Krizek (D) and 2 cosponsors",
+   "ls": "https://legiscan.com/VA/bill/HB271/2027",
+   "sl": "https://lis.virginia.gov/bill-details/20271/HB271"
+  },
+  {
+   "j": "US",
+   "n": "HB 8800",
+   "t": "Military Chaplains Modernization Act of 2026 SHIPS for America Act of 2026 Shipbuilding and Harbor Infrastructure for Pr",
+   "s": "To authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes.",
+   "ty": [],
+   "st": 3,
+   "o": "active",
+   "y": "119th Congress",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2149701,
+   "u": "https://legiscan.com/US/bill/HB8800/2025",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "Received in the Senate.",
+   "ld": "2026-09-14",
+   "i": "2026-05-13",
+   "sp": "Rep. Mike D. Rogers (R-US) and 1 cosponsor",
+   "ls": "https://legiscan.com/US/bill/HB8800/2025",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/8800/all-info"
   }
  ],
  "watch": [
