@@ -36,7 +36,8 @@ def api(op, **params):
                 calls += 1
                 d = json.load(r)
             if d.get("status") != "OK":
-                raise RuntimeError(f"{op}: {d.get('alert', d)}")
+                msg = d.get("alert", {}).get("message") if isinstance(d.get("alert"), dict) else d.get("alert", d)
+                sys.exit(f"LegiScan returned an error for {op} ({params}): {msg}")
             return d
         except (OSError, ValueError) as e:
             if attempt == 2:
