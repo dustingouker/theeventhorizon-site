@@ -13,3 +13,9 @@ Static site for The Event Horizon: homepage plus the prediction markets legislat
 - New bills matching the terms in `scripts/legiscan_config.json` go to `scripts/legiscan_review.json` and a GitHub issue; nothing new is published until someone adds it to `data.json`.
 - `scripts/legiscan_state.json` stores change hashes so unchanged bills cost no API calls.
 - Run by hand: Actions tab → "Daily LegiScan update" → Run workflow.
+
+## Bill fields worth knowing
+
+- `im` impact: `market` (decides whether/how platforms operate), `targeted` (who can trade, which contracts, ads/age), `incidental` (mention in a broader bill), `unrated` (auto-added, needs a rating).
+- `es` for enacted bills: `in_effect`, `later` (with `e` effective date), `blocked` (court order).
+- `xl`: extra LegiScan ids for companion or carried-over versions of the same bill.

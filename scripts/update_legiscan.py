@@ -113,6 +113,7 @@ def stage_and_outcome(bill, rec, last_action=""):
     sess = bill.get("session") or {}
     cur = rec.get("st", 0)
     if status == 4:
+        rec.setdefault("es", "in_effect")
         return 5, "enacted"
     if status in (5, 6):
         return cur, "died"
@@ -175,6 +176,7 @@ def main():
 
     bills = data["bills"]
     by_lid = {str(b["lid"]): b for b in bills if b.get("lid")}
+    companions = {str(x): b for b in bills for x in b.get("xl", [])}  # companion / carried-over bill ids
     by_num = {}
     for b in bills:
         for k in norm(b.get("n", "")):
@@ -203,14 +205,20 @@ def main():
 
     # 2. Link existing tracker records to LegiScan ids by state + number.
     for bid, h in hits.items():
-        if bid in by_lid:
+        if bid in by_lid or bid in companions:
             continue
         for k in norm(h.get("bill_number", ""), ours=False):
             rec = by_num.get((h["state"], k))
-            if rec and not rec.get("lid"):
+            if not rec:
+                continue
+            if not rec.get("lid"):
                 rec["lid"] = int(bid)
                 by_lid[bid] = rec
-                break
+            elif rec.get("o") not in ("died", "dropped", "enacted"):
+                # same number, different LegiScan id: a companion in the record, or a carried-over bill
+                rec.setdefault("xl", []).append(int(bid))
+                companions[bid] = rec
+            break
 
     # 3. Refresh tracked bills whose change_hash moved (or that we have never fetched).
     log = []
@@ -232,13 +240,13 @@ def main():
     auto_terms = set(cfg.get("auto_add_terms", []))
     auto = []
     for bid, h in sorted(hits.items(), key=lambda x: -x[1].get("relevance", 0)):
-        if bid in by_lid or bid in pending_ids or bid in dismissed or not (h["terms"] & auto_terms):
+        if bid in by_lid or bid in companions or bid in pending_ids or bid in dismissed or not (h["terms"] & auto_terms):
             continue
         m = re.match(r"([A-Z]+)0*(\d+)", h.get("bill_number", ""))
         rec = {"j": h["state"], "n": f"{m.group(1)} {m.group(2)}" if m else h.get("bill_number", ""),
                "t": h.get("title", "")[:120], "s": h.get("title", "").rstrip(".") + ".", "ty": [], "st": 1, "o": "active",
                "y": str(datetime.date.today().year + (1 if datetime.date.today().month == 12 else 0)),
-               "tp": sorted(h["topics"]), "lid": int(bid), "u": h.get("url", ""),
+               "tp": sorted(h["topics"]), "lid": int(bid), "u": h.get("url", ""), "im": "unrated",
                "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own."}
         bill = api("getBill", id=bid)["bill"]
         if bill.get("description"):
@@ -255,7 +263,7 @@ def main():
     # 5. Queue the rest for review.
     added = []
     for bid, h in sorted(hits.items(), key=lambda x: -x[1].get("relevance", 0)):
-        if bid in by_lid or bid in pending_ids or bid in dismissed:
+        if bid in by_lid or bid in companions or bid in pending_ids or bid in dismissed:
             continue
         item = {
             "bill_id": int(bid), "j": h["state"], "n": h.get("bill_number", ""), "t": h.get("title", ""),

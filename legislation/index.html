@@ -93,6 +93,8 @@ td .ti{font-weight:700;display:block}
 td .su{color:var(--mut);font-size:14px;display:block;max-width:60ch}
 .num{font-weight:800;white-space:nowrap}
 .pill{display:inline-block;font-size:13px;font-weight:700;padding:4px 9px 1px;border-radius:999px;white-space:nowrap}
+.imp{display:inline-flex;gap:4px;margin-bottom:6px;align-items:center;font-size:13px;font-weight:700;white-space:nowrap}.imp i{display:inline-block;width:8px;height:14px;border-radius:2px;background:var(--line)}.imp i.on{background:var(--ink)}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;margin-top:14px}.seg button{min-height:40px;padding:9px 14px 5px;border:0;background:none;font-weight:600;font-size:14px}.seg button[aria-pressed=true]{background:var(--ink);color:var(--land)}
 .p-enacted{background:var(--blu);color:#fff}.p-active{background:var(--grn);color:#fff}.p-pre{background:var(--yel);color:#13242e}.p-died,.p-dropped{background:var(--red);color:#fff}
 .tag{display:inline-block;font-size:13px;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin:0 4px 4px 0;white-space:nowrap}
 .flag{display:block;font-size:13px;color:var(--brown);font-weight:700;margin-top:4px}
@@ -149,8 +151,9 @@ pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-r
   <div class="hero">
    <div>
     <h1 id="h1">Prediction markets legislation tracker</h1>
-    <p class="lede" id="lede">Every state and federal bill that bans, taxes, licenses or polices prediction markets and event contracts, from the 2025–26 sessions through what is coming in 2027.</p>
+    <p class="lede" id="lede">Every state and federal bill that bans, taxes, licenses or polices prediction markets and event contracts, from the 2025–26 sessions through what is coming in 2027. The map shows the bills that shape the market; switch to all bills to see the rest.</p>
     <div class="map" id="map" aria-label="Map of US states with tracked bills"></div>
+    <div class="seg" role="group" aria-label="Which bills color the map"><button id="mm" aria-pressed="true">Market-shaping bills</button><button id="ma" aria-pressed="false">All bills</button></div>
     <div class="key">
      <span><i style="background:var(--grn)"></i>Active bill</span>
      <span><i style="background:var(--blu)"></i>Law enacted</span>
@@ -176,7 +179,8 @@ pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-r
    <label class="q">Search<input id="q" type="search" placeholder="Bill number, sponsor, keyword"></label>
    <label>Jurisdiction<select id="fj"></select></label>
    <label>Status<select id="fs">
-    <option value="">Any status</option><option value="active">Active</option><option value="enacted">Enacted</option><option value="pre">Prefiled or carried into 2027</option><option value="died">Died, failed or dropped</option></select></label>
+    <option value="">Any status</option><option value="active">Active</option><option value="enacted">Enacted (any)</option><option value="in_effect">In effect</option><option value="later">Enacted, takes effect later</option><option value="blocked">Enacted, blocked in court</option><option value="pre">Prefiled or carried into 2027</option><option value="died">Died, failed or dropped</option></select></label>
+   <label>Impact<select id="fi"><option value="">Any impact</option><option value="market">Market-shaping</option><option value="targeted">Targeted</option><option value="incidental">Incidental</option><option value="unrated">Not yet rated</option></select></label>
    <label>Policy type<select id="ft"></select></label>
    <label>Session<select id="fy"><option value="">All sessions</option><option value="2025–26">2025–26</option><option value="2027">2027</option></select></label>
    <button class="ghost" id="clear">Clear</button>
@@ -197,7 +201,7 @@ pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-r
 <section class="band" id="about">
  <div class="in">
   <h2>About this tracker</h2>
-  <p class="lede">The Event Horizon tracks bills in Congress and all 50 states that ban, tax, license or police prediction markets and event contracts. Status and last actions update daily from <a href="https://legiscan.com/">LegiScan</a> (bill data licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; summaries and notes are our own). Records are also checked against legislature websites, NCSL and news coverage. Know of a bill we are missing? Reply to any issue of the newsletter.</p>
+  <p class="lede">The Event Horizon tracks bills in Congress and all 50 states that ban, tax, license or police prediction markets and event contracts. Status and last actions update daily from <a href="https://legiscan.com/">LegiScan</a> (bill data licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; summaries and notes are our own). Records are also checked against legislature websites, NCSL and news coverage. </p><p class="lede"><b>Impact.</b> Market-shaping bills decide whether or how platforms can operate (bans, taxes, licensing, treating contracts as betting). Targeted bills limit who can trade, which contracts can be listed, or how platforms advertise. Incidental bills mention prediction markets inside a broader bill. Know of a bill we are missing? Reply to any issue of the newsletter.</p>
  </div>
 </section>
 <footer><p>© 2026 The Event Horizon · <a href="../">Home</a> · <a href="https://nexteventhorizon.substack.com/archive">Read past issues on Substack</a></p></footer>
@@ -208,7 +212,7 @@ pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-r
 
 <script>
 {
-const NL={eh:{name:'Prediction markets',pub:'The Event Horizon',topic:'pm',hash:'prediction-markets',h1:'Prediction markets legislation tracker',lede:'Every state and federal bill that bans, taxes, licenses or polices prediction markets and event contracts, from the 2025–26 sessions through what is coming in 2027.'},
+const NL={eh:{name:'Prediction markets',pub:'The Event Horizon',topic:'pm',hash:'prediction-markets',h1:'Prediction markets legislation tracker',lede:'Every state and federal bill that bans, taxes, licenses or polices prediction markets and event contracts, from the 2025–26 sessions through what is coming in 2027. The map shows the bills that shape the market; switch to all bills to see the rest.'},
 cl:{name:'Sports betting and iGaming',pub:'The Closing Line',topic:'sb',hash:'sports-betting',h1:'Sports betting and online gambling tracker',lede:'Showing the prediction market bills that also touch sports wagering law. Full sports betting and iGaming coverage is the next build.'},
 sp:{name:'Digital rips',pub:'The Short Print',topic:'dr',hash:'digital-rips',h1:'Digital rips and collectibles tracker',lede:'Bills on digital pack breaks, rips and online collectibles will live here once that research is done.'},
 all:{name:'All gaming',pub:'',topic:'',hash:'all-gaming',h1:'Gaming legislation tracker',lede:'The aggregate view: every bill across prediction markets, sports betting, online gambling and collectibles.'}};
@@ -219,6 +223,10 @@ const T='AK00 ME100 VT91 NH101 WA02 ID12 MT22 ND32 MN42 IL52 WI62 MI72 NY82 RI92
 const NCSL='https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation';
 const STAGES=['Prefiled','Introduced','Committee','Passed one chamber','Passed both','Law'];
 const OUT={enacted:'Enacted',active:'Active',pre:'Prefiled for 2027',died:'Died',dropped:'Dropped'};
+const IM={market:['Market-shaping',3],targeted:['Targeted',2],incidental:['Incidental',1],unrated:['Not yet rated',0]};
+const imOf=b=>IM[b.im]?b.im:'unrated';
+const pill=b=>{if(b.o!='enacted')return OUT[b.o];if(b.es=='blocked')return 'Blocked in court';if(b.es=='later')return b.e?'Takes effect '+fmt(b.e):'Enacted, not yet in effect';return 'In effect'};
+const imp=b=>{const[l,n]=IM[imOf(b)];return `<span class="imp" title="Impact: ${l}">${[1,2,3].map(k=>`<i class="${k<=n?'on':''}"></i>`).join('')} ${l}</span>`};
 
 // b: j jurisdiction, n number, t title, s summary, ty policy types, st stage index, o outcome, y session, sp sponsors, i introduced, la last action, ld last action date, c committee, e effective, lit litigation, tp topics, nt editor note, u source url
 let B=[];
@@ -230,14 +238,14 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const MO=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
 const fmt=d=>{if(!d)return'';const[y,m,dd]=d.split('-');return m?(dd?`${MO[m-1]} ${+dd}, ${y}`:`${MO[m-1]} ${y}`):y};
 const $=id=>document.getElementById(id);
-const S={nl:'eh',q:'',j:'',s:'',t:'',y:''};
+const S={nl:'eh',q:'',j:'',s:'',t:'',y:'',i:'',all:false};
 
 const inNL=b=>!NL[S.nl].topic||b.tp.includes(NL[S.nl].topic);
 const scope=()=>B.filter(inNL);
 const wscope=()=>W;
 const sOf=b=>b.o=='dropped'?'died':b.o;
 const RANK={enacted:4,active:3,pre:2,watch:1,died:0};
-function best(j){const bs=scope().filter(b=>b.j==j);let r=bs.length?bs.map(sOf).sort((a,b)=>RANK[b]-RANK[a])[0]:'';if(!r&&wscope().some(w=>w.j==j))r='watch';return[r,bs.length]}
+function best(j){const bs=scope().filter(b=>b.j==j&&(S.all||imOf(b)=='market'));let r=bs.length?bs.map(sOf).sort((a,b)=>RANK[b]-RANK[a])[0]:'';if(!r&&wscope().some(w=>w.j==j))r='watch';return[r,bs.length]}
 
 function drawMap(){
  let h=T.map(([c,x,y])=>{const[r,n]=best(c);return`<button class="t ${r=='pre'?'pre':r} ${S.j==c?'on':''}" data-j="${c}" style="grid-column:${x+1};grid-row:${y+1}" aria-label="${esc(NAMES[c])}: ${n} bills">${c}${n?`<small>${n}</small>`:''}</button>`}).join('');
@@ -247,7 +255,8 @@ function drawMap(){
 }
 function drawFigs(){
  const s=scope();const js=new Set(s.map(b=>b.j));
- const f=[[s.length,'bills tracked'],[js.size,'jurisdictions'],[s.filter(b=>b.o=='enacted').length,'laws enacted'],[s.filter(b=>b.o=='pre').length+wscope().length,'prefiled or expected for 2027']];
+ const m=s.filter(b=>imOf(b)=='market');
+ const f=[[s.length,'bills tracked in '+js.size+' jurisdictions'],[m.length,'market-shaping bills'],[m.filter(b=>b.o=='enacted').length,'market-shaping laws enacted'],[s.filter(b=>b.o=='pre').length+wscope().length,'prefiled or expected for 2027']];
  $('figs').innerHTML=f.map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
  const r=s.filter(b=>b.ld).sort((a,b)=>b.ld.localeCompare(a.ld)).slice(0,4);
  $('recent').innerHTML=r.length?r.map(b=>`<li><button data-id="${B.indexOf(b)}"><time>${esc(fmt(b.ld))}</time><span><b>${esc(b.j)} ${esc(b.n)}</b> ${esc(b.la)}</span></button></li>`).join(''):'<li style="padding:10px 0">Nothing yet.</li>';
@@ -261,12 +270,12 @@ function drawSelects(){
 }
 function drawTable(){
  const q=S.q.toLowerCase();
- const r=scope().filter(b=>(!S.j||b.j==S.j)&&(!S.s||sOf(b)==S.s)&&(!S.t||b.ty.includes(S.t))&&(!S.y||b.y==S.y)&&(!q||[b.n,b.t,b.s,b.sp,NAMES[b.j]].join(' ').toLowerCase().includes(q)))
-  .sort((a,b)=>RANK[sOf(b)]-RANK[sOf(a)]||(a.j=='US'?-1:b.j=='US'?1:NAMES[a.j].localeCompare(NAMES[b.j])));
+ const r=scope().filter(b=>(!S.j||b.j==S.j)&&(!S.s||sOf(b)==S.s||(b.o=='enacted'&&(b.es||'in_effect')==S.s))&&(!S.i||imOf(b)==S.i)&&(!S.t||b.ty.includes(S.t))&&(!S.y||b.y==S.y)&&(!q||[b.n,b.t,b.s,b.sp,NAMES[b.j]].join(' ').toLowerCase().includes(q)))
+  .sort((a,b)=>IM[imOf(b)][1]-IM[imOf(a)][1]||RANK[sOf(b)]-RANK[sOf(a)]||(a.j=='US'?-1:b.j=='US'?1:NAMES[a.j].localeCompare(NAMES[b.j])));
  $('count').textContent=`${r.length} of ${scope().length} bills`+(S.j?` in ${NAMES[S.j]}`:'');
  if(!scope().length){$('tbl').innerHTML=`<div class="empty"><h3>No bills tracked here yet</h3><p>${esc(NL[S.nl].lede)}</p></div>`;return}
  if(!r.length){$('tbl').innerHTML='<div class="empty"><h3>No bills match these filters</h3><p>Try clearing a filter.</p></div>';return}
- $('tbl').innerHTML=`<table class="stack"><thead><tr><th>Where</th><th>Bill</th><th>What it does</th><th>Policy</th><th>Status</th><th>Last action</th></tr></thead><tbody>${r.map(b=>`<tr data-id="${B.indexOf(b)}" tabindex="0"><td>${esc(NAMES[b.j])}</td><td class="num">${esc(b.n)}</td><td><span class="ti">${esc(b.t)}</span><span class="su">${esc(b.s)}</span></td><td>${b.ty.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</td><td><span class="pill p-${b.o}">${OUT[b.o]}</span>${b.lit?'<span class="flag">In court</span>':''}</td><td>${esc(b.la)}${b.ld?`<br><span class="su">${esc(fmt(b.ld))}</span>`:''}</td></tr>`).join('')}</tbody></table>`;
+ $('tbl').innerHTML=`<table class="stack"><thead><tr><th>Where</th><th>Bill</th><th>What it does</th><th>Policy</th><th>Status</th><th>Last action</th></tr></thead><tbody>${r.map(b=>`<tr data-id="${B.indexOf(b)}" tabindex="0"><td>${esc(NAMES[b.j])}</td><td class="num">${esc(b.n)}</td><td>${imp(b)}<span class="ti">${esc(b.t)}</span><span class="su">${esc(b.s)}</span></td><td>${b.ty.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</td><td><span class="pill p-${b.o}">${esc(pill(b))}</span>${b.lit&&b.es!='blocked'?'<span class="flag">In court</span>':''}</td><td>${esc(b.la)}${b.ld?`<br><span class="su">${esc(fmt(b.ld))}</span>`:''}</td></tr>`).join('')}</tbody></table>`;
 }
 function drawWatch(){
  const w=wscope();
@@ -276,7 +285,7 @@ function drawWatch(){
 function open(i){
  const b=B[i];if(!b)return;
  const st=b.o=='enacted'?5:b.st;
- const rows=[['Status',`<span class="pill p-${b.o}">${OUT[b.o]}</span>`],['Session',esc(b.y)],['Sponsors',esc(b.sp)],['Introduced',esc(fmt(b.i))],['Last action',esc(b.la)+(b.ld?` · ${esc(fmt(b.ld))}`:'')],['Committee',esc(b.c)],['Effective',esc(fmt(b.e))],['In court',esc(b.lit)],['Policy type',b.ty.map(t=>`<span class="tag">${esc(t)}</span>`).join('')],['Official page',b.sl?`<a href="${esc(b.sl)}">Legislature</a>`:''],['Source',`<a href="${esc(b.u)}">${esc(new URL(b.u).hostname.replace('www.',''))}</a>`+(b.ls?` · <a href="${esc(b.ls)}">LegiScan</a>`:'')]].filter(r=>r[1]);
+ const rows=[['Status',`<span class="pill p-${b.o}">${esc(pill(b))}</span>`],['Impact',imp(b)],['Session',esc(b.y)],['Sponsors',esc(b.sp)],['Introduced',esc(fmt(b.i))],['Last action',esc(b.la)+(b.ld?` · ${esc(fmt(b.ld))}`:'')],['Committee',esc(b.c)],['Effective',esc(fmt(b.e))],['In court',esc(b.lit)],['Policy type',b.ty.map(t=>`<span class="tag">${esc(t)}</span>`).join('')],['Official page',b.sl?`<a href="${esc(b.sl)}">Legislature</a>`:''],['Source',`<a href="${esc(b.u)}">${esc(new URL(b.u).hostname.replace('www.',''))}</a>`+(b.ls?` · <a href="${esc(b.ls)}">LegiScan</a>`:'')]].filter(r=>r[1]);
  $('drawer').innerHTML=`<button class="x" id="dx" aria-label="Close">×</button><div class="jur">${esc(NAMES[b.j])}</div><h2>${esc(b.n)}: ${esc(b.t)}</h2><p>${esc(b.s)}</p>
  <div class="steps">${STAGES.map((s,k)=>`<div class="${k<=st?'d':''}" title="${s}"></div>`).join('')}</div><div class="slab"><span>Prefiled</span><span>${b.o=='died'||b.o=='dropped'?'Stopped at: ':''}${STAGES[st]}</span><span>Law</span></div>
  <dl>${rows.map(([a,v])=>`<dt>${a}</dt><dd>${v}</dd>`).join('')}</dl>${b.nt?`<div class="note"><b>Editor's note</b>${esc(b.nt)}</div>`:''}`;
@@ -295,8 +304,10 @@ function fromHash(){let h=location.hash.slice(1);const em=h.startsWith('embed-')
 
 $('map').addEventListener('click',e=>{const t=e.target.closest('.t');if(!t)return;S.j=S.j==t.dataset.j?'':t.dataset.j;drawMap();drawSelects();drawTable();if(S.j)$('bills').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 $('q').addEventListener('input',e=>{S.q=e.target.value;drawTable()});
-[['fj','j'],['fs','s'],['ft','t'],['fy','y']].forEach(([id,k])=>$(id).addEventListener('change',e=>{S[k]=e.target.value;if(k=='j')drawMap();drawTable()}));
-$('clear').addEventListener('click',()=>{S.q=S.j=S.s=S.t=S.y='';$('q').value='';$('fs').value='';$('fy').value='';all()});
+[['fj','j'],['fs','s'],['fi','i'],['ft','t'],['fy','y']].forEach(([id,k])=>$(id).addEventListener('change',e=>{S[k]=e.target.value;if(k=='j')drawMap();drawTable()}));
+$('clear').addEventListener('click',()=>{S.q=S.j=S.s=S.t=S.y=S.i='';$('q').value='';$('fs').value='';$('fy').value='';$('fi').value='';all()});
+const seg=a=>{S.all=a;$('mm').setAttribute('aria-pressed',!a);$('ma').setAttribute('aria-pressed',a);drawMap()};
+$('mm').addEventListener('click',()=>seg(false));$('ma').addEventListener('click',()=>seg(true));
 $('tbl').addEventListener('click',e=>{const r=e.target.closest('tr[data-id]');if(r&&!e.target.closest('a'))open(+r.dataset.id)});
 $('tbl').addEventListener('keydown',e=>{const r=e.target.closest('tr[data-id]');if(r&&(e.key=='Enter'||e.key==' ')){e.preventDefault();open(+r.dataset.id)}});
 $('recent').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)open(+b.dataset.id)});
