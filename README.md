@@ -22,6 +22,6 @@ Data site for The Event Horizon (trackers and tools; the newsletter itself lives
 
 ## Domain layout
 
-- `theeventhorizon.news` is the Substack newsletter (custom domain).
+- `www.theeventhorizon.news` is the Substack newsletter (custom domain; Substack requires the www subdomain and redirects the bare domain there). Porkbun: A @ → Substack IP, CNAME www → target.substack-custom-domains.com.
 - `data.theeventhorizon.news` is this repo. New non-newsletter projects go in their own folder here (e.g. `/legislation/`), not on a new subdomain.
 - Porkbun DNS: `data` CNAME → `dustingouker.github.io`.
