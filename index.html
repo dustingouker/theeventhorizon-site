@@ -67,7 +67,7 @@ footer a{margin-right:16px}
 <body>
 <header class="in">
  <nav><a class="logo" href="./"><span>The</span> Event Horizon <em>Data</em></a>
-  <div><a href="legislation/">Legislation tracker</a><a href="https://www.theeventhorizon.news/">Newsletter</a><a class="btn" href="https://www.theeventhorizon.news/subscribe">Subscribe</a></div>
+  <div><a href="legislation/">Legislation tracker</a><a href="legality/">Legality map</a><a href="https://www.theeventhorizon.news/">Newsletter</a><a class="btn" href="https://www.theeventhorizon.news/subscribe">Subscribe</a></div>
  </nav>
 </header>
 <main>
@@ -90,10 +90,18 @@ footer a{margin-right:16px}
    </div>
    <span class="go">Open the tracker →</span>
   </a>
+  <div>
+  <a class="card main" href="legality/" style="margin-bottom:20px">
+   <p class="eye">Map <span class="beta">beta</span></p>
+   <h2>State-by-state legality</h2>
+   <p>Where prediction markets, sports betting, online casinos and sweepstakes casinos are legal, banned, blocked by courts or under legal fire.</p>
+   <span class="go">Open the map →</span>
+  </a>
   <div class="card soon">
    <p class="eye">Coming up</p>
    <h2>More on the way</h2>
    <p>New trackers and tools land here first. Subscribe to the newsletter to hear when they do.</p>
+  </div>
   </div>
  </section>
 
@@ -108,7 +116,7 @@ footer a{margin-right:16px}
   </div>
  </section>
 </main>
-<footer class="in"><a href="https://www.theeventhorizon.news/">The Event Horizon newsletter</a><a href="legislation/">Legislation tracker</a><span>© 2026 The Event Horizon</span></footer>
+<footer class="in"><a href="https://www.theeventhorizon.news/">The Event Horizon newsletter</a><a href="legislation/">Legislation tracker</a><a href="legality/">Legality map</a><span>© 2026 The Event Horizon</span></footer>
 <script>
 {
 fetch('legislation/data.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{
