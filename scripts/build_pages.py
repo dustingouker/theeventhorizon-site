@@ -97,6 +97,9 @@ CSS = """:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0b1419);--ink:li
 a{color:var(--acc)}.in{max-width:900px;margin:0 auto;padding-inline:max(5vw,16px)}
 header{border-bottom:1px solid var(--line)}header .in{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px;max-width:1200px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:700 18px Montserrat,sans-serif}.brand span{color:#808080}
+h1,h2{text-wrap:balance}
+.brand,header .sub{white-space:nowrap}
+@media(max-width:480px){.brand{font-size:16px}.fr{display:none}}
 .sub{background:#2f5bff;color:#fff;border-radius:999px;padding:8px 16px;font-weight:600;text-decoration:none}
 nav.crumbs{font-size:14px;color:var(--mut);margin:24px 0 8px}nav.crumbs a{color:var(--mut)}
 h1{font:800 clamp(30px,4.5vw,44px)/1.1 Overpass,sans-serif;margin:0 0 12px}
@@ -172,7 +175,7 @@ def page(j, bills, watch, all_js, updated):
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
-<header><div class="in"><a class="brand" href="../../"><img src="../../apple-touch-icon.png" alt="" width="32" height="32" style="border-radius:6px"><span>The</span> Event Horizon</a><a class="sub" href="{NEWS}/subscribe">Subscribe free</a></div></header>
+<header><div class="in"><a class="brand" href="../../"><img src="../../mark.png" alt="" width="32" height="32" style="background:#000;border-radius:6px;padding:3px"><b style="font:inherit"><span>The</span> Event Horizon</b></a><a class="sub" href="{NEWS}/subscribe">Subscribe<span class="fr"> free</span></a></div></header>
 <main class="in">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Data</a> › <a href="../">Legislation tracker</a> › {e(name)}</nav>
 <h1>{e(title)}</h1>

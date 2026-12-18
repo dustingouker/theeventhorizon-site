@@ -22,6 +22,9 @@
 a{color:var(--acc)}.in{max-width:900px;margin:0 auto;padding-inline:max(5vw,16px)}
 header{border-bottom:1px solid var(--line)}header .in{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px;max-width:1200px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:700 18px Montserrat,sans-serif}.brand span{color:#808080}
+h1,h2{text-wrap:balance}
+.brand,header .sub{white-space:nowrap}
+@media(max-width:480px){.brand{font-size:16px}.fr{display:none}}
 .sub{background:#2f5bff;color:#fff;border-radius:999px;padding:8px 16px;font-weight:600;text-decoration:none}
 nav.crumbs{font-size:14px;color:var(--mut);margin:24px 0 8px}nav.crumbs a{color:var(--mut)}
 h1{font:800 clamp(30px,4.5vw,44px)/1.1 Overpass,sans-serif;margin:0 0 12px}
@@ -41,7 +44,7 @@ h3{font-size:18px;margin:32px 0 10px}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Event Horizon Data", "item": "https://data.theeventhorizon.news/"}, {"@type": "ListItem", "position": 2, "name": "Prediction markets legislation tracker", "item": "https://data.theeventhorizon.news/legislation/"}, {"@type": "ListItem", "position": 3, "name": "New York", "item": "https://data.theeventhorizon.news/legislation/new-york/"}]}, {"@type": "ItemList", "name": "New York prediction market bills and laws (2026)", "numberOfItems": 9, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "S 10748: FUTURES Act"}, {"@type": "ListItem", "position": 2, "name": "S 9414 / A 9251: ORACLE Act"}, {"@type": "ListItem", "position": 3, "name": "A 11660: State employees and nonpublic information"}, {"@type": "ListItem", "position": 4, "name": "S 10092: No Gambling Ads for Kids Act (Senate)"}, {"@type": "ListItem", "position": 5, "name": "S 8889 / A 11521: License to operate a prediction market"}, {"@type": "ListItem", "position": 6, "name": "S 9825: Prediction markets and officers of state agencies (Senate)"}, {"@type": "ListItem", "position": 7, "name": "A 10712: No Gambling Ads for Kids Act (Assembly)"}, {"@type": "ListItem", "position": 8, "name": "A 9635: Prediction markets and officers of state agencies (Assembly)"}, {"@type": "ListItem", "position": 9, "name": "S 10410: Legislators and staff on prediction markets"}]}]}</script>
 </head>
 <body>
-<header><div class="in"><a class="brand" href="../../"><img src="../../apple-touch-icon.png" alt="" width="32" height="32" style="border-radius:6px"><span>The</span> Event Horizon</a><a class="sub" href="https://www.theeventhorizon.news/subscribe">Subscribe free</a></div></header>
+<header><div class="in"><a class="brand" href="../../"><img src="../../mark.png" alt="" width="32" height="32" style="background:#000;border-radius:6px;padding:3px"><b style="font:inherit"><span>The</span> Event Horizon</b></a><a class="sub" href="https://www.theeventhorizon.news/subscribe">Subscribe<span class="fr"> free</span></a></div></header>
 <main class="in">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Data</a> › <a href="../">Legislation tracker</a> › New York</nav>
 <h1>New York prediction market bills and laws (2026)</h1>
