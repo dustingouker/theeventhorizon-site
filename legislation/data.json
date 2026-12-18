@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "bills": [
   {
    "j": "US",
@@ -12,8 +12,8 @@
    "st": 3,
    "o": "active",
    "y": "2025–26",
-   "la": "House rejected the rule for the final NDAA text, 212-216",
-   "ld": "2026-12-15",
+   "la": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 205 - 216 (Roll no. 366).",
+   "ld": "2026-12-16",
    "tp": [
     "pm",
     "sb"
@@ -2332,11 +2332,11 @@
    "ty": [
     "Tax"
    ],
-   "st": 2,
+   "st": 4,
    "o": "active",
    "y": "2025–26",
-   "la": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
-   "ld": "2026-12-14",
+   "la": "Passed Senate (Passed Both Houses) (37-1)",
+   "ld": "2026-12-17",
    "tp": [
     "pm",
     "sb"
@@ -2361,8 +2361,8 @@
    "st": 2,
    "o": "active",
    "y": "2025–26",
-   "la": "Reported from Senate Committee with Amendments, 2nd Reading",
-   "ld": "2026-12-14",
+   "la": "Substituted by A5916 (ACS/1R)",
+   "ld": "2026-12-17",
    "tp": [
     "pm",
     "sb"
@@ -2648,13 +2648,17 @@
    "o": "active",
    "y": "2025–26",
    "sp": "Sen. Adam Schiff (D-CA)",
-   "la": "Passed the Senate by voice vote (amended)",
-   "ld": "2026-11-19",
+   "la": "Held at the desk.",
+   "ld": "2026-11-20",
    "tp": [
     "pm"
    ],
    "u": "https://defirate.com/news/united-states-senate-passes-amended-death-bets-act/",
-   "nt": "The first prediction market bill to pass either chamber. Now in the House, where the companion is H.R. 7942. Dies Jan. 3, 2027 unless the House acts."
+   "nt": "The first prediction market bill to pass either chamber. Now in the House, where the companion is H.R. 7942. Dies Jan. 3, 2027 unless the House acts.",
+   "lid": 2132278,
+   "i": "2026-03-10",
+   "ls": "https://legiscan.com/US/bill/SB4035/2025",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4035/all-info"
   },
   {
    "j": "US",
@@ -2674,7 +2678,12 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
+   "lid": 2134705,
+   "i": "2026-03-16",
+   "c": "Subcommittee on Commodity Markets, Digital Assets, and Rural Development",
+   "ls": "https://legiscan.com/US/bill/HB7942/2025",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/7942/all-info"
   },
   {
    "j": "US",
@@ -2695,7 +2704,12 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-casar-introduce-bicameral-bill-to-ban-prediction-markets-on-government-actions-war-and-events-ripe-for-rigging"
+   "u": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-casar-introduce-bicameral-bill-to-ban-prediction-markets-on-government-actions-war-and-events-ripe-for-rigging",
+   "lid": 2135473,
+   "i": "2026-03-17",
+   "c": "Judiciary",
+   "ls": "https://legiscan.com/US/bill/SB4115/2025",
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4115/all-info"
   },
   {
    "j": "US",
@@ -2737,7 +2751,12 @@
     "pm",
     "sb"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
+   "lid": 2113857,
+   "i": "2026-02-10",
+   "c": "Subcommittee on General Farm Commodities, Risk Management, and Credit",
+   "ls": "https://legiscan.com/US/bill/HB7477/2025",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/7477/all-info"
   },
   {
    "j": "US",
@@ -2819,6 +2838,52 @@
     "pm"
    ],
    "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+  },
+  {
+   "j": "MO",
+   "n": "HB 590",
+   "t": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity",
+   "s": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity.",
+   "ty": [],
+   "st": 1,
+   "o": "pre",
+   "y": "2027 Regular Session",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2168644,
+   "u": "https://legiscan.com/MO/bill/HB590/2027",
+   "im": "unrated",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "Prefiled (H)",
+   "ld": "2026-12-15",
+   "i": "2026-12-15",
+   "sp": "Rep. David Dolan (R)",
+   "ls": "https://legiscan.com/MO/bill/HB590/2027",
+   "sl": "https://house.mo.gov/Bill.aspx?bill=HB590&year=2027&code=R"
+  },
+  {
+   "j": "MO",
+   "n": "SB 496",
+   "t": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity",
+   "s": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity.",
+   "ty": [],
+   "st": 1,
+   "o": "pre",
+   "y": "2027 Regular Session",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2165225,
+   "u": "https://legiscan.com/MO/bill/SB496/2027",
+   "im": "unrated",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "Prefiled",
+   "ld": "2026-12-01",
+   "i": "2026-12-01",
+   "sp": "Sen. David Gregory (R)",
+   "ls": "https://legiscan.com/MO/bill/SB496/2027",
+   "sl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=550"
   }
  ],
  "watch": [

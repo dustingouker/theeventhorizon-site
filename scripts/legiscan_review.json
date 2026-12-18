@@ -1,5 +1,204 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "bill_id": 2169036,
+   "j": "SC",
+   "n": "S0085",
+   "t": "Retail Alcoholic Beverage Caterer License",
+   "la": "Referred to Committee on Judiciary",
+   "ld": "2026-12-15",
+   "ls": "https://legiscan.com/SC/bill/S0085/2027",
+   "sl": "https://legiscan.com/SC/text/S0085/2027",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"event contract\""
+   ],
+   "found": "2026-12-18"
+  },
+  {
+   "bill_id": 2142289,
+   "j": "DC",
+   "n": "B26-0656",
+   "t": "Internet Gaming and Consumer Protection Act of 2026",
+   "la": "Postponed Indefinitely at the Committee of the Whole Meeting",
+   "ld": "2026-12-01",
+   "ls": "https://legiscan.com/DC/bill/B26-0656/2025",
+   "sl": "https://legiscan.com/DC/text/B26-0656/2025",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"casino-style game\""
+   ],
+   "found": "2026-12-18"
+  },
+  {
+   "bill_id": 2104005,
+   "j": "AZ",
+   "n": "SB1777",
+   "t": "Indian tribes; event wagering; other events",
+   "la": "Senate read second time",
+   "ld": "2026-02-09",
+   "ls": "https://legiscan.com/AZ/bill/SB1777/2026",
+   "sl": "https://legiscan.com/AZ/text/SB1777/2026",
+   "relevance": 98,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"casino-style game\""
+   ],
+   "found": "2026-12-18"
+  },
+  {
+   "bill_id": 2164550,
+   "j": "US",
+   "n": "HB11160",
+   "t": "DEATH BETS Act Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act",
+   "la": "Referred to the House Committee on Agriculture.",
+   "ld": "2026-11-24",
+   "ls": "https://legiscan.com/US/bill/HB11160/2025",
+   "sl": "https://legiscan.com/US/text/HB11160/2025",
+   "relevance": 96,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"registered entity\" AND (terrorism OR assassination OR war)"
+   ],
+   "found": "2026-12-18"
+  },
+  {
+   "bill_id": 2066934,
+   "j": "MS",
+   "n": "HB76",
+   "t": "Video lottery terminals; authorize lottery board to allow with certain restrictions.",
+   "la": "Died In Committee",
+   "ld": "2026-02-03",
+   "ls": "https://legiscan.com/MS/bill/HB76/2026",
+   "sl": "https://legiscan.com/MS/text/HB76/2026",
+   "relevance": 92,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"casino-style game\""
+   ],
+   "found": "2026-12-18"
+  },
+  {
+   "bill_id": 2090655,
+   "j": "MS",
+   "n": "SB2670",
+   "t": "\"Veterans' Assistance Lottery\"; establish under Mississippi Lottery Corporation.",
+   "la": "Died In Committee",
+   "ld": "2026-02-03",
+   "ls": "https://legiscan.com/MS/bill/SB2670/2026",
+   "sl": "https://legiscan.com/MS/text/SB2670/2026",
+   "relevance": 92,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"casino-style game\""
+   ],
+   "found": "2026-12-18"
+  },
+  {
+   "bill_id": 2033671,
+   "j": "NY",
+   "n": "A08662",
+   "t": "Amends the definitions of the terms \"beneficial owner\", \"reporting company\" and \"exempt company\" to set the scope of certain provisions relating to beneficial owners of limited liability companies; authorizes the department of state to further clarify any such definitions.",
+   "la": "substituted by s8432",
+   "ld": "2025-06-13",
+   "ls": "https://legiscan.com/NY/bill/A08662/2025",
+   "sl": "https://legiscan.com/NY/text/A08662/2025",
+   "relevance": 43,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"registered entity\" AND (terrorism OR assassination OR war)"
+   ],
+   "found": "2026-12-18"
+  },
+  {
+   "bill_id": 2036828,
+   "j": "NY",
+   "n": "S08432",
+   "t": "Amends the definitions of the terms \"beneficial owner\", \"reporting company\" and \"exempt company\" to set the scope of certain provisions relating to beneficial owners of limited liability companies; authorizes the department of state to further clarify any such definitions.",
+   "la": "VETOED MEMO.164",
+   "ld": "2025-12-19",
+   "ls": "https://legiscan.com/NY/bill/S08432/2025",
+   "sl": "https://legiscan.com/NY/text/S08432/2025",
+   "relevance": 42,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"registered entity\" AND (terrorism OR assassination OR war)"
+   ],
+   "found": "2026-12-18"
+  },
+  {
+   "bill_id": 2034656,
+   "j": "US",
+   "n": "HB3633",
+   "t": "Lummis-Gillibrand Responsible Financial Innovation Act of 2026",
+   "la": "Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate.",
+   "ld": "2026-09-15",
+   "ls": "https://legiscan.com/US/bill/HB3633/2025",
+   "sl": "https://legiscan.com/US/text/HB3633/2025",
+   "relevance": 40,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"registered entity\" AND (terrorism OR assassination OR war)"
+   ],
+   "found": "2026-12-18"
+  },
+  {
+   "bill_id": 2150765,
+   "j": "US",
+   "n": "HB8870",
+   "t": "BUILD America 250 Act Building Unrivaled Infrastructure and Long-term Development for America’s 250th Act",
+   "la": "Ordered to be Reported (Amended) by the Yeas and Nays: 62 - 2.",
+   "ld": "2026-05-22",
+   "ls": "https://legiscan.com/US/bill/HB8870/2025",
+   "sl": "https://legiscan.com/US/text/HB8870/2025",
+   "relevance": 29,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"registered entity\" AND (terrorism OR assassination OR war)"
+   ],
+   "found": "2026-12-18"
+  },
+  {
+   "bill_id": 2159210,
+   "j": "US",
+   "n": "SB5526",
+   "t": "Agricultural Act of 2026 Enhanced Cybersecurity for SNAP Act of 2026 Watershed Protection and Flood Prevention Act",
+   "la": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 683.",
+   "ld": "2026-09-24",
+   "ls": "https://legiscan.com/US/bill/SB5526/2025",
+   "sl": "https://legiscan.com/US/text/SB5526/2025",
+   "relevance": 22,
+   "topics": [
+    "pm"
+   ],
+   "matched": [
+    "\"registered entity\" AND (terrorism OR assassination OR war)"
+   ],
+   "found": "2026-12-18"
+  }
+ ],
  "dismissed": [
   2131604,
   2125381,
