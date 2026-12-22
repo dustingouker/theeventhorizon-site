@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "bills": [
   {
    "j": "US",
@@ -2648,8 +2648,8 @@
    "o": "active",
    "y": "2025–26",
    "sp": "Sen. Adam Schiff (D-CA)",
-   "la": "Held at the desk.",
-   "ld": "2026-11-20",
+   "la": "Motion to reconsider laid on the table Agreed to without objection.",
+   "ld": "2026-12-21",
    "tp": [
     "pm"
    ],
@@ -2884,6 +2884,30 @@
    "sp": "Sen. David Gregory (R)",
    "ls": "https://legiscan.com/MO/bill/SB496/2027",
    "sl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=550"
+  },
+  {
+   "j": "NH",
+   "n": "SB 63",
+   "t": "Relative to commodity-based event contract markets.",
+   "s": "Relative to commodity-based event contract markets.",
+   "ty": [],
+   "st": 1,
+   "o": "pre",
+   "y": "2027 Regular Session",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2170767,
+   "u": "https://legiscan.com/NH/bill/SB63/2027",
+   "im": "unrated",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "To Be Introduced 01/06/2027 and Referred to Commerce; Senate Journal 2",
+   "ld": "2026-12-21",
+   "i": "2026-12-21",
+   "c": "Commerce",
+   "sp": "Sen. David Watters (D) and 5 cosponsors",
+   "ls": "https://legiscan.com/NH/bill/SB63/2027",
+   "sl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=265&sy=2027&sortoption=&txtsessionyear=2027&txtbillnumber=SB63"
   }
  ],
  "watch": [
