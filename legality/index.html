@@ -5,17 +5,17 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WF7BWG3P34',{content_group:'legality-map'});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Is Kalshi legal in my state? Prediction markets, sports betting and online casino legality map | The Event Horizon</title>
-<meta name="description" content="State-by-state map of where prediction markets, sports betting, online casinos and sweepstakes casinos are legal, banned, blocked by courts or under legal fire. From The Event Horizon.">
-<meta property="og:title" content="State-by-state legality map: prediction markets, sports betting, online casinos">
-<meta property="og:description" content="Where prediction markets, sports betting, online casinos and sweepstakes casinos stand in every state, from The Event Horizon.">
+<title>Is Kalshi legal in my state? Prediction markets legality map | The Event Horizon</title>
+<meta name="description" content="State-by-state map of where Kalshi, Polymarket and other prediction markets can offer sports contracts: blocked by courts, under legal fire or shielded from state enforcement. From The Event Horizon.">
+<meta property="og:title" content="Prediction markets legality map: where Kalshi and Polymarket stand in every state">
+<meta property="og:description" content="Where prediction market sports contracts stand in every state, from The Event Horizon.">
 <meta property="og:url" content="https://data.theeventhorizon.news/legality/">
 <link rel="icon" href="/favicon-192.png" sizes="192x192">
 <link rel="canonical" href="https://data.theeventhorizon.news/legality/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Event Horizon">
 <meta property="og:image" content="https://data.theeventhorizon.news/logo.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"State-by-state legality map: prediction markets, sports betting, online casinos and sweepstakes casinos","description":"Legal status in all 50 states and Washington, D.C. for prediction market sports contracts, sports betting, online casinos and sweepstakes casinos, with notes and sources.","url":"https://data.theeventhorizon.news/legality/","dateModified":"2026-12-20","isAccessibleForFree":true,"creator":{"@type":"Organization","name":"The Event Horizon","url":"https://www.theeventhorizon.news/"},"spatialCoverage":"United States","keywords":["prediction markets","Kalshi","Polymarket","sports betting","online casinos","sweepstakes casinos","legal states"],"distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.theeventhorizon.news/legality/data.json"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Prediction markets legality map","description":"Legal status of prediction market sports contracts in all 50 states and Washington, D.C., with notes and sources.","url":"https://data.theeventhorizon.news/legality/","dateModified":"2026-12-20","isAccessibleForFree":true,"creator":{"@type":"Organization","name":"The Event Horizon","url":"https://www.theeventhorizon.news/"},"spatialCoverage":"United States","keywords":["prediction markets","Kalshi","Polymarket","is Kalshi legal","legal states"],"distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.theeventhorizon.news/legality/data.json"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -101,8 +101,8 @@ aside h2{font-size:clamp(26px,3vw,32px);margin:6px 0 14px}
  <div class="in">
   <div class="hero">
    <div>
-    <h1>State-by-state legality map (beta)</h1>
-    <p class="lede" id="lede">Where prediction markets, sports betting, online casinos and sweepstakes casinos stand in every state.</p>
+    <h1>Prediction markets legality map (beta)</h1>
+    <p class="lede" id="lede">Where prediction market sports contracts stand in every state.</p>
     <div class="tabs" id="tabs" role="group" aria-label="Which market to map"></div>
     <div class="map" id="map" aria-label="Map of US states"></div>
     <div class="key" id="key"></div>
@@ -142,7 +142,8 @@ aside h2{font-size:clamp(26px,3vw,32px);margin:6px 0 14px}
 {
 const NAMES={AK:'Alaska',AL:'Alabama',AR:'Arkansas',AZ:'Arizona',CA:'California',CO:'Colorado',CT:'Connecticut',DC:'Washington, D.C.',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',IA:'Iowa',ID:'Idaho',IL:'Illinois',IN:'Indiana',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',MA:'Massachusetts',MD:'Maryland',ME:'Maine',MI:'Michigan',MN:'Minnesota',MO:'Missouri',MS:'Mississippi',MT:'Montana',NC:'North Carolina',ND:'North Dakota',NE:'Nebraska',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NV:'Nevada',NY:'New York',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'Virginia',VT:'Vermont',WA:'Washington',WI:'Wisconsin',WV:'West Virginia',WY:'Wyoming'};
 const T='AK00 ME100 VT91 NH101 WA02 ID12 MT22 ND32 MN42 IL52 WI62 MI72 NY82 RI92 MA102 OR03 NV13 WY23 SD33 IA43 IN53 OH63 PA73 NJ83 CT93 CA04 UT14 CO24 NE34 MO44 KY54 WV64 VA74 MD84 DE94 AZ15 NM25 KS35 AR45 TN55 NC65 SC75 DC85 OK36 LA46 MS56 AL66 GA76 HI07 TX37 FL87'.split(' ').map(s=>[s.slice(0,2),+(s.length==5?s.slice(2,4):s[2]),+s.at(-1)]);
-const ORDER=['pm','sb','ig','sw'];
+// Sports betting (sb), online casinos (ig) and sweepstakes (sw) stay in data.json for The Closing Line; this site shows prediction markets only.
+const ORDER=['pm'];
 const HASH={pm:'prediction-markets',sb:'sports-betting',ig:'online-casinos',sw:'sweepstakes-casinos'};
 const COL={pm:{blocked:'red',fight:'yel',shield:'blu',none:'non'},sb:{online:'grn',retail:'blu',pending:'yel',no:'non'},ig:{live:'grn',poker:'blu',pending:'yel',no:'non'},sw:{banned:'red',enforce:'yel',none:'non'}};
 const NOTE={pm:'Massachusetts became the fourth state where courts have blocked sports contracts on Dec. 14. The Third Circuit sided with Kalshi; the Fourth, Sixth and Ninth sided with states.',sb:'No state legalized sports betting in 2026. Wisconsin signed a mobile law, but a lawsuit has frozen the launch.',ig:'No new state legalized online casinos in 2026 beyond Maine, whose tribal-run market is targeted for early 2027.',sw:'Twelve states have a ban in place, 10 of them passed since 2025. Statuses follow Sweepsy’s tracker.'};
@@ -156,7 +157,7 @@ let D=null,PMB={},S={c:'pm',j:'',q:''};
 const SHORT={pm:{blocked:'Blocked by court',fight:'Lawsuit underway',shield:'State enforcement stopped',none:'No state action'},sb:{online:'Online and retail',retail:'Retail only',pending:'Not yet launched',no:'Not legal'},ig:{live:'Live',pending:'Launch pending',poker:'Poker only',no:'Not legal'},sw:{banned:'Banned',enforce:'Bill or enforcement',none:'No ban'}};
 const pill=(c,j,sh)=>{const x=D.states[j][c],l=D.cats[c].st[x.s];return sh?`<span class="pill sh c-${COL[c][x.s]}" title="${esc(l)}">${esc(SHORT[c][x.s]||l)}</span>`:`<span class="pill c-${COL[c][x.s]}">${esc(l)}</span>`};
 
-function drawTabs(){$('tabs').innerHTML=ORDER.map(c=>`<button data-c="${c}" aria-pressed="${S.c==c}">${esc(D.cats[c].name)}</button>`).join('')}
+function drawTabs(){$('tabs').style.display=ORDER.length<2?'none':'';$('tabs').innerHTML=ORDER.map(c=>`<button data-c="${c}" aria-pressed="${S.c==c}">${esc(D.cats[c].name)}</button>`).join('')}
 function drawMap(){
  $('map').innerHTML=T.map(([j,x,y])=>{const s=D.states[j][S.c].s;return`<button class="t c-${COL[S.c][s]} ${S.j==j?'on':''}" data-j="${j}" style="grid-column:${x+1};grid-row:${y+1}" aria-label="${esc(NAMES[j])}: ${esc(D.cats[S.c].st[s])}">${j}</button>`}).join('');
  const cnt={};for(const j in D.states){const s=D.states[j][S.c].s;cnt[s]=(cnt[s]||0)+1}
