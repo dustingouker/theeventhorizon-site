@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily docket check for the court tracker (courts/data.json).
+"""Daily docket check for the litigation tracker (litigation/data.json).
 
 Reads each case's dockets (field `dk`: [{"ct": court id, "no": docket number}]) and looks
 for new activity at the primary source:
@@ -26,10 +26,10 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "courts" / "data.json"
+DATA = ROOT / "litigation" / "data.json"
 STATE = ROOT / "scripts" / "dockets_state.json"
 CL = "https://www.courtlistener.com"
-UA = "EventHorizonCourtTracker/1.0 (+https://data.theeventhorizon.news/courts/)"
+UA = "EventHorizonLitigationTracker/1.0 (+https://data.theeventhorizon.news/litigation/)"
 TOKEN = os.environ.get("COURTLISTENER_TOKEN", "").strip()
 KEY = re.compile(r"\b(order|opinion|judgment|injunction|restraining|mandate|ruling|memorandum|"
                  r"granted|granting|denied|denying|dismiss|remand|stay|vacat|affirm|revers|"
@@ -175,8 +175,8 @@ def main():
         DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     STATE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
 
-    md = ["New docket activity on cases in the court tracker. Entries that look like orders or opinions are "
-          "marked **★**. Read them, then update the case's status line in `courts/data.json` (and the state's "
+    md = ["New docket activity on cases in the litigation tracker. Entries that look like orders or opinions are "
+          "marked **★**. Read them, then update the case's status line in `litigation/data.json` (and the state's "
           "legal status in `legality/data.json` if it changes).", ""]
     for c, dk, new in report:
         md.append(f"### {c['n']} ({c['st']}) · [{dk['ct']} {dk['no']}]({dk.get('url', '')})")
@@ -188,7 +188,7 @@ def main():
             md.append(f"- {star}{e['date']} {num}{txt or '(no description)'}{link}")
         md.append("")
     if problems:
-        md += ["### Dockets that need a fix", "Check the court id or docket number in `courts/data.json`.", *problems, ""]
+        md += ["### Dockets that need a fix", "Check the court id or docket number in `litigation/data.json`.", *problems, ""]
     out = os.environ.get("REVIEW_MD")
     if out:
         Path(out).write_text("\n".join(md))

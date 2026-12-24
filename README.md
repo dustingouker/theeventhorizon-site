@@ -30,8 +30,8 @@ Data site for The Event Horizon (trackers and tools; the newsletter itself lives
 
 `/legality/` maps each state's status for prediction markets (sports contracts), sports betting, online casinos and sweepstakes casinos. Statuses, notes and sources live in `legality/data.json` under `states` (one entry per state per category: `s` status key, `n` note, `u` source URL); status labels are under `cats`. It is edited by hand (no daily job), so bump `updated` when you change it. The prediction markets panel links to `/legislation/<state>/` when the tracker has bills there. Add `#embed-sports-betting` (or another category hash) to lock an embed to one map with tabs hidden.
 
-## Court tracker (`/courts/`)
+## Litigation tracker (`/litigation/`)
 
-- `courts/data.json` is edited by hand. Each case's `dk` list holds its dockets: `{"ct": "scotus" | CourtListener court id, "no": docket number}`.
+- `litigation/data.json` is edited by hand. Each case's `dk` list holds its dockets: `{"ct": "scotus" | CourtListener court id, "no": docket number}`.
 - `.github/workflows/dockets.yml` runs `scripts/update_dockets.py` daily at 5:47 AM Pacific. It reads the Supreme Court's docket JSON and CourtListener (needs the `COURTLISTENER_TOKEN` Actions secret), adds docket links (`url`) and the latest docket activity date (`da`), and opens an issue listing new entries with likely orders starred. It never changes status text.
-- Legal status on the court tracker comes from `legality/data.json` (`pm`), so both maps always agree.
+- Legal status on the litigation tracker comes from `legality/data.json` (`pm`), so both maps always agree.

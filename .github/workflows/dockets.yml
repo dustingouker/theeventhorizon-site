@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "docket-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add courts/data.json scripts/dockets_state.json sitemap.xml
+          git add litigation/data.json scripts/dockets_state.json sitemap.xml
           if git diff --cached --quiet; then
             echo "No changes."
           else
@@ -49,7 +49,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh issue create --repo "$GITHUB_REPOSITORY" \
-            --title "Court tracker: $(date -u +%b\ %-d) dockets (${{ steps.run.outputs.cases }} cases moved, ${{ steps.run.outputs.key }} likely orders)" \
+            --title "Litigation tracker: $(date -u +%b\ %-d) dockets (${{ steps.run.outputs.cases }} cases moved, ${{ steps.run.outputs.key }} likely orders)" \
             --body-file "${{ runner.temp }}/review.md"
       - name: Report failure
         if: failure()

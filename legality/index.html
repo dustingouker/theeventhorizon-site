@@ -133,7 +133,7 @@ aside h2{font-size:clamp(26px,3vw,32px);margin:6px 0 14px}
   <p class="why" id="srcs"></p>
  </div>
 </section>
-<footer><p>© 2026 The Event Horizon · <a href="../">Home</a> · <a href="../legislation/">Legislation tracker</a> · <a href="../courts/">Court tracker</a> · <a href="https://www.theeventhorizon.news/archive">Read past issues</a></p></footer>
+<footer><p>© 2026 The Event Horizon · <a href="../">Home</a> · <a href="../legislation/">Legislation tracker</a> · <a href="../litigation/">Litigation tracker</a> · <a href="https://www.theeventhorizon.news/archive">Read past issues</a></p></footer>
 
 <div class="scrim" id="scrim"></div>
 <aside id="drawer" aria-label="State details" aria-hidden="true"></aside>
@@ -174,7 +174,7 @@ function drawTable(){
 function open(j){
  S.j=j;drawMap();
  const pm=PMB[j]?`<p><a href="../legislation/${slug(j)}/">${PMB[j]} prediction market bill${PMB[j]>1?'s':''} tracked in ${esc(NAMES[j])} →</a></p>`:'';
- $('drawer').innerHTML=`<button class="x" id="dx" aria-label="Close">×</button><h2>${esc(NAMES[j])}</h2>`+ORDER.map(c=>{const x=D.states[j][c];return`<div class="cat"><h3>${esc(D.cats[c].name)}</h3>${pill(c,j)}${x.n?`<p>${esc(x.n)}</p>`:''}${c=='pm'?pm+'<p><a href="../courts/">Lawsuits and court rulings in '+esc(NAMES[j])+' →</a></p>':''}${x.u?`<p class="src">Source: <a href="${esc(x.u)}">${esc(host(x.u))}</a></p>`:''}</div>`}).join('');
+ $('drawer').innerHTML=`<button class="x" id="dx" aria-label="Close">×</button><h2>${esc(NAMES[j])}</h2>`+ORDER.map(c=>{const x=D.states[j][c];return`<div class="cat"><h3>${esc(D.cats[c].name)}</h3>${pill(c,j)}${x.n?`<p>${esc(x.n)}</p>`:''}${c=='pm'?pm+'<p><a href="../litigation/">Lawsuits and court rulings in '+esc(NAMES[j])+' →</a></p>':''}${x.u?`<p class="src">Source: <a href="${esc(x.u)}">${esc(host(x.u))}</a></p>`:''}</div>`}).join('');
  $('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');$('scrim').classList.add('open');$('dx').focus();
 }
 function shut(){$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');$('scrim').classList.remove('open');S.j='';if(D)drawMap()}

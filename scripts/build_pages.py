@@ -247,7 +247,7 @@ def main():
         m = max((b.get("ld") or "" for b in bs), default=updated) or updated
         return min(m, updated) if updated else m  # never a future date
     urls = [(BASE + "/", updated), (BASE + "/legislation/", updated)]
-    for pg in ("legality", "courts"):
+    for pg in ("legality", "litigation"):
         pf = ROOT / pg / "data.json"
         if pf.exists():
             lu = json.loads(pf.read_text()).get("updated", "")
