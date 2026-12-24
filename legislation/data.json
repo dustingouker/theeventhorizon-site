@@ -289,7 +289,7 @@
    "la": "Prefiled; referred to Assembly Consumer Affairs and Protection",
    "ld": "2027-01-06",
    "i": "2027-01-06",
-   "c": "Assembly Consumer Affairs and Protection",
+   "c": "Consumer Affairs and Protection",
    "tp": [
     "pm",
     "sb"
@@ -297,8 +297,9 @@
    "nt": "Carries Cooney's FUTURES Act into the new session from the Assembly side. Notable because it would declare federally registered platforms lawful in New York in exchange for a tax, while the state is suing Kalshi as an unlicensed gambling operation.",
    "u": "https://legiscan.com/NY/bill/A00161/2027",
    "ls": "https://legiscan.com/NY/bill/A00161/2027",
-   "sl": "https://nyassembly.gov/leg/?bn=A00161&term=2027",
-   "im": "market"
+   "sl": "https://www.nysenate.gov/legislation/bills/2027/A161",
+   "im": "market",
+   "lid": 2171553
   },
   {
    "j": "NY",
@@ -2966,6 +2967,30 @@
    "sp": "Sen. David Watters (D) and 5 cosponsors",
    "ls": "https://legiscan.com/NH/bill/SB63/2027",
    "sl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=265&sy=2027&sortoption=&txtsessionyear=2027&txtbillnumber=SB63"
+  },
+  {
+   "j": "NY",
+   "n": "A 150",
+   "t": "Enacts the \"no gambling ads for kids act\" under which certain covered platforms and social media platforms are prohibite",
+   "s": "Enacts the \"no gambling ads for kids act\" under which certain covered platforms and social media platforms are prohibited from advertising a service permitting gaming-related gambling, predictive market wagering, online sweepstakes gaming, sports-related gambling, and/or traditional online gambling to minors.",
+   "ty": [],
+   "st": 1,
+   "o": "pre",
+   "y": "2027-2028 General Assembly",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2171648,
+   "u": "https://legiscan.com/NY/bill/A00150/2027",
+   "im": "unrated",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "referred to consumer affairs and protection",
+   "ld": "2027-01-06",
+   "i": "2027-01-06",
+   "c": "Consumer Affairs and Protection",
+   "sp": "Rep. Phillip Steck (D) and 4 cosponsors",
+   "ls": "https://legiscan.com/NY/bill/A00150/2027",
+   "sl": "https://www.nysenate.gov/legislation/bills/2027/A150"
   }
  ],
  "watch": [
