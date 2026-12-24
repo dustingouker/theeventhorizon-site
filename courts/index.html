@@ -178,6 +178,7 @@ td .ct{display:block;font-size:13px;color:var(--mut)}
  <div class="in">
   <h2>About this tracker</h2>
   <p class="why">This page follows lawsuits over sports event contracts offered by CFTC-regulated platforms such as Kalshi, Polymarket, Crypto.com, Robinhood, Novig and Underdog. “Against platforms” means the most recent rulings let a state or tribe enforce its law; “for platforms” means a court has stopped the state. Most rulings so far are preliminary injunctions, not final decisions. This is not legal advice.</p>
+  <p class="why">Federal cases link to their dockets on <a href="https://www.courtlistener.com/">CourtListener</a>, which mirrors federal court records, and Supreme Court cases to the Court’s own docket. A daily check flags new orders for us to review; status lines are written by hand from the orders themselves. State court cases are checked by hand against court and attorney general records.</p>
   <p class="why">The legal status view uses the same classifications as our <a href="../legality/">state-by-state legality map</a>. For the bills behind these fights, see the <a href="../legislation/">legislation tracker</a>. Spot something out of date? Reply to any issue of <a href="https://www.theeventhorizon.news/">the newsletter</a>.</p>
   <p class="why" id="srcs"></p>
  </div>
@@ -222,6 +223,8 @@ function drawMap(){
  $('key').innerHTML=Object.entries(M).map(([s,[l,c]])=>`<span><i class="c-${c}"></i>${esc(l)} (${cnt[s]||0})</span>`).join('');
  $('lede').textContent=LEDE[S.v];
 }
+const CTN={scotus:'Supreme Court docket'};
+const dkl=c=>(c.dk||[]).filter(k=>k.url).map(k=>`<a href="${esc(k.url)}" onclick="event.stopPropagation()">${esc(CTN[k.ct]||'Docket '+k.no)}</a>`).join(' \u00b7 ');
 function drawFigs(){
  const st=new Set(D.cases.map(c=>c.st));const cs=Object.values(D.circuits);
  const f=[[D.cases.length,'cases tracked'],[st.size,'states with a case'],[cs.filter(c=>c.s=='against').length+' to '+cs.filter(c=>c.s=='for').length,'circuits against vs. for platforms'],[D.cases.filter(c=>c.t).length,'tribal lawsuits']];
@@ -239,7 +242,7 @@ function rows(){
 }
 function drawTable(){
  const r=rows();const sh=S.all?r:r.slice(0,25);
- $('tbl').innerHTML=r.length?`<table class="stack"><thead><tr><th>Latest</th><th>Case</th><th>State</th><th>Rulings so far</th><th>Where it stands</th></tr></thead><tbody>${sh.map(c=>`<tr data-j="${c.st}" tabindex="0"><td class="dt" data-l="Latest">${fmt(c.d)||'—'}</td><td data-l="Case"><b>${esc(c.n)}</b><span class="ct">${esc(c.c)}${c.t?' · tribal':''}</span></td><td data-l="State">${esc(NAMES[c.st])}</td><td data-l="Rulings so far">${pill(FAV,c.f,1)}</td><td data-l="Where it stands">${esc(c.s)}${c.u?` <a href="${esc(c.u)}" onclick="event.stopPropagation()">Source</a>`:''}</td></tr>`).join('')}</tbody></table>${r.length>sh.length?`<div class="more"><button id="all">Show all ${r.length} cases</button></div>`:''}`:'<p>No case matches those filters.</p>';
+ $('tbl').innerHTML=r.length?`<table class="stack"><thead><tr><th>Latest</th><th>Case</th><th>State</th><th>Rulings so far</th><th>Where it stands</th></tr></thead><tbody>${sh.map(c=>`<tr data-j="${c.st}" tabindex="0"><td class="dt" data-l="Latest">${fmt(c.d)||'—'}</td><td data-l="Case"><b>${esc(c.n)}</b><span class="ct">${esc(c.c)}${c.t?' · tribal':''}</span></td><td data-l="State">${esc(NAMES[c.st])}</td><td data-l="Rulings so far">${pill(FAV,c.f,1)}</td><td data-l="Where it stands">${esc(c.s)}${c.u?` <a href="${esc(c.u)}" onclick="event.stopPropagation()">Source</a>`:''}${dkl(c)?' \u00b7 '+dkl(c):''}${c.da&&c.da>(c.d||'')?`<span class="ct">Docket activity ${fmt(c.da)}</span>`:''}</td></tr>`).join('')}</tbody></table>${r.length>sh.length?`<div class="more"><button id="all">Show all ${r.length} cases</button></div>`:''}`:'<p>No case matches those filters.</p>';
 }
 function open(j){
  S.j=j;drawMap();const lg=legal(j);const ci=D.circuits[CI[j]];
@@ -248,7 +251,7 @@ function open(j){
  <div class="cat"><h3>Legal status</h3>${pill(LEG,lg.s)}${lg.n?`<p>${esc(lg.n)}</p>`:''}<p class="src"><a href="../legality/#prediction-markets">Legality map →</a></p></div>
  <div class="cat"><h3>Court rulings</h3>${pill(CRT,D.court[j]||'none')}</div>
  <div class="cat"><h3>${ord(CI[j])}</h3>${pill(CIRS,ci.s)}<p>${esc(ci.h)}</p></div>
- <div class="cat"><h3>Cases (${cs.length})</h3>${cs.length?cs.map(c=>`<div class="case"><h4>${esc(c.n)}${c.t?' (tribal)':''}</h4><span class="ct">${esc(c.c)}${c.d?' · '+fmt(c.d):''}</span><p>${pill(FAV,c.f,1)} ${esc(c.s)}</p>${c.u?`<p class="src">Source: <a href="${esc(c.u)}">${esc(host(c.u))}</a></p>`:''}</div>`).join(''):'<p>No prediction market lawsuits tracked here yet.</p>'}</div>`;
+ <div class="cat"><h3>Cases (${cs.length})</h3>${cs.length?cs.map(c=>`<div class="case"><h4>${esc(c.n)}${c.t?' (tribal)':''}</h4><span class="ct">${esc(c.c)}${c.d?' · '+fmt(c.d):''}</span><p>${pill(FAV,c.f,1)} ${esc(c.s)}</p>${c.u||dkl(c)?`<p class="src">${c.u?`Source: <a href="${esc(c.u)}">${esc(host(c.u))}</a>`:''}${c.u&&dkl(c)?' \u00b7 ':''}${dkl(c)}${c.da?` \u00b7 last docket activity ${fmt(c.da)}`:''}</p>`:''}</div>`).join(''):'<p>No prediction market lawsuits tracked here yet.</p>'}</div>`;
  $('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');$('scrim').classList.add('open');$('dx').focus();
 }
 function shut(){$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');$('scrim').classList.remove('open');S.j='';if(D)drawMap()}

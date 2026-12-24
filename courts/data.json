@@ -131,7 +131,13 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "New Jersey v. Kalshi"
+   "p": "New Jersey v. Kalshi",
+   "dk": [
+    {
+     "ct": "scotus",
+     "no": "26-299"
+    }
+   ]
   },
   {
    "st": "NV",
@@ -143,7 +149,13 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Robinhood v. Nevada"
+   "p": "Robinhood v. Nevada",
+   "dk": [
+    {
+     "ct": "scotus",
+     "no": "26-338"
+    }
+   ]
   },
   {
    "st": "NV",
@@ -155,7 +167,13 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Crypto.com v. Nevada"
+   "p": "Crypto.com v. Nevada",
+   "dk": [
+    {
+     "ct": "scotus",
+     "no": "26-344"
+    }
+   ]
   },
   {
    "st": "NV",
@@ -179,7 +197,13 @@
    "f": "for",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": false,
-   "p": "Kalshi v. New Jersey"
+   "p": "Kalshi v. New Jersey",
+   "dk": [
+    {
+     "ct": "ca3",
+     "no": "25-1922"
+    }
+   ]
   },
   {
    "st": "MD",
@@ -191,7 +215,13 @@
    "f": "against",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": false,
-   "p": "Kalshi v. Maryland"
+   "p": "Kalshi v. Maryland",
+   "dk": [
+    {
+     "ct": "ca4",
+     "no": "25-1892"
+    }
+   ]
   },
   {
    "st": "OH",
@@ -203,7 +233,17 @@
    "f": "against",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Kalshi v. Ohio, Tennessee"
+   "p": "Kalshi v. Ohio, Tennessee",
+   "dk": [
+    {
+     "ct": "ca6",
+     "no": "26-3196"
+    },
+    {
+     "ct": "ca6",
+     "no": "26-5235"
+    }
+   ]
   },
   {
    "st": "TN",
@@ -215,7 +255,13 @@
    "f": "against",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": false,
-   "p": "Kalshi v. Tennessee"
+   "p": "Kalshi v. Tennessee",
+   "dk": [
+    {
+     "ct": "ca6",
+     "no": "26-5235"
+    }
+   ]
   },
   {
    "st": "MI",
@@ -227,7 +273,17 @@
    "f": "against",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Robinhood, Polymarket v. Michigan"
+   "p": "Robinhood, Polymarket v. Michigan",
+   "dk": [
+    {
+     "ct": "ca6",
+     "no": "26-1542"
+    },
+    {
+     "ct": "ca6",
+     "no": "26-1552"
+    }
+   ]
   },
   {
    "st": "NV",
@@ -239,7 +295,13 @@
    "f": "against",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Kalshi v. Nevada"
+   "p": "Kalshi v. Nevada",
+   "dk": [
+    {
+     "ct": "ca9",
+     "no": "25-7516"
+    }
+   ]
   },
   {
    "st": "AZ",
@@ -251,7 +313,13 @@
    "f": "pending",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": false,
-   "p": "CFTC v. Arizona"
+   "p": "CFTC v. Arizona",
+   "dk": [
+    {
+     "ct": "ca9",
+     "no": "26-4281"
+    }
+   ]
   },
   {
    "st": "MA",
@@ -263,7 +331,13 @@
    "f": "pending",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": false,
-   "p": "Platforms v. Massachusetts"
+   "p": "Platforms v. Massachusetts",
+   "dk": [
+    {
+     "ct": "ca1",
+     "no": "26-1257"
+    }
+   ]
   },
   {
    "st": "CT",
@@ -275,7 +349,21 @@
    "f": "against",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Kalshi, Coinbase v. Connecticut, New York"
+   "p": "Kalshi, Coinbase v. Connecticut, New York",
+   "dk": [
+    {
+     "ct": "ca2",
+     "no": "26-2239"
+    },
+    {
+     "ct": "ca2",
+     "no": "26-2297"
+    },
+    {
+     "ct": "ca2",
+     "no": "26-1835"
+    }
+   ]
   },
   {
    "st": "CT",
@@ -287,7 +375,13 @@
    "f": "pending",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": false,
-   "p": "U.S. v. Connecticut"
+   "p": "U.S. v. Connecticut",
+   "dk": [
+    {
+     "ct": "ca2",
+     "no": "26-2648"
+    }
+   ]
   },
   {
    "st": "NY",
@@ -299,7 +393,13 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Novig v. New York"
+   "p": "Novig v. New York",
+   "dk": [
+    {
+     "ct": "ca2",
+     "no": "26-3263"
+    }
+   ]
   },
   {
    "st": "IL",
@@ -311,7 +411,21 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Platforms, U.S. v. Illinois"
+   "p": "Platforms, U.S. v. Illinois",
+   "dk": [
+    {
+     "ct": "ca7",
+     "no": "26-3265"
+    },
+    {
+     "ct": "ca7",
+     "no": "26-3266"
+    },
+    {
+     "ct": "ca7",
+     "no": "26-3267"
+    }
+   ]
   },
   {
    "st": "WI",
@@ -323,7 +437,13 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "U.S. v. Wisconsin"
+   "p": "U.S. v. Wisconsin",
+   "dk": [
+    {
+     "ct": "ca7",
+     "no": "26-2636"
+    }
+   ]
   },
   {
    "st": "IA",
@@ -335,7 +455,13 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Kalshi v. Iowa"
+   "p": "Kalshi v. Iowa",
+   "dk": [
+    {
+     "ct": "ca8",
+     "no": "26-2874"
+    }
+   ]
   },
   {
    "st": "MN",
@@ -347,7 +473,13 @@
    "f": "pending",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": false,
-   "p": "U.S. v. Minnesota"
+   "p": "U.S. v. Minnesota",
+   "dk": [
+    {
+     "ct": "ca8",
+     "no": "26-2905"
+    }
+   ]
   },
   {
    "st": "UT",
@@ -359,7 +491,13 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Kalshi v. Utah"
+   "p": "Kalshi v. Utah",
+   "dk": [
+    {
+     "ct": "ca10",
+     "no": "26-4100"
+    }
+   ]
   },
   {
    "st": "CA",
@@ -371,7 +509,17 @@
    "f": "against",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": true,
-   "p": "California tribes v. Kalshi, Robinhood"
+   "p": "California tribes v. Kalshi, Robinhood",
+   "dk": [
+    {
+     "ct": "cand",
+     "no": "3:25-cv-06162"
+    },
+    {
+     "ct": "ca9",
+     "no": "25-7504"
+    }
+   ]
   },
   {
    "st": "NM",
@@ -383,7 +531,13 @@
    "f": "against",
    "u": "https://www.pillsburylaw.com/en/news-and-insights/indian-gaming-prediction-markets-kalshi-sports-betting-tribal-lands.html",
    "t": true,
-   "p": "Mescalero Apache and the Pueblos of Isleta, Pojoaque and Sandia v. Kalshi"
+   "p": "Mescalero Apache and the Pueblos of Isleta, Pojoaque and Sandia v. Kalshi",
+   "dk": [
+    {
+     "ct": "nmd",
+     "no": "2:26-cv-01517"
+    }
+   ]
   },
   {
    "st": "WI",
@@ -395,7 +549,17 @@
    "f": "for",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": true,
-   "p": "Ho-Chunk Nation v. Kalshi"
+   "p": "Ho-Chunk Nation v. Kalshi",
+   "dk": [
+    {
+     "ct": "ca7",
+     "no": "26-8020"
+    },
+    {
+     "ct": "ca7",
+     "no": "26-3339"
+    }
+   ]
   },
   {
    "st": "FL",
@@ -407,7 +571,13 @@
    "f": "pending",
    "u": "https://rg.org/news/gambling-industry/florida-attorney-general-intervene-seminole-tribe-draftkings-predictions-lawsuit",
    "t": true,
-   "p": "Seminole Tribe v. DraftKings"
+   "p": "Seminole Tribe v. DraftKings",
+   "dk": [
+    {
+     "ct": "flsd",
+     "no": "0:26-cv-63156"
+    }
+   ]
   },
   {
    "st": "AZ",
@@ -431,7 +601,21 @@
    "f": "for",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Platforms, U.S. v. Illinois"
+   "p": "Platforms, U.S. v. Illinois",
+   "dk": [
+    {
+     "ct": "ilnd",
+     "no": "1:26-cv-07363"
+    },
+    {
+     "ct": "ilnd",
+     "no": "1:25-cv-15406"
+    },
+    {
+     "ct": "ilnd",
+     "no": "1:26-cv-03659"
+    }
+   ]
   },
   {
    "st": "MN",
@@ -443,7 +627,13 @@
    "f": "for",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "U.S. v. Minnesota"
+   "p": "U.S. v. Minnesota",
+   "dk": [
+    {
+     "ct": "mnd",
+     "no": "0:26-cv-02661"
+    }
+   ]
   },
   {
    "st": "NJ",
@@ -467,7 +657,17 @@
    "f": "against",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": false,
-   "p": "Nevada v. Kalshi, Polymarket"
+   "p": "Nevada v. Kalshi, Polymarket",
+   "dk": [
+    {
+     "ct": "ca9",
+     "no": "26-1304"
+    },
+    {
+     "ct": "ca9",
+     "no": "26-1343"
+    }
+   ]
   },
   {
    "st": "MA",
@@ -503,7 +703,25 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Platforms v. Washington"
+   "p": "Platforms v. Washington",
+   "dk": [
+    {
+     "ct": "wawd",
+     "no": "2:26-cv-03200"
+    },
+    {
+     "ct": "wawd",
+     "no": "3:26-cv-05311"
+    },
+    {
+     "ct": "wawd",
+     "no": "2:26-cv-02579"
+    },
+    {
+     "ct": "wawd",
+     "no": "3:26-cv-05888"
+    }
+   ]
   },
   {
    "st": "MI",
@@ -539,7 +757,13 @@
    "f": "against",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "U.S. v. New York"
+   "p": "U.S. v. New York",
+   "dk": [
+    {
+     "ct": "nysd",
+     "no": "1:26-cv-03404"
+    }
+   ]
   },
   {
    "st": "NY",
@@ -551,7 +775,17 @@
    "f": "against",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Novig, Polymarket v. New York"
+   "p": "Novig, Polymarket v. New York",
+   "dk": [
+    {
+     "ct": "nysd",
+     "no": "1:26-cv-06676"
+    },
+    {
+     "ct": "nysd",
+     "no": "1:26-cv-08345"
+    }
+   ]
   },
   {
    "st": "CT",
@@ -563,7 +797,13 @@
    "f": "against",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "U.S., platforms v. Connecticut"
+   "p": "U.S., platforms v. Connecticut",
+   "dk": [
+    {
+     "ct": "ctd",
+     "no": "3:26-cv-00498"
+    }
+   ]
   },
   {
    "st": "UT",
@@ -587,7 +827,17 @@
    "f": "against",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "U.S., platforms v. Utah"
+   "p": "U.S., platforms v. Utah",
+   "dk": [
+    {
+     "ct": "utd",
+     "no": "2:26-cv-01055"
+    },
+    {
+     "ct": "utd",
+     "no": "2:26-cv-01221"
+    }
+   ]
   },
   {
    "st": "UT",
@@ -611,7 +861,13 @@
    "f": "against",
    "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
    "t": false,
-   "p": "Kalshi v. Iowa"
+   "p": "Kalshi v. Iowa",
+   "dk": [
+    {
+     "ct": "iasd",
+     "no": "4:26-cv-00109"
+    }
+   ]
   },
   {
    "st": "MD",
@@ -623,7 +879,17 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Baltimore v. Polymarket; Crypto.com v. Maryland"
+   "p": "Baltimore v. Polymarket; Crypto.com v. Maryland",
+   "dk": [
+    {
+     "ct": "mdd",
+     "no": "1:26-cv-03253"
+    },
+    {
+     "ct": "mdd",
+     "no": "1:25-cv-01285"
+    }
+   ]
   },
   {
    "st": "OH",
@@ -647,7 +913,17 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Polymarket, Novig v. Ohio"
+   "p": "Polymarket, Novig v. Ohio",
+   "dk": [
+    {
+     "ct": "ohsd",
+     "no": "2:26-cv-01502"
+    },
+    {
+     "ct": "ohnd",
+     "no": "1:26-cv-03009"
+    }
+   ]
   },
   {
    "st": "OH",
@@ -659,7 +935,13 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "24 states v. CFTC"
+   "p": "24 states v. CFTC",
+   "dk": [
+    {
+     "ct": "ohsd",
+     "no": "2:26-cv-01847"
+    }
+   ]
   },
   {
    "st": "KY",
@@ -671,7 +953,13 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "U.S. v. Kentucky"
+   "p": "U.S. v. Kentucky",
+   "dk": [
+    {
+     "ct": "kyed",
+     "no": "3:26-cv-00049"
+    }
+   ]
   },
   {
    "st": "KY",
@@ -683,7 +971,13 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Kentucky v. platforms"
+   "p": "Kentucky v. platforms",
+   "dk": [
+    {
+     "ct": "kyed",
+     "no": "3:26-cv-00048"
+    }
+   ]
   },
   {
    "st": "KY",
@@ -707,7 +1001,25 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Platforms v. Missouri"
+   "p": "Platforms v. Missouri",
+   "dk": [
+    {
+     "ct": "moed",
+     "no": "4:26-cv-01860"
+    },
+    {
+     "ct": "moed",
+     "no": "4:26-cv-01780"
+    },
+    {
+     "ct": "moed",
+     "no": "4:26-cv-01930"
+    },
+    {
+     "ct": "moed",
+     "no": "4:26-cv-01932"
+    }
+   ]
   },
   {
    "st": "MO",
@@ -719,7 +1031,17 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Crypto.com, Underdog v. Missouri"
+   "p": "Crypto.com, Underdog v. Missouri",
+   "dk": [
+    {
+     "ct": "mowd",
+     "no": "4:26-cv-00969"
+    },
+    {
+     "ct": "mowd",
+     "no": "2:26-cv-04300"
+    }
+   ]
   },
   {
    "st": "AR",
@@ -731,7 +1053,29 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Arkansas, U.S., platforms"
+   "p": "Arkansas, U.S., platforms",
+   "dk": [
+    {
+     "ct": "ared",
+     "no": "3:26-cv-00331"
+    },
+    {
+     "ct": "ared",
+     "no": "4:26-cv-01255"
+    },
+    {
+     "ct": "ared",
+     "no": "4:26-cv-01226"
+    },
+    {
+     "ct": "ared",
+     "no": "4:26-cv-01259"
+    },
+    {
+     "ct": "arwd",
+     "no": "1:26-cv-01076"
+    }
+   ]
   },
   {
    "st": "NE",
@@ -779,7 +1123,17 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "U.S., platforms v. California"
+   "p": "U.S., platforms v. California",
+   "dk": [
+    {
+     "ct": "casd",
+     "no": "3:26-cv-06858"
+    },
+    {
+     "ct": "casd",
+     "no": "3:26-cv-06846"
+    }
+   ]
   },
   {
    "st": "NM",
@@ -791,7 +1145,17 @@
    "f": "pending",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "U.S., Underdog v. New Mexico"
+   "p": "U.S., Underdog v. New Mexico",
+   "dk": [
+    {
+     "ct": "nmd",
+     "no": "1:26-cv-01912"
+    },
+    {
+     "ct": "nmd",
+     "no": "1:26-cv-02935"
+    }
+   ]
   },
   {
    "st": "LA",
@@ -803,7 +1167,13 @@
    "f": "split",
    "u": "https://rg.org/news/prediction-markets/africk-order-louisiana-prediction-market-cases-tro-denied-new-briefing",
    "t": false,
-   "p": "Louisiana, U.S. v. platforms"
+   "p": "Louisiana, U.S. v. platforms",
+   "dk": [
+    {
+     "ct": "laed",
+     "no": "2:26-cv-02482"
+    }
+   ]
   },
   {
    "st": "WI",
@@ -827,7 +1197,13 @@
    "f": "closed",
    "u": "https://ticker-tracker.com/legal/litigation-tracker",
    "t": false,
-   "p": "Kalshi v. Montana"
+   "p": "Kalshi v. Montana",
+   "dk": [
+    {
+     "ct": "mtd",
+     "no": "6:26-cv-00028"
+    }
+   ]
   },
   {
    "st": "RI",

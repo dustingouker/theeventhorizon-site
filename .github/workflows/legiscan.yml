@@ -10,7 +10,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: legiscan
+  group: site-data
   cancel-in-progress: false
 
 jobs:
