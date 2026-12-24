@@ -75,7 +75,8 @@ td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 tbody tr{cursor:pointer}
 tbody tr:hover{background:var(--card)}
 td.st{font-weight:700}
-.pill{display:inline-block;font-size:13px;font-weight:700;padding:4px 9px 1px;border-radius:999px}
+.pill{display:inline-block;font-size:13px;font-weight:700;line-height:1.3;padding:4px 9px 2px;border-radius:6px;max-width:100%}
+.pill.sh{white-space:nowrap}
 .pill.c-non{box-shadow:inset 0 0 0 1px var(--line)}
 .pill.c-out{box-shadow:inset 0 0 0 2px var(--yelo)}
 .scrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .2s}
@@ -90,7 +91,7 @@ aside h2{font-size:clamp(26px,3vw,32px);margin:6px 0 14px}
 .cat p{margin:8px 0 0;font-size:15px}
 .cat .src{font-size:13px}
 .why{font-size:15px;max-width:70ch}
-@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;font-size:13px;color:var(--mut)}}
+@media(max-width:860px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;font-size:13px;color:var(--mut)}}
 
 .t{flex-direction:column;gap:2px;position:relative}
 .t small{font-size:.62em;font-weight:600;opacity:.85}
@@ -207,7 +208,8 @@ const host=u=>new URL(u).hostname.replace('www.','');
 const ord=c=>c=='DC'?'D.C. Circuit':c+({1:'st',2:'d',3:'d'}[c]||'th')+' Circuit';
 const $=id=>document.getElementById(id);
 let D=null,L=null,CI={},S={v:'legal',j:'',q:'',fl:'',ff:'',all:false};
-const pill=(m,k)=>`<span class="pill c-${m[k][1]}">${esc(m[k][0])}</span>`;
+const SHORT={'Circuit ruled against platforms':'Against platforms','Circuit ruled for platforms':'For platforms','Appeal pending':'Pending','No appeal yet':'No appeal yet'};
+const pill=(m,k,sh)=>{const l=m[k][0];return sh?`<span class="pill sh c-${m[k][1]}" title="${esc(l)}">${esc(SHORT[l]||l)}</span>`:`<span class="pill c-${m[k][1]}">${esc(l)}</span>`};
 const legal=j=>(L&&L.states[j]&&L.states[j].pm)||{s:'none'};
 const val=j=>S.v=='legal'?legal(j).s:S.v=='court'?(D.court[j]||'none'):D.circuits[CI[j]].s;
 const MAP=()=>S.v=='legal'?LEG:S.v=='court'?CRT:CIRS;
@@ -228,16 +230,16 @@ function drawFigs(){
 }
 function drawScotus(){$('sc').innerHTML=D.scotus.map(s=>`<div class="card"><h3>${esc(s.n)}</h3><p>${esc(s.f)}</p><p class="d">${esc(s.d)}</p></div>`).join('')}
 function drawCir(){
- $('cir').innerHTML=`<table class="stack"><thead><tr><th>Circuit</th><th>States</th><th>Status</th><th>Key ruling</th></tr></thead><tbody>${ORD.map(c=>{const x=D.circuits[c];return`<tr><td class="st" data-l="Circuit">${ord(c)}</td><td data-l="States">${esc(D.circuitStates[c].split(' ').join(', '))}</td><td data-l="Status">${pill(CIRS,x.s)}</td><td data-l="Key ruling">${esc(x.h)}</td></tr>`}).join('')}</tbody></table>`;
+ $('cir').innerHTML=`<table class="stack"><thead><tr><th>Circuit</th><th>States</th><th>Status</th><th>Key ruling</th></tr></thead><tbody>${ORD.map(c=>{const x=D.circuits[c];return`<tr><td class="st" data-l="Circuit">${ord(c)}</td><td data-l="States">${esc(D.circuitStates[c].split(' ').join(', '))}</td><td data-l="Status">${pill(CIRS,x.s,1)}</td><td data-l="Key ruling">${esc(x.h)}</td></tr>`}).join('')}</tbody></table>`;
 }
-function drawTribal(){$('tr').innerHTML=D.cases.filter(c=>c.t).map(c=>`<div class="card"><h3>${esc(c.n)}</h3>${pill(FAV,c.f)}<p>${esc(c.s)}</p><p class="d">${esc(NAMES[c.st])} · ${esc(c.c)}${c.d?' · '+fmt(c.d):''}</p></div>`).join('')}
+function drawTribal(){$('tr').innerHTML=D.cases.filter(c=>c.t).map(c=>`<div class="card"><h3>${esc(c.n)}</h3>${pill(FAV,c.f,1)}<p>${esc(c.s)}</p><p class="d">${esc(NAMES[c.st])} · ${esc(c.c)}${c.d?' · '+fmt(c.d):''}</p></div>`).join('')}
 function rows(){
  const q=S.q.toLowerCase();
  return D.cases.filter(c=>(!S.fl||(S.fl=='tribal'?c.t:c.l==S.fl))&&(!S.ff||c.f==S.ff)&&(!q||[c.n,c.c,c.s,c.p,NAMES[c.st]].join(' ').toLowerCase().includes(q))).sort((a,b)=>(b.d||'').localeCompare(a.d||''));
 }
 function drawTable(){
  const r=rows();const sh=S.all?r:r.slice(0,25);
- $('tbl').innerHTML=r.length?`<table class="stack"><thead><tr><th>Latest</th><th>Case</th><th>State</th><th>Rulings so far</th><th>Where it stands</th></tr></thead><tbody>${sh.map(c=>`<tr data-j="${c.st}" tabindex="0"><td class="dt" data-l="Latest">${fmt(c.d)||'—'}</td><td data-l="Case"><b>${esc(c.n)}</b><span class="ct">${esc(c.c)}${c.t?' · tribal':''}</span></td><td data-l="State">${esc(NAMES[c.st])}</td><td data-l="Rulings so far">${pill(FAV,c.f)}</td><td data-l="Where it stands">${esc(c.s)}${c.u?` <a href="${esc(c.u)}" onclick="event.stopPropagation()">Source</a>`:''}</td></tr>`).join('')}</tbody></table>${r.length>sh.length?`<div class="more"><button id="all">Show all ${r.length} cases</button></div>`:''}`:'<p>No case matches those filters.</p>';
+ $('tbl').innerHTML=r.length?`<table class="stack"><thead><tr><th>Latest</th><th>Case</th><th>State</th><th>Rulings so far</th><th>Where it stands</th></tr></thead><tbody>${sh.map(c=>`<tr data-j="${c.st}" tabindex="0"><td class="dt" data-l="Latest">${fmt(c.d)||'—'}</td><td data-l="Case"><b>${esc(c.n)}</b><span class="ct">${esc(c.c)}${c.t?' · tribal':''}</span></td><td data-l="State">${esc(NAMES[c.st])}</td><td data-l="Rulings so far">${pill(FAV,c.f,1)}</td><td data-l="Where it stands">${esc(c.s)}${c.u?` <a href="${esc(c.u)}" onclick="event.stopPropagation()">Source</a>`:''}</td></tr>`).join('')}</tbody></table>${r.length>sh.length?`<div class="more"><button id="all">Show all ${r.length} cases</button></div>`:''}`:'<p>No case matches those filters.</p>';
 }
 function open(j){
  S.j=j;drawMap();const lg=legal(j);const ci=D.circuits[CI[j]];
@@ -246,7 +248,7 @@ function open(j){
  <div class="cat"><h3>Legal status</h3>${pill(LEG,lg.s)}${lg.n?`<p>${esc(lg.n)}</p>`:''}<p class="src"><a href="../legality/#prediction-markets">Legality map →</a></p></div>
  <div class="cat"><h3>Court rulings</h3>${pill(CRT,D.court[j]||'none')}</div>
  <div class="cat"><h3>${ord(CI[j])}</h3>${pill(CIRS,ci.s)}<p>${esc(ci.h)}</p></div>
- <div class="cat"><h3>Cases (${cs.length})</h3>${cs.length?cs.map(c=>`<div class="case"><h4>${esc(c.n)}${c.t?' (tribal)':''}</h4><span class="ct">${esc(c.c)}${c.d?' · '+fmt(c.d):''}</span><p>${pill(FAV,c.f)} ${esc(c.s)}</p>${c.u?`<p class="src">Source: <a href="${esc(c.u)}">${esc(host(c.u))}</a></p>`:''}</div>`).join(''):'<p>No prediction market lawsuits tracked here yet.</p>'}</div>`;
+ <div class="cat"><h3>Cases (${cs.length})</h3>${cs.length?cs.map(c=>`<div class="case"><h4>${esc(c.n)}${c.t?' (tribal)':''}</h4><span class="ct">${esc(c.c)}${c.d?' · '+fmt(c.d):''}</span><p>${pill(FAV,c.f,1)} ${esc(c.s)}</p>${c.u?`<p class="src">Source: <a href="${esc(c.u)}">${esc(host(c.u))}</a></p>`:''}</div>`).join(''):'<p>No prediction market lawsuits tracked here yet.</p>'}</div>`;
  $('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');$('scrim').classList.add('open');$('dx').focus();
 }
 function shut(){$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');$('scrim').classList.remove('open');S.j='';if(D)drawMap()}

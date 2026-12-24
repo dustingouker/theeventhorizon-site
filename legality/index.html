@@ -75,7 +75,8 @@ td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 tbody tr{cursor:pointer}
 tbody tr:hover{background:var(--card)}
 td.st{font-weight:700}
-.pill{display:inline-block;font-size:13px;font-weight:700;padding:4px 9px 1px;border-radius:999px}
+.pill{display:inline-block;font-size:13px;font-weight:700;line-height:1.3;padding:4px 9px 2px;border-radius:6px;max-width:100%}
+.pill.sh{white-space:nowrap}
 .pill.c-non{box-shadow:inset 0 0 0 1px var(--line)}
 .pill.c-out{box-shadow:inset 0 0 0 2px var(--yelo)}
 .scrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .2s}
@@ -90,7 +91,7 @@ aside h2{font-size:clamp(26px,3vw,32px);margin:6px 0 14px}
 .cat p{margin:8px 0 0;font-size:15px}
 .cat .src{font-size:13px}
 .why{font-size:15px;max-width:70ch}
-@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;font-size:13px;color:var(--mut)}}
+@media(max-width:860px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;font-size:13px;color:var(--mut)}}
 </style>
 </head>
 <body>
@@ -152,7 +153,8 @@ const slug=j=>NAMES[j].toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,''
 const host=u=>new URL(u).hostname.replace('www.','');
 const $=id=>document.getElementById(id);
 let D=null,PMB={},S={c:'pm',j:'',q:''};
-const pill=(c,j)=>{const x=D.states[j][c];return`<span class="pill c-${COL[c][x.s]}">${esc(D.cats[c].st[x.s])}</span>`};
+const SHORT={pm:{blocked:'Blocked by court',fight:'Lawsuit underway',shield:'State enforcement stopped',none:'No state action'},sb:{online:'Online and retail',retail:'Retail only',pending:'Not yet launched',no:'Not legal'},ig:{live:'Live',pending:'Launch pending',poker:'Poker only',no:'Not legal'},sw:{banned:'Banned',enforce:'Bill or enforcement',none:'No ban'}};
+const pill=(c,j,sh)=>{const x=D.states[j][c],l=D.cats[c].st[x.s];return sh?`<span class="pill sh c-${COL[c][x.s]}" title="${esc(l)}">${esc(SHORT[c][x.s]||l)}</span>`:`<span class="pill c-${COL[c][x.s]}">${esc(l)}</span>`};
 
 function drawTabs(){$('tabs').innerHTML=ORDER.map(c=>`<button data-c="${c}" aria-pressed="${S.c==c}">${esc(D.cats[c].name)}</button>`).join('')}
 function drawMap(){
@@ -167,7 +169,7 @@ function drawMap(){
 function drawTable(){
  const q=S.q.toLowerCase();
  const js=Object.keys(D.states).sort((a,b)=>NAMES[a].localeCompare(NAMES[b])).filter(j=>!q||NAMES[j].toLowerCase().includes(q)||j.toLowerCase()==q);
- $('tbl').innerHTML=js.length?`<table class="stack"><thead><tr><th>State</th>${ORDER.map(c=>`<th>${esc(D.cats[c].name)}</th>`).join('')}</tr></thead><tbody>${js.map(j=>`<tr data-j="${j}" tabindex="0"><td class="st">${esc(NAMES[j])}</td>${ORDER.map(c=>`<td data-l="${esc(D.cats[c].name)}">${pill(c,j)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:'<p>No state matches that search.</p>';
+ $('tbl').innerHTML=js.length?`<table class="stack"><thead><tr><th>State</th>${ORDER.map(c=>`<th>${esc(D.cats[c].name)}</th>`).join('')}</tr></thead><tbody>${js.map(j=>`<tr data-j="${j}" tabindex="0"><td class="st">${esc(NAMES[j])}</td>${ORDER.map(c=>`<td data-l="${esc(D.cats[c].name)}">${pill(c,j,1)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:'<p>No state matches that search.</p>';
 }
 function open(j){
  S.j=j;drawMap();
