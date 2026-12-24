@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "bills": [
   {
    "j": "US",
@@ -265,11 +265,39 @@
     "pm",
     "sb"
    ],
-   "nt": "New York's 2025–26 session ends Dec. 31; the bill must be refiled in January.",
+   "nt": "New York's 2025–26 session ends Dec. 31, so this version dies. Asm. Pamela Hunter has prefiled the Assembly version for 2027 (A 161).",
    "u": "https://sbcamericas.com/2026/11/25/ny-or-prediction-markets-taxes/",
    "lid": 2164468,
    "ls": "https://legiscan.com/NY/bill/S10748/2025",
    "sl": "https://www.nysenate.gov/legislation/bills/2025/S10748",
+   "im": "market"
+  },
+  {
+   "j": "NY",
+   "n": "A 161",
+   "t": "FUTURES Act (2027 Assembly version)",
+   "s": "Taxes prediction market operators' revenue from New York users to fund universal pre-K, sets consumer protections such as age checks and self-exclusion, and addresses the use of prediction markets in election violations.",
+   "ty": [
+    "Tax",
+    "Consumer protection",
+    "Integrity and criminal"
+   ],
+   "st": 1,
+   "o": "pre",
+   "y": "2027–28",
+   "sp": "Asm. Pamela Hunter (D)",
+   "la": "Prefiled; referred to Assembly Consumer Affairs and Protection",
+   "ld": "2027-01-06",
+   "i": "2027-01-06",
+   "c": "Assembly Consumer Affairs and Protection",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "nt": "Carries Cooney's FUTURES Act into the new session from the Assembly side. Notable because it would declare federally registered platforms lawful in New York in exchange for a tax, while the state is suing Kalshi as an unlicensed gambling operation.",
+   "u": "https://legiscan.com/NY/bill/A00161/2027",
+   "ls": "https://legiscan.com/NY/bill/A00161/2027",
+   "sl": "https://nyassembly.gov/leg/?bn=A00161&term=2027",
    "im": "market"
   },
   {
