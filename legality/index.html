@@ -131,7 +131,7 @@ aside h2{font-size:clamp(26px,3vw,32px);margin:6px 0 14px}
   <p class="why" id="srcs"></p>
  </div>
 </section>
-<footer><p>© 2026 The Event Horizon · <a href="../">Home</a> · <a href="../legislation/">Legislation tracker</a> · <a href="https://www.theeventhorizon.news/archive">Read past issues</a></p></footer>
+<footer><p>© 2026 The Event Horizon · <a href="../">Home</a> · <a href="../legislation/">Legislation tracker</a> · <a href="../courts/">Court tracker</a> · <a href="https://www.theeventhorizon.news/archive">Read past issues</a></p></footer>
 
 <div class="scrim" id="scrim"></div>
 <aside id="drawer" aria-label="State details" aria-hidden="true"></aside>
@@ -143,7 +143,7 @@ const T='AK00 ME100 VT91 NH101 WA02 ID12 MT22 ND32 MN42 IL52 WI62 MI72 NY82 RI92
 const ORDER=['pm','sb','ig','sw'];
 const HASH={pm:'prediction-markets',sb:'sports-betting',ig:'online-casinos',sw:'sweepstakes-casinos'};
 const COL={pm:{blocked:'red',fight:'yel',shield:'blu',none:'non'},sb:{online:'grn',retail:'blu',pending:'yel',no:'non'},ig:{live:'grn',poker:'blu',pending:'yel',no:'non'},sw:{banned:'red',enforce:'yel',none:'non'}};
-const NOTE={pm:'Fourteen states have sued Kalshi. The Third Circuit sided with Kalshi; the Fourth, Sixth and Ninth sided with states, and the Supreme Court has petitions from both sides.',sb:'No state legalized sports betting in 2026. Wisconsin signed a mobile law, but a lawsuit has frozen the launch.',ig:'No new state legalized online casinos in 2026 beyond Maine, whose tribal-run market is targeted for early 2027.',sw:'Twelve states have a ban in place, 10 of them passed since 2025. Statuses follow Sweepsy’s tracker.'};
+const NOTE={pm:'Massachusetts became the fourth state where courts have blocked sports contracts on Dec. 14. The Third Circuit sided with Kalshi; the Fourth, Sixth and Ninth sided with states.',sb:'No state legalized sports betting in 2026. Wisconsin signed a mobile law, but a lawsuit has frozen the launch.',ig:'No new state legalized online casinos in 2026 beyond Maine, whose tribal-run market is targeted for early 2027.',sw:'Twelve states have a ban in place, 10 of them passed since 2025. Statuses follow Sweepsy’s tracker.'};
 const MO=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
 const fmt=d=>{const[y,m,dd]=d.split('-');return `${MO[m-1]} ${+dd}, ${y}`};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -171,7 +171,7 @@ function drawTable(){
 function open(j){
  S.j=j;drawMap();
  const pm=PMB[j]?`<p><a href="../legislation/${slug(j)}/">${PMB[j]} prediction market bill${PMB[j]>1?'s':''} tracked in ${esc(NAMES[j])} →</a></p>`:'';
- $('drawer').innerHTML=`<button class="x" id="dx" aria-label="Close">×</button><h2>${esc(NAMES[j])}</h2>`+ORDER.map(c=>{const x=D.states[j][c];return`<div class="cat"><h3>${esc(D.cats[c].name)}</h3>${pill(c,j)}${x.n?`<p>${esc(x.n)}</p>`:''}${c=='pm'?pm:''}${x.u?`<p class="src">Source: <a href="${esc(x.u)}">${esc(host(x.u))}</a></p>`:''}</div>`}).join('');
+ $('drawer').innerHTML=`<button class="x" id="dx" aria-label="Close">×</button><h2>${esc(NAMES[j])}</h2>`+ORDER.map(c=>{const x=D.states[j][c];return`<div class="cat"><h3>${esc(D.cats[c].name)}</h3>${pill(c,j)}${x.n?`<p>${esc(x.n)}</p>`:''}${c=='pm'?pm+'<p><a href="../courts/">Lawsuits and court rulings in '+esc(NAMES[j])+' →</a></p>':''}${x.u?`<p class="src">Source: <a href="${esc(x.u)}">${esc(host(x.u))}</a></p>`:''}</div>`}).join('');
  $('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');$('scrim').classList.add('open');$('dx').focus();
 }
 function shut(){$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');$('scrim').classList.remove('open');S.j='';if(D)drawMap()}

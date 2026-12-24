@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-24",
  "bills": [
   {
    "j": "US",
@@ -265,11 +265,39 @@
     "pm",
     "sb"
    ],
-   "nt": "New York's 2025–26 session ends Dec. 31; the bill must be refiled in January.",
+   "nt": "New York's 2025–26 session ends Dec. 31, so this version dies. Asm. Pamela Hunter has prefiled the Assembly version for 2027 (A 161).",
    "u": "https://sbcamericas.com/2026/11/25/ny-or-prediction-markets-taxes/",
    "lid": 2164468,
    "ls": "https://legiscan.com/NY/bill/S10748/2025",
    "sl": "https://www.nysenate.gov/legislation/bills/2025/S10748",
+   "im": "market"
+  },
+  {
+   "j": "NY",
+   "n": "A 161",
+   "t": "FUTURES Act (2027 Assembly version)",
+   "s": "Taxes prediction market operators' revenue from New York users to fund universal pre-K, sets consumer protections such as age checks and self-exclusion, and addresses the use of prediction markets in election violations.",
+   "ty": [
+    "Tax",
+    "Consumer protection",
+    "Integrity and criminal"
+   ],
+   "st": 1,
+   "o": "pre",
+   "y": "2027–28",
+   "sp": "Asm. Pamela Hunter (D)",
+   "la": "Prefiled; referred to Assembly Consumer Affairs and Protection",
+   "ld": "2027-01-06",
+   "i": "2027-01-06",
+   "c": "Assembly Consumer Affairs and Protection",
+   "tp": [
+    "pm",
+    "sb"
+   ],
+   "nt": "Carries Cooney's FUTURES Act into the new session from the Assembly side. Notable because it would declare federally registered platforms lawful in New York in exchange for a tax, while the state is suing Kalshi as an unlicensed gambling operation.",
+   "u": "https://legiscan.com/NY/bill/A00161/2027",
+   "ls": "https://legiscan.com/NY/bill/A00161/2027",
+   "sl": "https://nyassembly.gov/leg/?bn=A00161&term=2027",
    "im": "market"
   },
   {
@@ -298,13 +326,14 @@
    "xl": [
     2073201
    ],
-   "im": "market"
+   "im": "market",
+   "nt": "Would make New York license prediction markets itself, through the same regulator that oversees banks and crypto. That sets up a direct clash with the CFTC's claim that only it can regulate these exchanges."
   },
   {
    "j": "NY",
    "n": "S 9414 / A 9251",
    "t": "ORACLE Act",
-   "s": "Creates requirements and restrictions for prediction markets operating in New York.",
+   "s": "Sets New York rules for prediction markets operating in the state, including requirements and limits on what they can offer.",
    "ty": [
     "Licensing",
     "Ban"
@@ -327,7 +356,8 @@
    "xl": [
     2131701
    ],
-   "im": "market"
+   "im": "market",
+   "nt": "One of two competing New York licensing bills. Vanel chairs the Assembly's internet and technology committee, so his version may be the vehicle if New York moves in 2027."
   },
   {
    "j": "NY",
@@ -345,7 +375,8 @@
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
-   "im": "targeted"
+   "im": "targeted",
+   "nt": "Part of a wave of state copies of the federal insider-trading bills, aimed at lawmakers and their staff rather than the platforms."
   },
   {
    "j": "NJ",
@@ -382,7 +413,7 @@
    "j": "NJ",
    "n": "A 5336 / S 4447",
    "t": "Prediction markets regulatory framework",
-   "s": "Imposes a surtax on income from operating prediction markets, for corporate operators and individual taxpayers.",
+   "s": "Taxes income from operating a prediction market, through a surtax on corporate operators and individuals.",
    "ty": [
     "Tax"
    ],
@@ -403,7 +434,8 @@
    "xl": [
     2153277
    ],
-   "im": "market"
+   "im": "market",
+   "nt": "New Jersey is a major sports betting state and one of the first to try taxing prediction markets rather than banning them. Coughlin is Assembly Speaker, which gives it weight."
   },
   {
    "j": "IL",
@@ -430,7 +462,8 @@
    "ls": "https://legiscan.com/IL/bill/SB3019/2025",
    "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3019&GAID=18&DocTypeID=SB&LegId=165557&SessionID=114",
    "im": "market",
-   "es": "blocked"
+   "es": "blocked",
+   "nt": "The first state tax aimed squarely at prediction market trades, and the first one a court has blocked. The Seventh Circuit appeal is the case to watch on whether states can tax these exchanges at all."
   },
   {
    "j": "IL",
@@ -456,7 +489,8 @@
    "sp": "Rep. Edgar Gonzalez (D)",
    "c": "Rules",
    "ld": "2026-03-27",
-   "im": "market"
+   "im": "market",
+   "nt": "The most complete state licensing model so far: age limit of 21, insider bans, banned contract types and responsible gaming rules, borrowed from sports betting regulation."
   },
   {
    "j": "IL",
@@ -482,7 +516,8 @@
    "sp": "Rep. Daniel Didech (D) and 2 cosponsors",
    "c": "Rules",
    "ld": "2026-03-27",
-   "im": "market"
+   "im": "market",
+   "nt": "Would simply treat sports event contracts as sports betting, which would require platforms to hold an Illinois sportsbook license."
   },
   {
    "j": "KY",
@@ -509,7 +544,8 @@
    "ld": "2026-04-14",
    "e": "2027-01-01",
    "im": "market",
-   "es": "later"
+   "es": "later",
+   "nt": "The highest prediction market tax in the country, due to start Jan. 1, 2027. If it takes effect, it is the first real test of whether platforms pay a state tax or pull out."
   },
   {
    "j": "KY",
@@ -535,7 +571,8 @@
    "sp": "Rep. Michael Meredith (R) and 1 cosponsor",
    "ld": "2026-04-14",
    "im": "market",
-   "es": "in_effect"
+   "es": "in_effect",
+   "nt": "Cuts off one route platforms have used to enter states: partnering with licensed racetracks."
   },
   {
    "j": "NC",
@@ -568,7 +605,7 @@
    "j": "NC",
    "n": "HB 1171",
    "t": "Gambling in prediction markets",
-   "s": "Prohibits gambling in prediction markets.",
+   "s": "Bans gambling on prediction markets in North Carolina.",
    "ty": [
     "Ban"
    ],
@@ -587,7 +624,8 @@
    "c": "Rules, Calendar, and Operations of the House",
    "sp": "Rep. Mary Harrison (D), Rep. Marcia Morey (D), Rep. Deb Butler (D) and 6 cosponsors",
    "sl": "https://www.ncleg.gov/BillLookUp/2025/H1171",
-   "im": "market"
+   "im": "market",
+   "nt": "A short, blunt ban bill from House Democrats. It's unlikely to move in a Republican-led chamber, but it shows the issue isn't partisan."
   },
   {
    "j": "MN",
@@ -612,7 +650,8 @@
    "sp": "Sen. Ronald Latz (D) and 8 cosponsors",
    "ld": "2026-05-26",
    "im": "market",
-   "es": "in_effect"
+   "es": "in_effect",
+   "nt": "Minnesota is the only state with an enacted outright ban on prediction market activity, with criminal penalties. That makes it the strongest state law on the books."
   },
   {
    "j": "MN",
@@ -637,7 +676,8 @@
    "sp": "Rep. Mike Freiberg (D) and 1 cosponsor",
    "ld": "2026-05-18",
    "im": "targeted",
-   "es": "in_effect"
+   "es": "in_effect",
+   "nt": "A narrow rule, but it is the first enacted law aimed at candidates betting on their own races, which members of Congress are now copying."
   },
   {
    "j": "TN",
@@ -662,7 +702,8 @@
    "sp": "Sen. Ferrell Haile (R) and 3 cosponsors",
    "ld": "2026-05-27",
    "im": "targeted",
-   "es": "in_effect"
+   "es": "in_effect",
+   "nt": "Makes rigging an event you've bet on a felony. It's the first state law to treat prediction market manipulation as a crime in its own right."
   },
   {
    "j": "CT",
@@ -689,7 +730,8 @@
    "sp": "Jnt General Law Committee () and 16 cosponsors",
    "sl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB05229&which_year=2026",
    "im": "incidental",
-   "es": "in_effect"
+   "es": "in_effect",
+   "nt": "Connecticut's study of prediction markets is the likely starting point for a 2027 bill in a state with tribal gaming compacts to protect."
   },
   {
    "j": "OH",
@@ -741,13 +783,14 @@
    "ls": "https://legiscan.com/OH/bill/SB479/2025",
    "sl": "https://www.legislature.ohio.gov/legislation/136/sb479",
    "c": "Senate General Government",
-   "im": "targeted"
+   "im": "targeted",
+   "nt": "Election contracts are Kalshi's original fight with the CFTC. Ohio would make offering them a state crime."
   },
   {
    "j": "OH",
    "n": "HB 887",
    "t": "Public officials on prediction markets",
-   "s": "Bars public officials and employees from using prediction markets.",
+   "s": "Bars Ohio public officials and employees from trading on prediction markets.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -766,7 +809,8 @@
    "sp": "Rep. Sean Brennan (D), Rep. Lauren McNally (D), Rep. Eric Synenberg (D) and 1 cosponsor",
    "c": "General Government",
    "ld": "2026-05-20",
-   "im": "targeted"
+   "im": "targeted",
+   "nt": "Another state version of the officials-trading bans. These are the bills most likely to pass anywhere because they don't threaten the platforms."
   },
   {
    "j": "TX",
@@ -822,7 +866,8 @@
    "xl": [
     2160841
    ],
-   "im": "incidental"
+   "im": "incidental",
+   "nt": "Virginia would set up a single gaming regulator and study prediction markets, but the report isn't due until 2029, so don't expect action soon."
   },
   {
    "j": "PA",
@@ -848,13 +893,14 @@
    "sp": "Rep. Danilo Burgos (D) and 11 cosponsors",
    "c": "Gaming Oversight",
    "ld": "2026-05-08",
-   "im": "market"
+   "im": "market",
+   "nt": "One of the few bills that would have legalized prediction markets as a licensed, taxed product instead of banning them. A likely template if Pennsylvania tries again."
   },
   {
    "j": "PA",
    "n": "HB 2711",
    "t": "Prediction markets",
-   "s": "Would have created prediction market rules with civil penalties.",
+   "s": "Would have set rules for prediction markets in Pennsylvania, enforced with civil penalties.",
    "ty": [
     "Licensing"
    ],
@@ -873,7 +919,8 @@
    "sp": "Rep. Tarik Khan (D) and 23 cosponsors",
    "c": "Consumer Protection, Technology and Utilities",
    "ld": "2026-07-22",
-   "im": "market"
+   "im": "market",
+   "nt": "Drew 23 cosponsors, a sign of broad interest. Expect a version back in the 2027-28 session."
   },
   {
    "j": "HI",
@@ -925,7 +972,8 @@
    "sp": "Rep. Mia Bonta (D), Rep. Pilar Schiavo (D)",
    "c": "Governmental Organization",
    "ld": "2026-03-17",
-   "im": "targeted"
+   "im": "targeted",
+   "nt": "Ties prediction markets to the youth online gambling fight. Age limits are the area where states and platforms are most likely to agree."
   },
   {
    "j": "IA",
@@ -944,7 +992,8 @@
     "pm"
    ],
    "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
-   "im": "market"
+   "im": "market",
+   "nt": "An early attempt to make platforms get a state permit and pay state taxes even though they're federally regulated."
   },
   {
    "j": "US",
@@ -969,7 +1018,8 @@
    "c": "Oversight And Government Reform",
    "sp": "Rep. Jason Crow (D-US) and 1 cosponsor",
    "sl": "https://www.congress.gov/bill/119th-congress/house-bill/11166/all-info",
-   "im": "targeted"
+   "im": "targeted",
+   "nt": "The broadest of the federal ethics bills, reaching all three branches. Introduced in the final weeks of the Congress, so it's mainly a marker for a 2027 reintroduction."
   },
   {
    "j": "US",
@@ -990,7 +1040,7 @@
    "lid": 2132705,
    "ls": "https://legiscan.com/US/bill/SB4060/2025",
    "u": "https://legiscan.com/US/bill/SB4060/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "One of a wave of Democratic insider-trading bills from spring 2026. The Judiciary referral points to a criminal-law approach rather than CFTC rules. Worth watching for reintroduction when Democrats take over Congress in 2027.",
    "i": "2026-03-11",
    "c": "Judiciary",
    "sp": "Sen. Richard Blumenthal (D-US) and 1 cosponsor",
@@ -1001,7 +1051,7 @@
    "j": "US",
    "n": "SB 4188",
    "t": "Public Integrity in Financial Prediction Markets Act of 2026 (Senate)",
-   "s": "Public Integrity in Financial Prediction Markets Act of 2026.",
+   "s": "Would bar federal officials from trading prediction market contracts on matters where they have material nonpublic information.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -1016,7 +1066,7 @@
    "lid": 2138559,
    "ls": "https://legiscan.com/US/bill/SB4188/2025",
    "u": "https://legiscan.com/US/bill/SB4188/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Senate twin of the Torres bill, the most broadly backed congressional ethics bill on prediction markets. A likely starting point for any 2027 Democratic ethics package.",
    "i": "2026-03-25",
    "c": "Homeland Security And Governmental Affairs",
    "sp": "Sen. Elissa Slotkin (D-US) and 3 cosponsors",
@@ -1027,7 +1077,7 @@
    "j": "US",
    "n": "HB 7004",
    "t": "Public Integrity in Financial Prediction Markets Act of 2026 (House)",
-   "s": "Public Integrity in Financial Prediction Markets Act of 2026.",
+   "s": "Would bar federal officials from trading prediction market contracts on matters where they have material nonpublic information.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -1042,7 +1092,7 @@
    "lid": 2070162,
    "ls": "https://legiscan.com/US/bill/HB7004/2025",
    "u": "https://legiscan.com/US/bill/HB7004/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "The most broadly backed prediction market ethics bill in Congress, with 45 cosponsors. Introduced after the Polymarket bet on Maduro's ouster put insider trading on the map.",
    "i": "2026-01-09",
    "c": "Oversight And Government Reform",
    "sp": "Rep. Ritchie Torres (D-US) and 45 cosponsors",
@@ -1053,7 +1103,7 @@
    "j": "US",
    "n": "SB 5828",
    "t": "OPSEC Act (Operational Protection from Speculative Event Contracts)",
-   "s": "OPSEC Act Operational Protection from Speculative Event Contracts Act.",
+   "s": "Would bar service members from trading event contracts tied to military operations.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -1068,7 +1118,7 @@
    "lid": 2164709,
    "ls": "https://legiscan.com/US/bill/SB5828/2025",
    "u": "https://legiscan.com/US/bill/SB5828/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Military insider-trading bill filed as the Polymarket soldier case heads to trial. Overlaps with the NDAA provision; if that language dies, this is the vehicle to watch.",
    "i": "2026-11-30",
    "c": "Armed Services",
    "sp": "Sen. Elissa Slotkin (D-US)",
@@ -1094,7 +1144,7 @@
    "lid": 2139239,
    "ls": "https://legiscan.com/US/bill/HB8148/2025",
    "u": "https://legiscan.com/US/bill/HB8148/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Insider-trading bill notable for its referral: House Agriculture, the committee that oversees the CFTC, rather than an ethics committee. That makes it a candidate to ride along with any CFTC legislation.",
    "i": "2026-03-27",
    "c": "Agriculture",
    "sp": "Rep. Seth Moulton (D-US)",
@@ -1105,7 +1155,7 @@
    "j": "US",
    "n": "HB 8838",
    "t": "Congressional Prediction Market Ban Act of 2026",
-   "s": "Congressional Prediction Market Ban Act of 2026.",
+   "s": "Would bar members of Congress from trading prediction markets.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -1120,7 +1170,7 @@
    "lid": 2150047,
    "ls": "https://legiscan.com/US/bill/HB8838/2025",
    "u": "https://legiscan.com/US/bill/HB8838/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "One of several bills to bar members of Congress from trading. The Senate already did this for senators by rule (S.Res. 708); the House has not.",
    "i": "2026-05-14",
    "c": "Administration",
    "sp": "Rep. Eugene Vindman (D-US)",
@@ -1146,7 +1196,7 @@
    "lid": 2164294,
    "ls": "https://legiscan.com/US/bill/HB11092/2025",
    "u": "https://legiscan.com/US/bill/HB11092/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Takes a criminal-law approach to insider trading on prediction markets through House Judiciary.",
    "i": "2026-11-19",
    "c": "Judiciary",
    "sp": "Rep. Sean Casten (D-US) and 1 cosponsor",
@@ -1157,7 +1207,7 @@
    "j": "US",
    "n": "HB 9367",
    "t": "Stop Lawmakers From Predicting Act",
-   "s": "Stop Lawmakers From Predicting Act.",
+   "s": "Would bar members of Congress from trading prediction markets.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -1172,7 +1222,7 @@
    "lid": 2154288,
    "ls": "https://legiscan.com/US/bill/HB9367/2025",
    "u": "https://legiscan.com/US/bill/HB9367/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "The only congressional ethics bill on this list to clear committee: House Administration, chaired by sponsor Bryan Steil, approved it 5-4 in June. It still has to pass before this Congress ends in January or start over.",
    "i": "2026-06-18",
    "sp": "Rep. Bryan Steil (R-US) and 8 cosponsors",
    "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9367/all-info",
@@ -1182,7 +1232,7 @@
    "j": "US",
    "n": "HB 10732",
    "t": "No Betting on Your Own Race Act",
-   "s": "No Betting on Your Own Race Act.",
+   "s": "Would bar candidates from trading prediction market contracts on their own elections.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -1197,7 +1247,7 @@
    "lid": 2160023,
    "ls": "https://legiscan.com/US/bill/HB10732/2025",
    "u": "https://legiscan.com/US/bill/HB10732/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Targets candidates betting on their own races, a scenario that has drawn attention as election markets have grown.",
    "i": "2026-10-05",
    "c": "Administration",
    "sp": "Rep. Donald Davis (D-US) and 1 cosponsor",
@@ -1223,7 +1273,7 @@
    "lid": 2130181,
    "ls": "https://legiscan.com/US/bill/SB4017/2025",
    "u": "https://legiscan.com/US/bill/SB4017/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Referred to Senate Agriculture, which Sherrod Brown is set to chair in 2027. That committee oversees the CFTC, so this approach could get a real hearing next Congress.",
    "i": "2026-03-05",
    "c": "Agriculture, Nutrition, And Forestry",
    "sp": "Sen. Jeff Merkley (D-US) and 4 cosponsors",
@@ -1234,7 +1284,7 @@
    "j": "US",
    "n": "SR 708",
    "t": "Senate rule barring senators from trading prediction markets",
-   "s": "A resolution amending rule XXXVII of the Standing Rules of the Senate to prohibit Senators from trading on prediction markets.",
+   "s": "Bars senators from trading on prediction markets under Senate rules.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -1249,7 +1299,7 @@
    "lid": 2147385,
    "ls": "https://legiscan.com/US/bill/SR708/2025",
    "u": "https://legiscan.com/US/bill/SR708/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Already in force. Senators can no longer trade prediction markets; the House has not matched it yet (see H.Res. 1263 and 1248).",
    "i": "2026-04-30",
    "sp": "Sen. Bernie Moreno (R-US)",
    "sl": "https://www.congress.gov/bill/119th-congress/senate-resolution/708/all-info",
@@ -1275,7 +1325,7 @@
    "lid": 2148736,
    "ls": "https://legiscan.com/US/bill/HR1263/2025",
    "u": "https://legiscan.com/US/bill/HR1263/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Republican-led House rule change that mirrors the ban senators adopted. A rules change only needs a House vote, an easier path than a statute.",
    "i": "2026-05-07",
    "c": "Ethics",
    "sp": "Rep. Ashley Hinson (R-US) and 2 cosponsors",
@@ -1301,7 +1351,7 @@
    "lid": 2147381,
    "ls": "https://legiscan.com/US/bill/HR1248/2025",
    "u": "https://legiscan.com/US/bill/HR1248/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Broader than H.Res. 1263: it covers House officers and staff, not just members. Democratic version with 28 cosponsors.",
    "i": "2026-04-30",
    "c": "Ethics",
    "sp": "Rep. Dina Titus (D-US) and 28 cosponsors",
@@ -1312,7 +1362,7 @@
    "j": "US",
    "n": "HB 10109",
    "t": "Wildfire Event Contract Prohibition Act",
-   "s": "Wildfire Event Contract Prohibition Act.",
+   "s": "Would ban event contracts on wildfires.",
    "ty": [
     "Ban"
    ],
@@ -1327,7 +1377,7 @@
    "lid": 2157441,
    "ls": "https://legiscan.com/US/bill/HB10109/2025",
    "u": "https://legiscan.com/US/bill/HB10109/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Republican bill to ban wildfire contracts. With a Democratic bill doing the same (No Bets on Wildfires Act), disaster contracts are one of the likelier bipartisan carve-outs.",
    "i": "2026-08-17",
    "c": "Agriculture",
    "sp": "Rep. Michael Baumgartner (R-US)",
@@ -1338,7 +1388,7 @@
    "j": "US",
    "n": "HB 10951",
    "t": "No Bets on Wildfires Act",
-   "s": "No Bets on Wildfires Act.",
+   "s": "Would ban event contracts on wildfires.",
    "ty": [
     "Ban"
    ],
@@ -1353,7 +1403,7 @@
    "lid": 2161502,
    "ls": "https://legiscan.com/US/bill/HB10951/2025",
    "u": "https://legiscan.com/US/bill/HB10951/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Democratic counterpart to the Baumgartner bill. Both parties targeting the same contract type is a signal worth noting.",
    "i": "2026-10-29",
    "c": "Agriculture",
    "sp": "Rep. George Whitesides (D-US) and 4 cosponsors",
@@ -1379,7 +1429,7 @@
    "lid": 2130218,
    "ls": "https://legiscan.com/US/bill/HB7840/2025",
    "u": "https://legiscan.com/US/bill/HB7840/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Republican bill sitting in the Agriculture subcommittee with CFTC jurisdiction, so it is in the right place to move if the committee takes up prediction markets.",
    "i": "2026-03-05",
    "c": "Subcommittee on Commodity Markets, Digital Assets, and Rural Development",
    "sp": "Rep. Blake Moore (R-US) and 7 cosponsors",
@@ -1405,7 +1455,7 @@
    "lid": 2149402,
    "ls": "https://legiscan.com/US/bill/HB8771/2025",
    "u": "https://legiscan.com/US/bill/HB8771/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Aimed at election-related event contracts. Part of Ritchie Torres's package of prediction market bills.",
    "i": "2026-05-12",
    "c": "Subcommittee on Commodity Markets, Digital Assets, and Rural Development",
    "sp": "Rep. Ritchie Torres (D-US) and 1 cosponsor",
@@ -1416,7 +1466,7 @@
    "j": "US",
    "n": "HJR 230",
    "t": "Congressional disapproval of a CFTC rule",
-   "s": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+   "s": "Would overturn the CFTC's final rule on public-interest determinations for prediction market contracts.",
    "ty": [
     "Licensing"
    ],
@@ -1431,7 +1481,7 @@
    "lid": 2167596,
    "ls": "https://legiscan.com/US/bill/HJR230/2025",
    "u": "https://legiscan.com/US/bill/HJR230/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Uses the Congressional Review Act to undo the CFTC's rule on which event contracts are allowed. CRA resolutions need only simple majorities, but a president can veto them. Identical to H.J.Res. 231; both sponsors are from Nevada.",
    "i": "2026-12-11",
    "c": "Agriculture",
    "sp": "Rep. Steven Horsford (D-US)",
@@ -1442,7 +1492,7 @@
    "j": "US",
    "n": "HJR 231",
    "t": "Congressional disapproval of a CFTC rule",
-   "s": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+   "s": "Would overturn the CFTC's final rule on public-interest determinations for prediction market contracts.",
    "ty": [
     "Licensing"
    ],
@@ -1457,7 +1507,7 @@
    "lid": 2167595,
    "ls": "https://legiscan.com/US/bill/HJR231/2025",
    "u": "https://legiscan.com/US/bill/HJR231/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Twin of H.J.Res. 230 from the other Nevada Democrat. Nevada's delegation is leading the push to undo the CFTC rule.",
    "i": "2026-12-11",
    "c": "Agriculture",
    "sp": "Rep. Dina Titus (D-US)",
@@ -1483,7 +1533,7 @@
    "lid": 2163575,
    "ls": "https://legiscan.com/NJ/bill/A5862/2026",
    "u": "https://legiscan.com/NJ/bill/A5862/2026",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "New Jersey's version of an officials-and-candidates trading ban. It went to the gaming committee, which also oversees the state's sportsbooks.",
    "i": "2026-12-03",
    "c": "Tourism, Gaming and the Arts",
    "sp": "Rep. William Moen (D)",
@@ -1494,7 +1544,7 @@
    "j": "MN",
    "n": "SF 4511",
    "t": "Prediction market wagering ban (Senate)",
-   "s": "Certain wagers and other activities regarding prediction markets prohibition provision and certain criminal convictions disqualifying for receiving a lawful gambling license provision.",
+   "s": "Would ban prediction market wagering in Minnesota and make related convictions disqualifying for gambling licenses.",
    "ty": [
     "Ban"
    ],
@@ -1509,7 +1559,7 @@
    "lid": 2133787,
    "ls": "https://legiscan.com/MN/bill/SF4511/2025",
    "u": "https://legiscan.com/MN/bill/SF4511/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Minnesota's outright ban died this year. Its sponsors are longtime gambling skeptics, so it could return in 2027.",
    "i": "2026-03-17",
    "c": "Commerce Finance & Policy",
    "sp": "Sen. John Marty (D) and 9 cosponsors",
@@ -1520,7 +1570,7 @@
    "j": "MN",
    "n": "HF 4437",
    "t": "Prediction market wagering ban (House)",
-   "s": "Wagers and other activities regarding prediction markets prohibited, criminal convictions made a disqualification for receiving a lawful gambling license, and criminal penalties provided.",
+   "s": "Would ban prediction market wagering in Minnesota, with criminal penalties.",
    "ty": [
     "Ban"
    ],
@@ -1535,7 +1585,7 @@
    "lid": 2135594,
    "ls": "https://legiscan.com/MN/bill/HF4437/2025",
    "u": "https://legiscan.com/MN/bill/HF4437/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "House version of Minnesota's outright ban. It got further than the Senate bill (amended in committee) but still died.",
    "i": "2026-03-18",
    "c": "Commerce Finance & Policy",
    "sp": "Rep. Emma Greenman (D) and 4 cosponsors",
@@ -1561,7 +1611,7 @@
    "lid": 2137040,
    "ls": "https://legiscan.com/MN/bill/SF4760/2025",
    "u": "https://legiscan.com/MN/bill/SF4760/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Enacted public safety omnibus with prediction market language inside. The standalone Minnesota ban bills died, so check what this provision actually does.",
    "i": "2026-03-23",
    "sp": "Sen. Ronald Latz (D) and 3 cosponsors",
    "sl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4760/",
@@ -1572,7 +1622,7 @@
    "j": "CT",
    "n": "HB 5038",
    "t": "Prediction market platforms: users and ads under 21",
-   "s": "An Act Prohibiting Prediction Market Platforms From Allowing Use By Or Advertising To Consumers Under The Age Of Twenty-one.",
+   "s": "Would have barred prediction market platforms from serving or advertising to anyone under 21.",
    "ty": [
     "Consumer protection"
    ],
@@ -1587,7 +1637,7 @@
    "lid": 2107959,
    "ls": "https://legiscan.com/CT/bill/HB05038/2026",
    "u": "https://legiscan.com/CT/bill/HB05038/2026",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Would have set 21+ for prediction markets in Connecticut. New York later got Kalshi to accept 21+ for sports contracts in court, so the idea is very much alive.",
    "i": "2026-02-05",
    "c": "General Law",
    "sl": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB05038&which_year=2026",
@@ -1612,7 +1662,7 @@
    "lid": 2157351,
    "ls": "https://legiscan.com/NY/bill/A11660/2025",
    "u": "https://legiscan.com/NY/bill/A11660/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Insider-trading rule for New York state employees; part of a cluster of New York bills on officials using prediction markets.",
    "i": "2026-07-29",
    "c": "Governmental Operations",
    "sp": "Rep. Keith Powers (D)",
@@ -1638,7 +1688,7 @@
    "lid": 2089310,
    "ls": "https://legiscan.com/NY/bill/A09635/2025",
    "u": "https://legiscan.com/NY/bill/A09635/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Treats prediction markets and mobile sports betting the same way, the framing New York has pushed in its fight with Kalshi.",
    "i": "2026-01-21",
    "c": "Governmental Operations",
    "sp": "Rep. Phillip Steck (D)",
@@ -1664,7 +1714,7 @@
    "lid": 2141505,
    "ls": "https://legiscan.com/NY/bill/S09825/2025",
    "u": "https://legiscan.com/NY/bill/S09825/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Senate companion to A 9635; same approach of treating prediction markets like sportsbooks for ethics purposes.",
    "i": "2026-04-07",
    "c": "Ethics and Internal Governance",
    "sp": "Sen. James Skoufis (D)",
@@ -1690,7 +1740,7 @@
    "lid": 2138836,
    "ls": "https://legiscan.com/NY/bill/A10712/2025",
    "u": "https://legiscan.com/NY/bill/A10712/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Lumps prediction market wagering in with sweepstakes and online gambling for ad restrictions aimed at minors.",
    "i": "2026-03-26",
    "c": "Consumer Affairs and Protection",
    "sp": "Rep. Phillip Steck (D) and 6 cosponsors",
@@ -1716,7 +1766,7 @@
    "lid": 2146084,
    "ls": "https://legiscan.com/NY/bill/S10092/2025",
    "u": "https://legiscan.com/NY/bill/S10092/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Senate version of the No Gambling Ads for Kids Act; it has moved slightly further than the Assembly bill.",
    "i": "2026-04-28",
    "c": "Consumer Affairs and Protection",
    "sp": "Sen. Samra Brouk (D) and 2 cosponsors",
@@ -1727,7 +1777,7 @@
    "j": "IN",
    "n": "SB 39",
    "t": "Prediction market wagers by judicial officers",
-   "s": "Prediction market wagers by judicial persons.",
+   "s": "Would bar judges and judicial officers from placing prediction market wagers.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -1742,7 +1792,7 @@
    "lid": 2169815,
    "ls": "https://legiscan.com/IN/bill/SB0039/2027",
    "u": "https://legiscan.com/IN/bill/SB0039/2027",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Prefiled for Indiana's 2027 session; one of the first state bills to single out judges.",
    "i": "2027-01-19",
    "c": "Judiciary",
    "sp": "Sen. Mike Bohacek (R)",
@@ -1768,7 +1818,7 @@
    "lid": 2145506,
    "ls": "https://legiscan.com/PA/bill/SR276/2025",
    "u": "https://legiscan.com/PA/bill/SR276/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Nonbinding resolution. It shows where Pennsylvania Senate Democrats stand but changes no law.",
    "i": "2026-04-23",
    "c": "Banking & Insurance",
    "sp": "Sen. Lindsey Williams (D) and 9 cosponsors",
@@ -1779,7 +1829,7 @@
    "j": "CA",
    "n": "AB 1840",
    "t": "Political Reform Act: prediction market contracts",
-   "s": "Political Reform Act of 1974: prediction market contracts.",
+   "s": "Would have added prediction market trading to California's conflict-of-interest rules for officials.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -1794,7 +1844,7 @@
    "lid": 2114708,
    "ls": "https://legiscan.com/CA/bill/AB1840/2025",
    "u": "https://legiscan.com/CA/bill/AB1840/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "California's attempt to fold prediction market trading into its conflict-of-interest law died; AB 80 picks up the idea for 2027.",
    "i": "2026-02-11",
    "c": "Elections",
    "sp": "Rep. Kate Sanchez (R)",
@@ -1805,7 +1855,7 @@
    "j": "CA",
    "n": "AB 2446",
    "t": "Attorney General investigations of prediction market wagering",
-   "s": "Attorney General: investigations: prediction market wagering.",
+   "s": "Would have directed the attorney general to investigate prediction market wagering.",
    "ty": [
     "Integrity and criminal"
    ],
@@ -1820,7 +1870,7 @@
    "lid": 2121523,
    "ls": "https://legiscan.com/CA/bill/AB2446/2025",
    "u": "https://legiscan.com/CA/bill/AB2446/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Mostly overtaken by events: Attorney General Bonta has since sued Kalshi without this bill.",
    "i": "2026-02-20",
    "c": "Governmental Organization",
    "sp": "Rep. LaShae Sharp-Collins (D)",
@@ -1831,7 +1881,7 @@
    "j": "CA",
    "n": "AB 80",
    "t": "Political Reform Act: conflicts of interest and prediction markets",
-   "s": "Political Reform Act of 1974: conflicts of interest.",
+   "s": "Would add prediction market trading to conflict-of-interest rules for California officials.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -1846,7 +1896,7 @@
    "lid": 2167590,
    "ls": "https://legiscan.com/CA/bill/AB80/2027",
    "u": "https://legiscan.com/CA/bill/AB80/2027",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "The first California prediction market bill of the 2027 session, from Carl DeMaio.",
    "i": "2026-12-11",
    "sp": "Rep. Carl DeMaio (R)",
    "sl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB80",
@@ -1856,7 +1906,7 @@
    "j": "VT",
    "n": "H 913",
    "t": "Prohibiting certain prediction market securities",
-   "s": "An act relating to prohibiting certain prediction markets securities.",
+   "s": "Would prohibit certain prediction market contracts in Vermont.",
    "ty": [
     "Ban"
    ],
@@ -1871,7 +1921,7 @@
    "lid": 2123292,
    "ls": "https://legiscan.com/VT/bill/H0913/2025",
    "u": "https://legiscan.com/VT/bill/H0913/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "An outright prohibition with 12 cosponsors. It is framed as a securities ban, so check whether it reaches CFTC-regulated exchanges or only unregistered offerings.",
    "i": "2026-02-25",
    "c": "Government Operations and Military Affairs",
    "sp": "Rep. Thomas Stevens (D) and 12 cosponsors",
@@ -1882,7 +1932,7 @@
    "j": "GA",
    "n": "SB 571",
    "t": "Online safety: age verification for gambling content",
-   "s": "Online Internet Safety; age verification to access gambling content on the internet; require.",
+   "s": "Would require age verification to access online gambling content.",
    "ty": [
     "Consumer protection"
    ],
@@ -1897,7 +1947,7 @@
    "lid": 2123520,
    "ls": "https://legiscan.com/GA/bill/SB571/2025",
    "u": "https://legiscan.com/GA/bill/SB571/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "General age-verification bill whose definition of gambling content could reach prediction markets.",
    "i": "2026-02-24",
    "c": "Children and Families",
    "sp": "Sen. Shawn Still (R), Sen. Jason Anavitarte (R), Sen. John Albers (R) and 2 cosponsors",
@@ -1908,7 +1958,7 @@
    "j": "IL",
    "n": "SB 4168",
    "t": "Prediction Markets Regulation and Taxation Act",
-   "s": "PREDICTION MARKETS REGULATION.",
+   "s": "Would license, regulate and tax prediction market operators in Illinois.",
    "ty": [
     "Licensing",
     "Tax"
@@ -1924,7 +1974,7 @@
    "lid": 2129911,
    "ls": "https://legiscan.com/IL/bill/SB4168/2025",
    "u": "https://legiscan.com/IL/bill/SB4168/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "The most developed state framework to regulate and tax prediction markets rather than ban them. Other states may copy it.",
    "i": "2026-03-05",
    "c": "Assignments",
    "sp": "Sen. Michael Hastings (D) and 1 cosponsor",
@@ -1935,7 +1985,7 @@
    "j": "IL",
    "n": "SB 4230",
    "t": "Repeal of the exchange wager tax (Senate)",
-   "s": "SPORTS WAGERING-EXCHANGE TAX.",
+   "s": "Would repeal Illinois's tax on sports wagering exchange bets.",
    "ty": [
     "Tax"
    ],
@@ -1950,7 +2000,7 @@
    "lid": 2163364,
    "ls": "https://legiscan.com/IL/bill/SB4230/2025",
    "u": "https://legiscan.com/IL/bill/SB4230/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Republican bill targeting Illinois's exchange wager tax, which matters for exchange-style products that look a lot like prediction markets.",
    "i": "2026-11-13",
    "c": "Assignments",
    "sp": "Sen. Neil Anderson (R)",
@@ -1961,7 +2011,7 @@
    "j": "IL",
    "n": "HB 5811",
    "t": "Sports wagering exchange tax (House)",
-   "s": "SPORTS WAGERING-EXCHANGE TAX.",
+   "s": "Would change Illinois's tax on sports wagering exchange bets.",
    "ty": [
     "Tax"
    ],
@@ -1976,7 +2026,7 @@
    "lid": 2157816,
    "ls": "https://legiscan.com/IL/bill/HB5811/2025",
    "u": "https://legiscan.com/IL/bill/HB5811/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "House version of the exchange tax bill, with 20 cosponsors.",
    "i": "2026-09-02",
    "c": "Rules",
    "sp": "Rep. Travis Weaver (R) and 20 cosponsors",
@@ -1987,7 +2037,7 @@
    "j": "NH",
    "n": "SB 18",
    "t": "Threats or bribes to coaches, officials and athletes, including event contracts",
-   "s": "Relative to threats or bribes to coaches, officials, and student-athletes related to the outcome of or performance in a sporting event.",
+   "s": "Would make it a crime to threaten or bribe coaches, officials and athletes over game outcomes, including outcomes tied to event contracts.",
    "ty": [
     "Integrity and criminal"
    ],
@@ -2002,7 +2052,7 @@
    "lid": 2169221,
    "ls": "https://legiscan.com/NH/bill/SB18/2027",
    "u": "https://legiscan.com/NH/bill/SB18/2027",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Shows states folding prediction markets into existing sports integrity law.",
    "i": "2026-12-09",
    "c": "Judiciary",
    "sp": "Sen. David Watters (D) and 5 cosponsors",
@@ -2028,7 +2078,7 @@
    "lid": 2128442,
    "ls": "https://legiscan.com/KY/bill/HB869/2026",
    "u": "https://legiscan.com/KY/bill/HB869/2026",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Quietly removed Kentucky's statement that it did not intend to legalize prediction markets, leaving the state's position open.",
    "i": "2026-03-03",
    "sp": "Rep. Adam Bowling (R) and 1 cosponsor",
    "sl": "https://apps.legislature.ky.gov/record/26RS/hb869.html",
@@ -2039,7 +2089,7 @@
    "j": "MN",
    "n": "SF 4223",
    "t": "Candidates betting on their own elections",
-   "s": "Omnibus Elections policy provisions.",
+   "s": "Elections omnibus that included a ban on candidates betting on their own races.",
    "ty": [
     "Insider trading and ethics"
    ],
@@ -2054,7 +2104,7 @@
    "lid": 2130570,
    "ls": "https://legiscan.com/MN/bill/SF4223/2025",
    "u": "https://legiscan.com/MN/bill/SF4223/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Passed the Minnesota Senate but died; the candidate-betting ban could return in 2027.",
    "i": "2026-03-09",
    "sp": "Sen. Bonnie Westlin (D) and 1 cosponsor",
    "sl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4223/",
@@ -2064,7 +2114,7 @@
    "j": "IL",
    "n": "HB 5814",
    "t": "Exchange wager tax repeal and fantasy contests (House)",
-   "s": "SPORTS WAGERING-FANTASY MKT.",
+   "s": "Would repeal Illinois's exchange wager tax and change fantasy contest rules.",
    "ty": [
     "Tax"
    ],
@@ -2080,7 +2130,7 @@
    "lid": 2158533,
    "ls": "https://legiscan.com/IL/bill/HB5814/2025",
    "u": "https://legiscan.com/IL/bill/HB5814/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Pairs the exchange tax repeal with fantasy contest changes, both relevant to products that compete with prediction markets.",
    "i": "2026-09-14",
    "c": "Rules",
    "sp": "Rep. Travis Weaver (R) and 20 cosponsors",
@@ -2091,7 +2141,7 @@
    "j": "IL",
    "n": "SB 4231",
    "t": "Exchange wager tax repeal and fantasy contests (Senate)",
-   "s": "SPORTS WAGERING-FANTASY MKT.",
+   "s": "Would repeal Illinois's exchange wager tax and change fantasy contest rules.",
    "ty": [
     "Tax"
    ],
@@ -2107,7 +2157,7 @@
    "lid": 2163488,
    "ls": "https://legiscan.com/IL/bill/SB4231/2025",
    "u": "https://legiscan.com/IL/bill/SB4231/2025",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Senate version of HB 5814.",
    "i": "2026-11-13",
    "c": "Assignments",
    "sp": "Sen. Neil Anderson (R)",
@@ -2118,7 +2168,7 @@
    "j": "VA",
    "n": "SB 195",
    "t": "State Gaming Commission with prediction market study (Senate)",
-   "s": "Gaming Commission; established, penalties, report.",
+   "s": "Would have created a state gaming commission, including a study of prediction markets.",
    "ty": [
     "Study or resolution"
    ],
@@ -2134,7 +2184,7 @@
    "lid": 2070217,
    "ls": "https://legiscan.com/VA/bill/SB195/2026",
    "u": "https://legiscan.com/VA/bill/SB195/2026",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Virginia's gaming regulator overhaul included a prediction market study. It died, but the study idea may return with any 2027 gaming commission bill.",
    "i": "2026-01-09",
    "sp": "Sen. Lashrecse Aird (D) and 1 cosponsor",
    "sl": "https://lis.virginia.gov/bill-details/20261/SB195",
@@ -2144,7 +2194,7 @@
    "j": "VA",
    "n": "SB 609",
    "t": "Lottery and Gaming Authority with prediction market study",
-   "s": "Virginia Lottery and Gaming Authority; established, definitions, prohibited acts, etc.",
+   "s": "Would have created a combined lottery and gaming authority, including a study of prediction markets.",
    "ty": [
     "Study or resolution"
    ],
@@ -2160,7 +2210,7 @@
    "lid": 2085762,
    "ls": "https://legiscan.com/VA/bill/SB609/2026",
    "u": "https://legiscan.com/VA/bill/SB609/2026",
-   "nt": "Found by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "The rival Virginia overhaul. It got to conference before failing.",
    "i": "2026-01-14",
    "sp": "Sen. Louise Lucas (D) and 1 cosponsor",
    "sl": "https://lis.virginia.gov/bill-details/20261/SB609",
@@ -2177,8 +2227,8 @@
    "st": 3,
    "o": "active",
    "y": "2025–26",
-   "la": "Thune moved to send the House-amended version back through Senate Commerce with an amendment",
-   "ld": "2026-12-17",
+   "la": "Message on Senate action sent to the House.",
+   "ld": "2026-12-21",
    "tp": [
     "pm",
     "sb"
@@ -2223,7 +2273,7 @@
    "j": "US",
    "n": "SB 4555",
    "t": "GAME Act (Gaming Advertisement to Minors Enforcement)",
-   "s": "GAME Act of 2026 Gaming Advertisement to Minors Enforcement Act of 2026.",
+   "s": "Would restrict gambling advertising aimed at minors.",
    "ty": [
     "Consumer protection"
    ],
@@ -2239,7 +2289,7 @@
    "lid": 2150635,
    "ls": "https://legiscan.com/US/bill/SB4555/2025",
    "u": "https://legiscan.com/US/bill/SB4555/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Republican-led ad bill with nine cosponsors; prediction markets fall under its definitions.",
    "i": "2026-05-18",
    "c": "Commerce, Science, And Transportation",
    "sp": "Sen. Katie Boyd Britt (R-US) and 9 cosponsors",
@@ -2250,7 +2300,7 @@
    "j": "US",
    "n": "HB 8970",
    "t": "Gambling Disorder Health Study Act",
-   "s": "Gambling Disorder Health Study Act.",
+   "s": "Would fund a federal study of gambling disorder.",
    "ty": [
     "Study or resolution"
    ],
@@ -2266,7 +2316,7 @@
    "lid": 2151420,
    "ls": "https://legiscan.com/US/bill/HB8970/2025",
    "u": "https://legiscan.com/US/bill/HB8970/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Study bill; it would add data on gambling harm, including from prediction markets, to the debate.",
    "i": "2026-05-21",
    "c": "Energy And Commerce",
    "sp": "Rep. Daniel Goldman (D-US) and 1 cosponsor",
@@ -2284,8 +2334,8 @@
    "st": 2,
    "o": "active",
    "y": "2025–26",
-   "la": "Motion to proceed to consideration of measure made in Senate. (CR S4276)",
-   "ld": "2026-07-27",
+   "la": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+   "ld": "2026-12-20",
    "tp": [
     "pm",
     "sb"
@@ -2318,7 +2368,7 @@
    "lid": 2141726,
    "ls": "https://legiscan.com/MN/bill/SF5052/2025",
    "u": "https://legiscan.com/MN/bill/SF5052/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Omnibus tax bill with a prediction market provision; check the specific section.",
    "i": "2026-04-09",
    "sp": "Sen. Ann Rest (D)",
    "sl": "https://www.revisor.mn.gov/bills/94/2026/0/SF/5052/",
@@ -2332,11 +2382,11 @@
    "ty": [
     "Tax"
    ],
-   "st": 4,
-   "o": "active",
+   "st": 5,
+   "o": "enacted",
    "y": "2025–26",
-   "la": "Passed Senate (Passed Both Houses) (37-1)",
-   "ld": "2026-12-17",
+   "la": "Approved P.L.2026, c.121.",
+   "ld": "2026-12-22",
    "tp": [
     "pm",
     "sb"
@@ -2344,11 +2394,12 @@
    "lid": 2166630,
    "ls": "https://legiscan.com/NJ/bill/A5916/2026",
    "u": "https://legiscan.com/NJ/bill/A5916/2026",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Atlantic City casino tax bill. Prediction markets come up only in passing; flagged in case amendments add more.",
    "i": "2026-12-07",
    "sp": "Rep. Maureen Rowan (D), Rep. Louis Greenwald (D), Rep. William Moen (D)",
    "sl": "https://www.njleg.state.nj.us/bill-search/2026/A5916",
-   "im": "incidental"
+   "im": "incidental",
+   "es": "in_effect"
   },
   {
    "j": "NJ",
@@ -2370,7 +2421,7 @@
    "lid": 2167100,
    "ls": "https://legiscan.com/NJ/bill/S5081/2026",
    "u": "https://legiscan.com/NJ/bill/S5081/2026",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Senate version of A 5916.",
    "i": "2026-12-10",
    "sp": "Rep. John Burzichelli (D), Sen. Michael Testa (R)",
    "sl": "https://www.njleg.state.nj.us/bill-search/2026/S5081",
@@ -2380,7 +2431,7 @@
    "j": "US",
    "n": "HB 9706",
    "t": "Facial Recognition to Protect Children Act",
-   "s": "Facial Recognition to Protect Children Act.",
+   "s": "Would require facial age verification for certain online platforms.",
    "ty": [
     "Consumer protection"
    ],
@@ -2395,7 +2446,7 @@
    "lid": 2155937,
    "ls": "https://legiscan.com/US/bill/HB9706/2025",
    "u": "https://legiscan.com/US/bill/HB9706/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "The House Agriculture referral suggests it reaches CFTC-regulated platforms, which includes prediction markets.",
    "i": "2026-07-15",
    "c": "Agriculture",
    "sp": "Rep. Josh Gottheimer (D-US) and 9 cosponsors",
@@ -2447,7 +2498,7 @@
    "lid": 2155314,
    "ls": "https://legiscan.com/US/bill/HB9560/2025",
    "u": "https://legiscan.com/US/bill/HB9560/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Broad congressional ethics bill that mentions prediction markets alongside stock trading. Best tracked as part of the stock-trading fight.",
    "i": "2026-06-30",
    "c": "Oversight And Government Reform",
    "sp": "Rep. Kristen McDonald Rivet (D-US) and 3 cosponsors",
@@ -2473,7 +2524,7 @@
    "lid": 2158306,
    "ls": "https://legiscan.com/US/bill/HB10450/2025",
    "u": "https://legiscan.com/US/bill/HB10450/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Broad ethics bill that mentions prediction markets alongside stock trading.",
    "i": "2026-09-16",
    "c": "Oversight And Government Reform",
    "sp": "Rep. Mariannette Miller-Meeks (R-US)",
@@ -2499,7 +2550,7 @@
    "lid": 2152349,
    "ls": "https://legiscan.com/US/bill/HB9082/2025",
    "u": "https://legiscan.com/US/bill/HB9082/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Ethics bill aimed at the military that mentions prediction markets.",
    "i": "2026-05-29",
    "c": "Armed Services",
    "sp": "Rep. Eugene Vindman (D-US)",
@@ -2525,7 +2576,7 @@
    "lid": 2150750,
    "ls": "https://legiscan.com/US/bill/HB8912/2025",
    "u": "https://legiscan.com/US/bill/HB8912/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Campaign finance bill that touches prediction markets in passing.",
    "i": "2026-05-19",
    "c": "Administration",
    "sp": "Rep. Ritchie Torres (D-US)",
@@ -2551,7 +2602,7 @@
    "lid": 2157728,
    "ls": "https://legiscan.com/US/bill/HB10199/2025",
    "u": "https://legiscan.com/US/bill/HB10199/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Stock-trading ban bill that also covers prediction markets.",
    "i": "2026-08-31",
    "c": "Oversight And Government Reform",
    "sp": "Rep. Eugene Vindman (D-US)",
@@ -2577,7 +2628,7 @@
    "lid": 2153473,
    "ls": "https://legiscan.com/US/bill/HB9222/2025",
    "u": "https://legiscan.com/US/bill/HB9222/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Broad ethics package; prediction markets are a small piece.",
    "i": "2026-06-09",
    "c": "Judiciary",
    "sp": "Rep. Greg Landsman (D-US) and 2 cosponsors",
@@ -2603,7 +2654,7 @@
    "lid": 2156842,
    "ls": "https://legiscan.com/US/bill/SB5238/2025",
    "u": "https://legiscan.com/US/bill/SB5238/2025",
-   "nt": "Found by the daily LegiScan search: mentions prediction markets or event contracts. Summary is the official description until we write our own.",
+   "nt": "Grab-bag Merkley bill; prediction market language is a small piece.",
    "i": "2026-08-04",
    "c": "Judiciary",
    "sp": "Sen. Jeff Merkley (D-US) and 2 cosponsors",
@@ -2648,8 +2699,8 @@
    "o": "active",
    "y": "2025–26",
    "sp": "Sen. Adam Schiff (D-CA)",
-   "la": "Held at the desk.",
-   "ld": "2026-11-20",
+   "la": "Motion to reconsider laid on the table Agreed to without objection.",
+   "ld": "2026-12-21",
    "tp": [
     "pm"
    ],
@@ -2683,7 +2734,8 @@
    "i": "2026-03-16",
    "c": "Subcommittee on Commodity Markets, Digital Assets, and Rural Development",
    "ls": "https://legiscan.com/US/bill/HB7942/2025",
-   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/7942/all-info"
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/7942/all-info",
+   "nt": "House version of the only prediction market bill to pass a chamber so far (S. 4035, passed the Senate Nov. 19)."
   },
   {
    "j": "US",
@@ -2709,7 +2761,8 @@
    "i": "2026-03-17",
    "c": "Judiciary",
    "ls": "https://legiscan.com/US/bill/SB4115/2025",
-   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4115/all-info"
+   "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4115/all-info",
+   "nt": "Goes beyond contract types to the insider problem: no contracts on events officials can control or know about in advance, which would cover many political markets."
   },
   {
    "j": "US",
@@ -2730,7 +2783,8 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
+   "nt": "House companion of Murphy's BETS OFF Act."
   },
   {
    "j": "US",
@@ -2756,7 +2810,8 @@
    "i": "2026-02-10",
    "c": "Subcommittee on General Farm Commodities, Risk Management, and Credit",
    "ls": "https://legiscan.com/US/bill/HB7477/2025",
-   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/7477/all-info"
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/7477/all-info",
+   "nt": "The bill the casino industry wants: it would end sports contracts on CFTC exchanges nationwide. Titus represents Las Vegas."
   },
   {
    "j": "US",
@@ -2797,7 +2852,8 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
+   "nt": "A narrow bill prompted by trading around military and national security events."
   },
   {
    "j": "US",
@@ -2817,7 +2873,8 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
+   "nt": "Includes families and all three branches, and makes violators give up their profits."
   },
   {
    "j": "US",
@@ -2837,13 +2894,14 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/"
+   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
+   "nt": "Got a floor vote, which most of these bills never do, and lost. That vote shows how far Congress is from passing an officials' trading ban."
   },
   {
    "j": "MO",
    "n": "HB 590",
    "t": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity",
-   "s": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity.",
+   "s": "Changes how Missouri enforces its public integrity laws; the search flagged it for a prediction market provision.",
    "ty": [],
    "st": 1,
    "o": "pre",
@@ -2854,7 +2912,7 @@
    "lid": 2168644,
    "u": "https://legiscan.com/MO/bill/HB590/2027",
    "im": "unrated",
-   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Likely a ban on officials trading prediction markets folded into a broader ethics bill, but I couldn't read the text.",
    "la": "Prefiled (H)",
    "ld": "2026-12-15",
    "i": "2026-12-15",
@@ -2866,7 +2924,7 @@
    "j": "MO",
    "n": "SB 496",
    "t": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity",
-   "s": "Modifies enforcement of provisions involving actions and criminal offenses relating to public integrity.",
+   "s": "Senate version of HB 590: changes how Missouri enforces its public integrity laws, with a prediction market provision.",
    "ty": [],
    "st": 1,
    "o": "pre",
@@ -2877,13 +2935,37 @@
    "lid": 2165225,
    "u": "https://legiscan.com/MO/bill/SB496/2027",
    "im": "unrated",
-   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "nt": "Senate twin of HB 590. Having both chambers' versions prefiled improves its odds.",
    "la": "Prefiled",
    "ld": "2026-12-01",
    "i": "2026-12-01",
    "sp": "Sen. David Gregory (R)",
    "ls": "https://legiscan.com/MO/bill/SB496/2027",
    "sl": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=550"
+  },
+  {
+   "j": "NH",
+   "n": "SB 63",
+   "t": "Relative to commodity-based event contract markets.",
+   "s": "Deals with markets for commodity-based event contracts in New Hampshire.",
+   "ty": [],
+   "st": 1,
+   "o": "pre",
+   "y": "2027 Regular Session",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2170767,
+   "u": "https://legiscan.com/NH/bill/SB63/2027",
+   "im": "unrated",
+   "nt": "A 2027 prefile in a state that already has a prediction market bill (SB 18). The title suggests it may treat event contracts as commodities rather than gambling, which would be friendlier to platforms.",
+   "la": "To Be Introduced 01/06/2027 and Referred to Commerce; Senate Journal 2",
+   "ld": "2026-12-21",
+   "i": "2026-12-21",
+   "c": "Commerce",
+   "sp": "Sen. David Watters (D) and 5 cosponsors",
+   "ls": "https://legiscan.com/NH/bill/SB63/2027",
+   "sl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=265&sy=2027&sortoption=&txtsessionyear=2027&txtbillnumber=SB63"
   }
  ],
  "watch": [
