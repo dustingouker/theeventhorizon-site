@@ -31,30 +31,47 @@ STATE = ROOT / "scripts" / "dockets_state.json"
 CL = "https://www.courtlistener.com"
 UA = "EventHorizonLitigationTracker/1.0 (+https://data.theeventhorizon.news/litigation/)"
 TOKEN = os.environ.get("COURTLISTENER_TOKEN", "").strip()
+BUDGET = int(os.environ.get("CL_BUDGET", "90"))  # CourtListener requests per run; the rest wait for tomorrow
+TODAY = time.strftime("%Y-%m-%d")
+used = 0
+
+
+class RateLimited(Exception):
+    pass
 KEY = re.compile(r"\b(order|opinion|judgment|injunction|restraining|mandate|ruling|memorandum|"
                  r"granted|granting|denied|denying|dismiss|remand|stay|vacat|affirm|revers|"
                  r"report and recommendation|distributed for conference|certiorari)", re.I)
 
 
 def get(url, auth=False, tries=3):
+    global used
     h = {"User-Agent": UA, "Accept": "application/json"}
     if auth:
+        if used >= BUDGET:
+            raise RateLimited(f"used this run's budget of {BUDGET} CourtListener requests")
+        used += 1
         h["Authorization"] = f"Token {TOKEN}"
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code in (401, 403):
                 body = e.read().decode("utf-8", "replace")[:300]
                 sys.exit(f"{url.split('?')[0]} refused the request (HTTP {e.code}): {body}")
-            if e.code == 429 or e.code >= 500:
+            if e.code == 429:
+                wait = int(e.headers.get("Retry-After") or 0)
+                if not auth or wait > 60 or i:  # don't sit out a long throttle; resume next run
+                    raise RateLimited(f"CourtListener rate limit (Retry-After {wait or '?'}s)")
+                time.sleep(max(wait, 15))
+                continue
+            if e.code >= 500:
                 time.sleep(10 * (i + 1))
                 continue
             if e.code in (400, 404):
                 return None
             raise
-        except urllib.error.URLError:
+        except (urllib.error.URLError, TimeoutError):
             time.sleep(5 * (i + 1))
     return None
 
@@ -144,15 +161,30 @@ def main():
     data = json.loads(DATA.read_text())
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     report, problems, changed = [], [], 0
-    for c in data["cases"]:
-        for dk in c.get("dk", []):
+    stopped, skipped = "", 0
+    todo = [(c, dk) for c in data["cases"] for dk in c.get("dk", [])]
+    # Supreme Court first, then the CourtListener dockets checked longest ago
+    todo.sort(key=lambda x: (x[1]["ct"] != "scotus", state.get(f"{x[1]['ct']}|{x[1]['no']}", {}).get("checked", "")))
+    for c, dk in todo:
             k = f"{dk['ct']}|{dk['no']}"
             st = state.setdefault(k, {})
             if dk["ct"] == "scotus":
                 info, new = scotus(dk["no"], st)
-            elif TOKEN:
-                info, new = courtlistener(dk["ct"], dk["no"], st)
+            elif TOKEN and not stopped:
+                # a docket we couldn't find is retried weekly, not daily
+                if st.get("errseen") and st.get("errtry", "") > time.strftime("%Y-%m-%d", time.gmtime(time.time() - 6 * 86400)):
+                    continue
+                try:
+                    info, new = courtlistener(dk["ct"], dk["no"], st)
+                except RateLimited as e:
+                    stopped = str(e)
+                    skipped += 1
+                    continue
+                st["checked"] = TODAY
+                if info.get("err"):
+                    st["errtry"] = TODAY
             else:
+                skipped += 1 if (TOKEN and stopped) else 0
                 continue
             if info.get("err"):
                 if not st.get("errseen"):  # report each broken docket once, not every day
@@ -175,6 +207,8 @@ def main():
         DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     STATE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
 
+    if stopped:
+        print(f"::warning::Stopped CourtListener checks early: {stopped}. {skipped} dockets wait for the next run.")
     md = ["New docket activity on cases in the litigation tracker. Entries that look like orders or opinions are "
           "marked **★**. Read them, then update the case's status line in `litigation/data.json` (and the state's "
           "legal status in `legality/data.json` if it changes).", ""]
@@ -187,6 +221,8 @@ def main():
             link = f" ([doc]({e['link']}))" if e.get("link") else ""
             md.append(f"- {star}{e['date']} {num}{txt or '(no description)'}{link}")
         md.append("")
+    if stopped:
+        md += [f"_CourtListener checks stopped early ({stopped}); {skipped} dockets will be checked on the next run._", ""]
     if problems:
         md += ["### Dockets that need a fix", "Check the court id or docket number in `litigation/data.json`.", *problems, ""]
     out = os.environ.get("REVIEW_MD")
