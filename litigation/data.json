@@ -135,9 +135,11 @@
    "dk": [
     {
      "ct": "scotus",
-     "no": "26-299"
+     "no": "26-299",
+     "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-299.html"
     }
-   ]
+   ],
+   "da": "2026-12-22"
   },
   {
    "st": "NV",
@@ -153,9 +155,11 @@
    "dk": [
     {
      "ct": "scotus",
-     "no": "26-338"
+     "no": "26-338",
+     "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-338.html"
     }
-   ]
+   ],
+   "da": "2026-12-22"
   },
   {
    "st": "NV",
@@ -171,9 +175,11 @@
    "dk": [
     {
      "ct": "scotus",
-     "no": "26-344"
+     "no": "26-344",
+     "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-344.html"
     }
-   ]
+   ],
+   "da": "2026-12-22"
   },
   {
    "st": "NV",
@@ -1223,5 +1229,6 @@
   "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
   "https://predictionscout.com/research/prediction-market-lawsuit-tracker/",
   "https://www.covers.com/industry/kalshi-files-supreme-court-petitions-december-16-2026"
- ]
+ ],
+ "checked": "2026-12-24"
 }
