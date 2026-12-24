@@ -1,0 +1,1059 @@
+{
+ "updated": "2026-12-24",
+ "cats": {
+  "pm": {
+   "name": "Prediction markets",
+   "h": "Prediction markets",
+   "lede": "Kalshi, Polymarket and other CFTC-regulated platforms say federal law lets them offer sports contracts everywhere. This map shows where states are fighting back, where courts have shut sports contracts off, and where courts have stopped the state.",
+   "st": {
+    "blocked": "Sports contracts blocked by court",
+    "fight": "State enforcement or lawsuit underway",
+    "shield": "Court has stopped state enforcement",
+    "none": "No state action"
+   }
+  },
+  "sb": {
+   "name": "Sports betting",
+   "h": "Sports betting",
+   "lede": "Where state-licensed sportsbooks can take bets, online and at retail locations.",
+   "st": {
+    "online": "Online and retail (or online only)",
+    "retail": "Retail or tribal casinos only",
+    "pending": "Legal, not yet launched statewide",
+    "no": "Not legal"
+   }
+  },
+  "ig": {
+   "name": "Online casinos",
+   "h": "Online casinos",
+   "lede": "Where real-money online casino games (iGaming) are legal.",
+   "st": {
+    "live": "Online casinos live",
+    "pending": "Legal, launch pending",
+    "poker": "Online poker only",
+    "no": "Not legal"
+   }
+  },
+  "sw": {
+   "name": "Sweepstakes casinos",
+   "h": "Sweepstakes casinos",
+   "lede": "Where states have banned online sweepstakes casinos, are moving against them with bills or enforcement, or have no ban. Statuses follow Sweepsy’s bill and law tracker.",
+   "st": {
+    "banned": "Ban in place",
+    "enforce": "Bill or enforcement underway",
+    "none": "No ban"
+   }
+  }
+ },
+ "sources": {
+  "pm": [
+   "https://www.covers.com/industry/kalshi-files-supreme-court-petitions-december-16-2026",
+   "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts",
+   "https://predictionscout.com/research/prediction-market-lawsuit-tracker/"
+  ],
+  "sb": [
+   "https://www.gamingtoday.com/states/"
+  ],
+  "ig": [
+   "https://www.legalsportsreport.com/online-casinos/states/"
+  ],
+  "sw": [
+   "https://www.sweepsy.com/us/"
+  ]
+ },
+ "states": {
+  "AK": {
+   "sb": {
+    "s": "no",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "AL": {
+   "sb": {
+    "s": "no",
+    "n": "Not legal. SB 257 stalled in 2026.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "AR": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The attorney general sued Kalshi in state court in November 2026. The U.S. and CFTC sued Arkansas, arguing federal law preempts state enforcement.",
+    "u": "https://theblock.co/news/regulation/2026-11-05-arkansas-sues-kalshi-434407"
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "The attorney general sued VGW on Nov. 4, 2026 (allegations, not a ruling).",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "AZ": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "shield",
+    "n": "A federal injunction blocked the state’s criminal case against a CFTC-registered platform. Kalshi’s suit against the Department of Gaming is on appeal at the Ninth Circuit."
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "Cease-and-desist to Club WPT on July 8, 2026, under existing law.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "CA": {
+   "sb": {
+    "s": "no",
+    "n": "Not legal.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "Attorney General Bonta sued Kalshi on Dec. 2, 2026, the 14th state to sue, and the U.S. sued California on Dec. 21. A federal injunction bars Kalshi’s sports contracts on the lands of the tribes suing it, but not statewide.",
+    "u": "https://oag.ca.gov/node/633691"
+   },
+   "sw": {
+    "s": "banned",
+    "n": "AB 831 bans operating in the state as of Jan. 1, 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "CO": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "CT": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "live",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Online casinos through DraftKings (Mashantucket Pequot) and FanDuel (Mohegan)."
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The state sued Kalshi in August 2026; Kalshi’s Second Circuit appeal is pending. A 2026 law (HB 5229) also addresses prediction markets."
+   },
+   "sw": {
+    "s": "banned",
+    "n": "SB 1235 bans simulated casino games by sweepstakes operators as of Oct. 1, 2025.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "DC": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Not legal. The council pulled its bill on Dec. 1, 2026."
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban. B26-0656 was postponed indefinitely on Dec. 1, 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "DE": {
+   "sb": {
+    "s": "online",
+    "n": "Online betting runs through the state lottery.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "live",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "Cease-and-desist to VGW’s LuckyLand, with an April 2, 2025 cutoff.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "FL": {
+   "sb": {
+    "s": "online",
+    "n": "Online betting runs through the Seminole Tribe (Hard Rock Bet) under its gaming compact.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The Seminole Tribe sued DraftKings over DraftKings Predictions and other products, and Florida’s attorney general has asked to join on the tribe’s side.",
+    "u": "https://rg.org/news/gambling-industry/florida-attorney-general-intervene-seminole-tribe-draftkings-predictions-lawsuit"
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "The attorney general filed suits on Aug. 19, 2026; a ban bill (SB 1580) died.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "GA": {
+   "sb": {
+    "s": "no",
+    "n": "Not legal. HB 910 failed on March 6, 2026.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "HI": {
+   "sb": {
+    "s": "no",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban. SB 3281 was deferred in March 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "IA": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "Kalshi sued to stop Iowa from enforcing and lost; its Eighth Circuit appeal is pending."
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "SF 2289, signed May 15, 2026, gives regulators enforcement powers from July 1, 2026; not a blanket ban.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "ID": {
+   "sb": {
+    "s": "no",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "banned",
+    "n": "Banned under the state constitution (Art. III, § 20).",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "IL": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Not legal. HB 4797 and SB 3723 were filed in February 2026 but never got a vote."
+   },
+   "pm": {
+    "s": "shield",
+    "n": "A federal judge partly blocked the state’s new rules in October 2026, and its prediction market tax (SB 3019) was blocked on Oct. 30. Illinois has appealed."
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "Cease-and-desist letters on Feb. 5, 2026; ban bills stalled.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "IN": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Not legal. A Senate bill stalled after committee in 2026."
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "banned",
+    "n": "HB 1052, signed March 2026; in force July 1, 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "KS": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "KY": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The state sued Kalshi and Polymarket in June 2026. The U.S. suit over Kentucky’s laws and its HB 757 tax was argued Dec. 18 and is under advisement; the tax is due to start Jan. 1, 2027."
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "The state sued VGW on June 17, 2026 (allegations, not a ruling).",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "LA": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "A state judge restrained Kalshi, Polymarket and eight other platforms on Nov. 12, 2026. After the cases moved to federal court, Judge Africk denied all pending restraining orders on Nov. 21 and ordered new briefing; a hearing is expected in January or February 2027.",
+    "u": "https://rg.org/news/prediction-markets/africk-order-louisiana-prediction-market-cases-tro-denied-new-briefing"
+   },
+   "sw": {
+    "s": "banned",
+    "n": "HB 883 and HB 53 ban dual-currency games as of Aug. 1, 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "MA": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Not legal. A 2026 bill was sent to a study order."
+   },
+   "pm": {
+    "s": "blocked",
+    "n": "Sports contracts are blocked. On Dec. 14, 2026, the Supreme Judicial Court unanimously upheld the order barring Kalshi’s sports contracts without a state license and lifted the stay.",
+    "u": "https://www.covers.com/industry/massachusetts-top-court-blocks-kalshi-sports-contracts-december-14-2026"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban. H 4431 stalled.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "MD": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Not legal. SB 885 had a hearing in March 2026 but no vote."
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The Fourth Circuit upheld the denial of Kalshi’s injunction on Nov. 17, 2026, so the state can enforce. Baltimore has sued Kalshi and Polymarket."
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "Regulator notices on Nov. 2, 2026; ban bills did not become law.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "ME": {
+   "sb": {
+    "s": "online",
+    "n": "Online betting runs through the Wabanaki Nations; retail is limited.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "pending",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "LD 1164 became law in January 2026 without the governor’s signature, giving four Wabanaki Nations exclusive online casino rights. Rules went to the attorney general after a Nov. 30 hearing; launch is targeted for early 2027. Oxford Casino and Churchill Downs are challenging the law in federal court."
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "banned",
+    "n": "LD 2007 bans online dual-currency games; signed April 6, in force July 29, 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "MI": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "live",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "blocked",
+    "n": "Sports contracts are blocked. Attorney General Nessel won restraining orders against Kalshi on June 29 and Sept. 2, 2026, and on Dec. 5 the Sixth Circuit upheld the denial of Robinhood’s and Polymarket’s requests to block the state.",
+    "u": "https://www.michigan.gov/ag/news/press-releases/2026/09/02/ag-nessel-secures-second-order-halting-unlawful-kalshi-sports-wagers-in-michigan"
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "The Gaming Control Board sent cease-and-desist letters (announced Oct. 8, 2026) under existing law.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "MN": {
+   "sb": {
+    "s": "no",
+    "n": "Not legal. A 2026 bill stalled; another is expected in 2027.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "shield",
+    "n": "A 2026 law bans prediction markets, but a federal court has barred enforcement against Kalshi while the case proceeds."
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "Attorney general letters in November 2025; ban bills failed May 18, 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "MO": {
+   "sb": {
+    "s": "online",
+    "n": "Online and retail betting launched Dec. 1, 2025.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The attorney general sent a cease-and-desist on Sept. 16, 2026. Officials agreed not to enforce while Kalshi’s federal suit is pending."
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban. HB 1251 failed in 2025.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "MS": {
+   "sb": {
+    "s": "retail",
+    "n": "Retail casinos only; mobile betting works only on casino property.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "Regulator letters on June 17, 2025; a ban bill (SB 2104) failed.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "MT": {
+   "sb": {
+    "s": "retail",
+    "n": "Retail only, at licensed venues through the state lottery.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "Kalshi sued the attorney general; enforcement is paused by agreement."
+   },
+   "sw": {
+    "s": "banned",
+    "n": "SB 555 added felony penalties; in force Oct. 1, 2025.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "NC": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none",
+    "n": "No enforcement action. A 2026 law (SB 257) taxes prediction market sports revenue starting in 2027."
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "ND": {
+   "sb": {
+    "s": "retail",
+    "n": "Retail only, at tribal casinos.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "NE": {
+   "sb": {
+    "s": "retail",
+    "n": "Retail only, at racetrack casinos. Online betting ballot initiatives lost on Nov. 3, 2026.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "Attorney General Hilgers sued Kalshi on Dec. 11, 2026, and Crypto.com and Underdog on Dec. 16. Crypto.com and Underdog have sued in federal court to block him.",
+    "u": "https://ticker-tracker.com/legal/litigation-tracker"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban. The attorney general filed a lawsuit on Dec. 15, 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "NH": {
+   "sb": {
+    "s": "online",
+    "n": "State-run market with DraftKings as the sole online operator.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "NJ": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "live",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "shield",
+    "n": "The Third Circuit ruled for Kalshi on April 6, 2026, so the state cannot enforce its sports betting law against Kalshi. New Jersey has asked the Supreme Court to take the case.",
+    "u": "https://www.covers.com/industry/kalshi-files-supreme-court-petitions-december-16-2026"
+   },
+   "sw": {
+    "s": "banned",
+    "n": "A 5447, in force Aug. 15, 2025. A licensing bill (S 1500) has not passed.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "NM": {
+   "sb": {
+    "s": "retail",
+    "n": "Retail only, at tribal casinos.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The state sued Kalshi in June 2026. A federal injunction from Nov. 23 bars Kalshi’s sports contracts on four tribes’ lands, but not statewide. The U.S. suit against New Mexico has a hearing Jan. 28, 2027.",
+    "u": "https://sourcenm.com/2026/11/24/federal-judge-orders-kalshi-to-stop-allowing-sports-gambling-on-some-new-mexico-tribal-lands/"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "NV": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "poker",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Online poker has been legal since 2013; online casino games are not."
+   },
+   "pm": {
+    "s": "blocked",
+    "n": "Sports contracts are blocked. The Ninth Circuit ruled against Kalshi on Aug. 28, 2026, and the state has suits against Kalshi and Polymarket. Kalshi has asked the Supreme Court to send the case back.",
+    "u": "https://www.theblock.co/news/regulation/2026-08-28-ninth-circuit-deals-blow-to-kalshi-in-nevada-sports-betting-fight-challenging-cftcs-exclusive-jurisdiction-claim-413046"
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "SB 256 raised penalties for unlicensed gambling as of Oct. 1, 2025.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "NY": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Not legal. S 2614 sat in committee all of 2026."
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The attorney general sued Kalshi (July 2026) and Polymarket (September 2026). A partial restraining order bars sports contracts for New York users under 21; the injunction hearing is Jan. 8, 2027."
+   },
+   "sw": {
+    "s": "banned",
+    "n": "S 5935A, in force Dec. 5, 2025.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "OH": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Not legal. Online casino bills expired when the session ended in December 2026."
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The Sixth Circuit ruled against Kalshi on Sept. 25, 2026, and denied rehearing on Dec. 1. The Casino Control Commission sent cease-and-desist letters to 10 platforms on Oct. 2."
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "HB 298 has been pending since May 2025.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "OK": {
+   "sb": {
+    "s": "no",
+    "n": "Not legal. HB 1047 failed in the Senate in April 2026.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "banned",
+    "n": "SB 1589 became law over the governor’s veto on May 14, 2026; in force Nov. 1, 2026, with charity and Indian-lands exceptions.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "OR": {
+   "sb": {
+    "s": "online",
+    "n": "Online betting through the state lottery’s partner, DraftKings.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "PA": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "live",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban. HB 2801 died when the term ended Nov. 30, 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "RI": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "live",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Online casinos through Bally’s, the state’s sole operator, since March 2024."
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The state sued Kalshi in May 2026."
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "SC": {
+   "sb": {
+    "s": "no",
+    "n": "Not legal. A 2026 proposal stalled in February.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "SD": {
+   "sb": {
+    "s": "retail",
+    "n": "Retail only, at Deadwood and tribal casinos.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "TN": {
+   "sb": {
+    "s": "online",
+    "n": "Online only; no retail sportsbooks.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The Sixth Circuit vacated Kalshi’s injunction on Sept. 25, 2026, so the state can enforce. A 2026 law bars influencing an event you hold a contract on."
+   },
+   "sw": {
+    "s": "banned",
+    "n": "SB 2136, in force on signing May 22, 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "TX": {
+   "sb": {
+    "s": "no",
+    "n": "Not legal.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none",
+    "n": "No enforcement action. Lawmakers are studying prediction markets."
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban. SB 517 passed the Senate only.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "UT": {
+   "sb": {
+    "s": "no",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "A federal court ruled for Utah, and Kalshi’s Tenth Circuit appeal is fully briefed. The court refused the U.S. a restraining order against Utah on Dec. 5. Criminal charges against Kalshi were dismissed without prejudice on Nov. 24."
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "The attorney general sued Stake.us on Nov. 17, 2026 (allegations, not a ruling).",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "VA": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/",
+    "n": "Not legal. Both chambers passed bills in 2026 but never agreed on a final version; SB 880 is prefiled for 2027."
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban. SB 579 was left in committee on Nov. 17, 2026.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "VT": {
+   "sb": {
+    "s": "online",
+    "n": "Online only; no retail sportsbooks.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "WA": {
+   "sb": {
+    "s": "retail",
+    "n": "Retail only, at tribal casinos.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "blocked",
+    "n": "Sports and election contracts are blocked. A King County judge granted the state a preliminary injunction against Kalshi on July 21, 2026.",
+    "u": "https://opb.org/article/2026/08/14/kalshi-ordered-sharply-curtail-operations-washington-state"
+   },
+   "sw": {
+    "s": "banned",
+    "n": "Banned under existing gambling law (RCW 9.46.240).",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "WI": {
+   "sb": {
+    "s": "pending",
+    "n": "Gov. Evers signed AB 601 on April 9, 2026, allowing statewide mobile betting through tribes. A lawsuit has frozen the launch; a ruling is expected by May 2027. Retail betting is already live at tribal casinos.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "fight",
+    "n": "The state sued Kalshi, Polymarket and Crypto.com in April 2026. The Seventh Circuit hears the U.S. appeal on Feb. 16, 2027. The Ho-Chunk Nation’s suit against Kalshi is also on appeal."
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "WV": {
+   "sb": {
+    "s": "online",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "live",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "none",
+    "n": "No ban or enforcement action.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  },
+  "WY": {
+   "sb": {
+    "s": "online",
+    "n": "Online only; no retail sportsbooks.",
+    "u": "https://www.gamingtoday.com/states/"
+   },
+   "ig": {
+    "s": "no",
+    "u": "https://www.legalsportsreport.com/online-casinos/states/"
+   },
+   "pm": {
+    "s": "none"
+   },
+   "sw": {
+    "s": "enforce",
+    "n": "A draft ban (27LSO-0098) is proposed for July 1, 2027.",
+    "u": "https://www.sweepsy.com/us/"
+   }
+  }
+ }
+}

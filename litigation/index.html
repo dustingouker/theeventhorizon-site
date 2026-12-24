@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WF7BWG3P34"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WF7BWG3P34',{content_group:'litigation-tracker'});</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prediction markets litigation tracker: Kalshi and Polymarket lawsuits by state, circuit and tribe | The Event Horizon</title>
+<meta name="description" content="Map of every major prediction market lawsuit: federal appeals court rulings, state court orders, tribal suits and Supreme Court petitions, with each state's legal status. From The Event Horizon.">
+<meta property="og:title" content="Prediction markets litigation tracker: rulings by state, circuit and tribe">
+<meta property="og:description" content="Where Kalshi, Polymarket and other platforms are winning and losing in court, from the Supreme Court to tribal suits.">
+<meta property="og:url" content="https://data.theeventhorizon.news/litigation/">
+<link rel="icon" href="/favicon-192.png" sizes="192x192">
+<link rel="canonical" href="https://data.theeventhorizon.news/litigation/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Event Horizon">
+<meta property="og:image" content="https://data.theeventhorizon.news/logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Prediction markets litigation tracker","description":"Federal appeals, federal district, state court and tribal lawsuits over prediction market sports contracts, with rulings, dates and each state's legal status.","url":"https://data.theeventhorizon.news/litigation/","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Organization","name":"The Event Horizon","url":"https://www.theeventhorizon.news/"},"spatialCoverage":"United States","keywords":["prediction markets","Kalshi","Polymarket","lawsuits","litigation tracker","circuit split","tribal gaming","IGRA"],"distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://data.theeventhorizon.news/litigation/data.json"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--sea:light-dark(#bfe3ee,#123240);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e9efe9);--mut:light-dark(#4d5f68,#9fb2b8);
+--line:light-dark(#d8dccd,#26404b);--grn:light-dark(#1d8f4e,#2fb36a);--blu:light-dark(#1f5fbf,#4a8cf0);--yel:light-dark(#f2c230,#e3b521);--yelo:light-dark(#c99a00,#f2c230);--red:light-dark(#c8352a,#e5574b);--card:light-dark(#ffffff,#132630);--acc:light-dark(#2f5bff,#7d96ff)}
+.embedded .tabs{display:none}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--land);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,50px)}h2{font-size:clamp(26px,3vw,36px)}h3{font-size:18px}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+a{color:var(--acc)}
+.mock{font-size:13px;color:var(--mut)}
+.bb{background:#000;color:#f4f1ec;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px)}
+.bb a{color:inherit;text-decoration:none;font-weight:800;font-size:18px}
+.bb .nm{font-family:Montserrat,sans-serif;font-weight:700;color:#fff;letter-spacing:-.01em;white-space:nowrap}.bb .nm span{color:#808080}
+.bb .sub{background:#2f5bff;color:#fff;border-radius:999px;padding:11px 16px 7px;font-size:15px;line-height:1;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.bb .fr{margin-left:.25em}
+@media(max-width:480px){.bb .nm{font-size:16px}.bb .fr{display:none}.bb .sub{padding-inline:14px}}
+footer{background:#000;color:#f4f1ec;padding:28px max(5vw,16px);font-size:15px}footer a{color:#9db2ff}
+.top{background:var(--sea)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0}
+.tabs button{min-height:44px;padding:11px 14px 7px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font-weight:600;line-height:1}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--land)}
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.lede{font-size:17px;max-width:62ch;margin:10px 0 0}
+.map{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:4px;margin-top:18px}
+.t{aspect-ratio:1;border:0;border-radius:6px;background:var(--land);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:clamp(10px,1.4vw,15px);line-height:1;padding:0;box-shadow:inset 0 0 0 1px var(--line)}
+.c-grn{background:var(--grn);color:#fff;box-shadow:none}
+.c-blu{background:var(--blu);color:#fff;box-shadow:none}
+.c-yel{background:var(--yel);color:#13242e;box-shadow:none}
+.c-red{background:var(--red);color:#fff;box-shadow:none}
+.c-out{background:var(--land);box-shadow:inset 0 0 0 3px var(--yelo)}
+.c-non{background:var(--land);box-shadow:inset 0 0 0 1px var(--line)}
+.t.on{outline:3px solid var(--ink);outline-offset:1px;z-index:1}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key i{width:14px;height:14px;border-radius:3px;display:inline-block}
+.panel{background:var(--land);border-radius:10px;padding:20px;box-shadow:0 1px 0 var(--line)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;margin:14px 0 18px}
+.figs b{display:block;font-size:clamp(30px,3.6vw,42px);font-weight:800;line-height:1}
+.figs span{font-size:14px;color:var(--mut)}
+.panel p{font-size:15px;margin:0}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:16px 0}
+.bar label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut);flex:1 1 200px;max-width:360px}
+.bar input{min-height:44px;font-size:16px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;padding:8px;border-bottom:2px solid var(--ink)}
+td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--card)}
+td.st{font-weight:700}
+.pill{display:inline-block;font-size:13px;font-weight:700;line-height:1.3;padding:4px 9px 2px;border-radius:6px;max-width:100%}
+.pill.sh{white-space:nowrap}
+.pill.c-non{box-shadow:inset 0 0 0 1px var(--line)}
+.pill.c-out{box-shadow:inset 0 0 0 2px var(--yelo)}
+.scrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .2s}
+.scrim.open{opacity:1;pointer-events:auto}
+aside{position:fixed;top:0;right:0;bottom:0;width:min(520px,100%);background:var(--land);transform:translateX(100%);transition:transform .25s;overflow-y:auto;padding:20px max(20px,env(safe-area-inset-right,0px)) 40px 20px;box-shadow:-8px 0 30px rgb(0 0 0/.2);z-index:10}
+aside.open{transform:none}
+@media(prefers-reduced-motion:reduce){aside,.scrim{transition:none}}
+.x{float:right;min-width:44px;min-height:44px;border:0;background:var(--sea);border-radius:50%;font-size:22px;line-height:1}
+aside h2{font-size:clamp(26px,3vw,32px);margin:6px 0 14px}
+.cat{border-top:1px solid var(--line);padding:14px 0}
+.cat h3{font-size:14px;color:var(--mut);font-weight:600;margin-bottom:6px}
+.cat p{margin:8px 0 0;font-size:15px}
+.cat .src{font-size:13px}
+.why{font-size:15px;max-width:70ch}
+@media(max-width:860px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;font-size:13px;color:var(--mut)}}
+
+.t{flex-direction:column;gap:2px;position:relative}
+.t small{font-size:.62em;font-weight:600;opacity:.85}
+.t .tb{position:absolute;top:3px;right:4px;width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 0 1.5px var(--land)}
+.c-non .tb,.c-out .tb{background:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--card);border-radius:10px;padding:16px;box-shadow:0 1px 0 var(--line)}
+.card h3{font-size:16px;line-height:1.25}
+.card p{font-size:15px;margin:8px 0 0}
+.card .d{font-size:13px;color:var(--mut);margin-top:10px}
+.sec-l{font-size:15px;max-width:70ch;margin:8px 0 0}
+.bar select{min-height:44px;font-size:16px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--card)}
+td.dt{white-space:nowrap;color:var(--mut);font-size:14px}
+td .ct{display:block;font-size:13px;color:var(--mut)}
+.case{border-top:1px solid var(--line);padding:12px 0}
+.case h4{margin:0;font-size:16px;line-height:1.25}
+.case p{margin:6px 0 0;font-size:15px}
+.case .ct{font-size:13px;color:var(--mut)}
+.more{margin-top:12px}
+.more button{min-height:44px;padding:11px 16px 7px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font-weight:600;line-height:1}
+</style>
+</head>
+<body>
+<header class="bb"><a href="../" style="display:flex;align-items:center;gap:10px"><img src="../mark.png" alt="" width="36" height="36"><span class="nm"><span>The</span> Event Horizon</span></a><a class="sub" href="https://www.theeventhorizon.news/subscribe">Subscribe<span class="fr"> free</span></a></header>
+
+<section class="band top">
+ <div class="in">
+  <div class="hero">
+   <div>
+    <h1>Prediction markets litigation tracker (beta)</h1>
+    <p class="lede" id="lede"></p>
+    <div class="tabs" id="tabs" role="group" aria-label="What to map"></div>
+    <div class="map" id="map" aria-label="Map of US states"></div>
+    <div class="key" id="key"></div>
+    <p class="mock" style="margin-top:6px"><span aria-hidden="true">●</span> Dot = tribal lawsuit in the state</p>
+   </div>
+   <div class="panel">
+    <h3>At a glance</h3>
+    <div class="figs" id="figs"></div>
+    <p id="pnote"></p>
+   </div>
+  </div>
+  <p class="mock" id="upd">Loading…</p>
+ </div>
+</section>
+
+<section class="band" id="scotus">
+ <div class="in">
+  <h2>At the Supreme Court</h2>
+  <p class="sec-l">The federal appeals courts are split, which is the usual reason the Supreme Court takes a case.</p>
+  <div class="cards" id="sc"></div>
+ </div>
+</section>
+
+<section class="band" id="circuits" style="background:var(--card)">
+ <div class="in">
+  <h2>Federal appeals courts</h2>
+  <p class="sec-l">A circuit ruling binds every federal court in its states, so a state with no case yet still inherits its circuit’s answer.</p>
+  <div id="cir" style="margin-top:16px"></div>
+ </div>
+</section>
+
+<section class="band" id="tribal">
+ <div class="in">
+  <h2>Tribal lawsuits</h2>
+  <p class="sec-l">Tribes argue that sports contracts reaching their lands are class III gaming, which the Indian Gaming Regulatory Act lets only tribes offer there under state compacts. Tribal wins so far bar contracts on tribal lands, not statewide.</p>
+  <div class="cards" id="tr"></div>
+ </div>
+</section>
+
+<section class="band" id="cases" style="background:var(--card)">
+ <div class="in">
+  <h2>Every case</h2>
+  <div class="bar">
+   <label>Search<input id="q" type="search" placeholder="Case, platform or state"></label>
+   <label>Court<select id="fl"><option value="">All courts</option><option value="scotus">Supreme Court</option><option value="circuit">Federal appeals</option><option value="district">Federal district</option><option value="state">State court</option><option value="tribal">Tribal suits</option></select></label>
+   <label>Rulings so far<select id="ff"><option value="">Any</option><option value="against">Against platforms</option><option value="for">For platforms</option><option value="split">Split</option><option value="pending">No ruling yet</option><option value="closed">Closed</option></select></label>
+  </div>
+  <div id="tbl"></div>
+ </div>
+</section>
+
+<section class="band" id="about">
+ <div class="in">
+  <h2>About this tracker</h2>
+  <p class="why">This page follows lawsuits over sports event contracts offered by CFTC-regulated platforms such as Kalshi, Polymarket, Crypto.com, Robinhood, Novig and Underdog. “Against platforms” means the most recent rulings let a state or tribe enforce its law; “for platforms” means a court has stopped the state. Most rulings so far are preliminary injunctions, not final decisions. This is not legal advice.</p>
+  <p class="why">Federal cases link to their dockets on <a href="https://www.courtlistener.com/">CourtListener</a>, which mirrors federal court records, and Supreme Court cases to the Court’s own docket. A daily check flags new orders for us to review; status lines are written by hand from the orders themselves. State court cases are checked by hand against court and attorney general records.</p>
+  <p class="why">The legal status view uses the same classifications as our <a href="../legality/">state-by-state legality map</a>. For the bills behind these fights, see the <a href="../legislation/">legislation tracker</a>. Spot something out of date? Reply to any issue of <a href="https://www.theeventhorizon.news/">the newsletter</a>.</p>
+  <p class="why" id="srcs"></p>
+ </div>
+</section>
+<footer><p>© 2026 The Event Horizon · <a href="../">Home</a> · <a href="../legislation/">Legislation tracker</a> · <a href="../legality/">Legality map</a> · <a href="https://www.theeventhorizon.news/archive">Read past issues</a></p></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside id="drawer" aria-label="State details" aria-hidden="true"></aside>
+
+<script>
+{
+const NAMES={AK:'Alaska',AL:'Alabama',AR:'Arkansas',AZ:'Arizona',CA:'California',CO:'Colorado',CT:'Connecticut',DC:'Washington, D.C.',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',IA:'Iowa',ID:'Idaho',IL:'Illinois',IN:'Indiana',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',MA:'Massachusetts',MD:'Maryland',ME:'Maine',MI:'Michigan',MN:'Minnesota',MO:'Missouri',MS:'Mississippi',MT:'Montana',NC:'North Carolina',ND:'North Dakota',NE:'Nebraska',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NV:'Nevada',NY:'New York',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'Virginia',VT:'Vermont',WA:'Washington',WI:'Wisconsin',WV:'West Virginia',WY:'Wyoming'};
+const T='AK00 ME100 VT91 NH101 WA02 ID12 MT22 ND32 MN42 IL52 WI62 MI72 NY82 RI92 MA102 OR03 NV13 WY23 SD33 IA43 IN53 OH63 PA73 NJ83 CT93 CA04 UT14 CO24 NE34 MO44 KY54 WV64 VA74 MD84 DE94 AZ15 NM25 KS35 AR45 TN55 NC65 SC75 DC85 OK36 LA46 MS56 AL66 GA76 HI07 TX37 FL87'.split(' ').map(s=>[s.slice(0,2),+(s.length==5?s.slice(2,4):s[2]),+s.at(-1)]);
+const VIEWS=['legal','court','circuit'];
+const HASH={legal:'legal-status',court:'court-rulings',circuit:'circuits'};
+const VN={legal:'Legal status',court:'Court rulings',circuit:'Federal circuits'};
+const LEDE={legal:'Can CFTC-regulated platforms offer sports contracts in each state? This view uses the same classifications as our legality map.',court:'Where the latest rulings in each state have gone for or against the platforms, counting federal, state and tribal cases.',circuit:'Each state colored by its federal appeals court. Three circuits have ruled against the platforms and one for them, so the Supreme Court is being asked to settle it.'};
+const LEG={blocked:['Sports contracts blocked by court','red'],fight:['State enforcement or lawsuit underway','yel'],shield:['Court has stopped state enforcement','blu'],none:['No state action','non']};
+const CRT={against:['Rulings against platforms','red'],for:['Rulings for platforms','blu'],split:['Split rulings','yel'],pending:['Cases pending, no ruling yet','out'],none:['No cases','non']};
+const CIRS={against:['Circuit ruled against platforms','red'],for:['Circuit ruled for platforms','blu'],pending:['Appeal pending','out'],none:['No appeal yet','non']};
+const FAV={against:['Against platforms','red'],for:['For platforms','blu'],split:['Split','yel'],pending:['No ruling yet','out'],closed:['Closed','non']};
+const LV={scotus:'Supreme Court',circuit:'Federal appeals',district:'Federal district',state:'State court'};
+const ORD=['1','2','3','4','5','6','7','8','9','10','11','DC'];
+const MO=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+const fmt=d=>{if(!d)return'';const[y,m,dd]=d.split('-');return `${MO[m-1]} ${+dd}, ${y}`};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const host=u=>new URL(u).hostname.replace('www.','');
+const ord=c=>c=='DC'?'D.C. Circuit':c+({1:'st',2:'d',3:'d'}[c]||'th')+' Circuit';
+const $=id=>document.getElementById(id);
+let D=null,L=null,CI={},S={v:'legal',j:'',q:'',fl:'',ff:'',all:false};
+const SHORT={'Circuit ruled against platforms':'Against platforms','Circuit ruled for platforms':'For platforms','Appeal pending':'Pending','No appeal yet':'No appeal yet'};
+const pill=(m,k,sh)=>{const l=m[k][0];return sh?`<span class="pill sh c-${m[k][1]}" title="${esc(l)}">${esc(SHORT[l]||l)}</span>`:`<span class="pill c-${m[k][1]}">${esc(l)}</span>`};
+const legal=j=>(L&&L.states[j]&&L.states[j].pm)||{s:'none'};
+const val=j=>S.v=='legal'?legal(j).s:S.v=='court'?(D.court[j]||'none'):D.circuits[CI[j]].s;
+const MAP=()=>S.v=='legal'?LEG:S.v=='court'?CRT:CIRS;
+
+function drawTabs(){$('tabs').innerHTML=VIEWS.map(v=>`<button data-v="${v}" aria-pressed="${S.v==v}">${VN[v]}</button>`).join('')}
+function drawMap(){
+ const M=MAP();
+ $('map').innerHTML=T.map(([j,x,y])=>{const s=val(j);const tb=D.tribal.includes(j);return`<button class="t c-${M[s][1]} ${S.j==j?'on':''}" data-j="${j}" style="grid-column:${x+1};grid-row:${y+1}" aria-label="${esc(NAMES[j])}: ${esc(M[s][0])}${S.v=='circuit'?', '+ord(CI[j]):''}${tb?', tribal lawsuit':''}">${j}${S.v=='circuit'?`<small>${CI[j]}</small>`:''}${tb?'<span class="tb"></span>':''}</button>`}).join('');
+ const cnt={};for(const[j]of T){const s=val(j);cnt[s]=(cnt[s]||0)+1}
+ $('key').innerHTML=Object.entries(M).map(([s,[l,c]])=>`<span><i class="c-${c}"></i>${esc(l)} (${cnt[s]||0})</span>`).join('');
+ $('lede').textContent=LEDE[S.v];
+}
+const CTN={scotus:'Supreme Court docket'};
+const dkl=c=>(c.dk||[]).filter(k=>k.url).map(k=>`<a href="${esc(k.url)}" onclick="event.stopPropagation()">${esc(CTN[k.ct]||'Docket '+k.no)}</a>`).join(' \u00b7 ');
+function drawFigs(){
+ const st=new Set(D.cases.map(c=>c.st));const cs=Object.values(D.circuits);
+ const f=[[D.cases.length,'cases tracked'],[st.size,'states with a case'],[cs.filter(c=>c.s=='against').length+' to '+cs.filter(c=>c.s=='for').length,'circuits against vs. for platforms'],[D.cases.filter(c=>c.t).length,'tribal lawsuits']];
+ $('figs').innerHTML=f.map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+ $('pnote').textContent='The Supreme Court considers three petitions at its Jan. 8, 2027 conference. The Seventh Circuit hears Illinois and Wisconsin on Feb. 16.';
+}
+function drawScotus(){$('sc').innerHTML=D.scotus.map(s=>`<div class="card"><h3>${esc(s.n)}</h3><p>${esc(s.f)}</p><p class="d">${esc(s.d)}</p></div>`).join('')}
+function drawCir(){
+ $('cir').innerHTML=`<table class="stack"><thead><tr><th>Circuit</th><th>States</th><th>Status</th><th>Key ruling</th></tr></thead><tbody>${ORD.map(c=>{const x=D.circuits[c];return`<tr><td class="st" data-l="Circuit">${ord(c)}</td><td data-l="States">${esc(D.circuitStates[c].split(' ').join(', '))}</td><td data-l="Status">${pill(CIRS,x.s,1)}</td><td data-l="Key ruling">${esc(x.h)}</td></tr>`}).join('')}</tbody></table>`;
+}
+function drawTribal(){$('tr').innerHTML=D.cases.filter(c=>c.t).map(c=>`<div class="card"><h3>${esc(c.n)}</h3>${pill(FAV,c.f,1)}<p>${esc(c.s)}</p><p class="d">${esc(NAMES[c.st])} · ${esc(c.c)}${c.d?' · '+fmt(c.d):''}</p></div>`).join('')}
+function rows(){
+ const q=S.q.toLowerCase();
+ return D.cases.filter(c=>(!S.fl||(S.fl=='tribal'?c.t:c.l==S.fl))&&(!S.ff||c.f==S.ff)&&(!q||[c.n,c.c,c.s,c.p,NAMES[c.st]].join(' ').toLowerCase().includes(q))).sort((a,b)=>(b.d||'').localeCompare(a.d||''));
+}
+function drawTable(){
+ const r=rows();const sh=S.all?r:r.slice(0,25);
+ $('tbl').innerHTML=r.length?`<table class="stack"><thead><tr><th>Latest</th><th>Case</th><th>State</th><th>Rulings so far</th><th>Where it stands</th></tr></thead><tbody>${sh.map(c=>`<tr data-j="${c.st}" tabindex="0"><td class="dt" data-l="Latest">${fmt(c.d)||'—'}</td><td data-l="Case"><b>${esc(c.n)}</b><span class="ct">${esc(c.c)}${c.t?' · tribal':''}</span></td><td data-l="State">${esc(NAMES[c.st])}</td><td data-l="Rulings so far">${pill(FAV,c.f,1)}</td><td data-l="Where it stands">${esc(c.s)}${c.u?` <a href="${esc(c.u)}" onclick="event.stopPropagation()">Source</a>`:''}${dkl(c)?' \u00b7 '+dkl(c):''}${c.da&&c.da>(c.d||'')?`<span class="ct">Docket activity ${fmt(c.da)}</span>`:''}</td></tr>`).join('')}</tbody></table>${r.length>sh.length?`<div class="more"><button id="all">Show all ${r.length} cases</button></div>`:''}`:'<p>No case matches those filters.</p>';
+}
+function open(j){
+ S.j=j;drawMap();const lg=legal(j);const ci=D.circuits[CI[j]];
+ const cs=D.cases.filter(c=>c.st==j||(j=='TN'&&c.n.includes('Orgel')&&c.st=='OH')).sort((a,b)=>(b.d||'').localeCompare(a.d||''));
+ $('drawer').innerHTML=`<button class="x" id="dx" aria-label="Close">×</button><h2>${esc(NAMES[j])}</h2>
+ <div class="cat"><h3>Legal status</h3>${pill(LEG,lg.s)}${lg.n?`<p>${esc(lg.n)}</p>`:''}<p class="src"><a href="../legality/#prediction-markets">Legality map →</a></p></div>
+ <div class="cat"><h3>Court rulings</h3>${pill(CRT,D.court[j]||'none')}</div>
+ <div class="cat"><h3>${ord(CI[j])}</h3>${pill(CIRS,ci.s)}<p>${esc(ci.h)}</p></div>
+ <div class="cat"><h3>Cases (${cs.length})</h3>${cs.length?cs.map(c=>`<div class="case"><h4>${esc(c.n)}${c.t?' (tribal)':''}</h4><span class="ct">${esc(c.c)}${c.d?' · '+fmt(c.d):''}</span><p>${pill(FAV,c.f,1)} ${esc(c.s)}</p>${c.u||dkl(c)?`<p class="src">${c.u?`Source: <a href="${esc(c.u)}">${esc(host(c.u))}</a>`:''}${c.u&&dkl(c)?' \u00b7 ':''}${dkl(c)}${c.da?` \u00b7 last docket activity ${fmt(c.da)}`:''}</p>`:''}</div>`).join(''):'<p>No prediction market lawsuits tracked here yet.</p>'}</div>`;
+ $('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');$('scrim').classList.add('open');$('dx').focus();
+}
+function shut(){$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');$('scrim').classList.remove('open');S.j='';if(D)drawMap()}
+function setV(v){S.v=v;drawTabs();drawMap()}
+function fromHash(){let h=location.hash.slice(1);const em=h.startsWith('embed-');if(em)h=h.slice(6);document.body.classList.toggle('embedded',em);setV(VIEWS.find(v=>HASH[v]==h)||'legal')}
+
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b)return;history.replaceState(null,'','#'+HASH[b.dataset.v]);setV(b.dataset.v)});
+$('map').addEventListener('click',e=>{const t=e.target.closest('.t');if(t)open(t.dataset.j)});
+$('tbl').addEventListener('click',e=>{if(e.target.id=='all'){S.all=true;drawTable();return}const r=e.target.closest('tr[data-j]');if(r&&!e.target.closest('a'))open(r.dataset.j)});
+$('tbl').addEventListener('keydown',e=>{const r=e.target.closest('tr[data-j]');if(r&&(e.key=='Enter'||e.key==' ')){e.preventDefault();open(r.dataset.j)}});
+$('q').addEventListener('input',e=>{S.q=e.target.value.trim();drawTable()});
+$('fl').addEventListener('change',e=>{S.fl=e.target.value;drawTable()});
+$('ff').addEventListener('change',e=>{S.ff=e.target.value;drawTable()});
+$('scrim').addEventListener('click',shut);
+$('drawer').addEventListener('click',e=>{if(e.target.id=='dx')shut()});
+addEventListener('keydown',e=>{if(e.key=='Escape')shut()});
+addEventListener('hashchange',()=>D&&fromHash());
+
+Promise.all([fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('../legality/data.json').then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,l])=>{
+ D=d;L=l;for(const[c,s]of Object.entries(d.circuitStates))for(const j of s.split(' '))CI[j]=c;
+ $('upd').textContent='Updated '+fmt(d.updated)+'. Click a state for its cases, circuit and sources.';
+ $('srcs').innerHTML='Main sources: '+d.sources.map(u=>`<a href="${esc(u)}">${esc(host(u))}</a>`).join(', ')+', plus court orders and news coverage linked on each case. Case tracking draws especially on <a href="https://ticker-tracker.com/legal/litigation-tracker">TickerTracker</a>.';
+ fromHash();drawFigs();drawScotus();drawCir();drawTribal();drawTable();
+}).catch(()=>{$('upd').textContent='The tracker could not load. Refresh to try again.'});
+}
+</script>
+</body>
+</html>

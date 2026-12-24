@@ -1,0 +1,66 @@
+name: Daily court docket check
+
+on:
+  schedule:
+    - cron: "47 13 * * *"   # 5:47 AM Pacific (13:47 UTC), after the LegiScan job
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: site-data
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check dockets
+        id: run
+        env:
+          COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
+          REVIEW_MD: ${{ runner.temp }}/review.md
+        run: |
+          set -o pipefail
+          python3 -u scripts/update_dockets.py 2>&1 | tee "${{ runner.temp }}/run.log"
+      - name: Rebuild sitemap
+        run: python3 scripts/build_pages.py
+      - name: Commit changes
+        run: |
+          git config user.name "docket-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add litigation/data.json scripts/dockets_state.json sitemap.xml
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Daily docket check $(date -u +%F)"
+            git pull --rebase --quiet
+            git push
+          fi
+      - name: Open review issue
+        if: steps.run.outputs.cases != '0' || steps.run.outputs.problems != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Litigation tracker: $(date -u +%b\ %-d) dockets (${{ steps.run.outputs.cases }} cases moved, ${{ steps.run.outputs.key }} likely orders)" \
+            --body-file "${{ runner.temp }}/review.md"
+      - name: Report failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "The daily docket check failed. Last lines of the log:"
+            echo
+            echo '```'
+            tail -n 40 "${{ runner.temp }}/run.log" 2>/dev/null || echo "(no log)"
+            echo '```'
+          } > "${{ runner.temp }}/fail.md"
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Docket check failed $(date -u +%F)" --body-file "${{ runner.temp }}/fail.md"

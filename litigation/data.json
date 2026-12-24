@@ -1,0 +1,1227 @@
+{
+ "updated": "2026-12-24",
+ "circuitStates": {
+  "1": "ME NH MA RI",
+  "2": "NY CT VT",
+  "3": "PA NJ DE",
+  "4": "MD VA WV NC SC",
+  "5": "TX LA MS",
+  "6": "OH MI KY TN",
+  "7": "IL IN WI",
+  "8": "MN IA MO AR ND SD NE",
+  "9": "CA OR WA NV AZ ID MT AK HI",
+  "10": "CO KS NM OK UT WY",
+  "11": "FL GA AL",
+  "DC": "DC"
+ },
+ "circuits": {
+  "1": {
+   "s": "pending",
+   "h": "Robinhood v. Campbell (Massachusetts) was argued Nov. 4, 2026, on ripeness and standing only. No ruling yet."
+  },
+  "2": {
+   "s": "pending",
+   "h": "Kalshi, Coinbase and the U.S. appeals from Connecticut and New York are consolidated. The court denied injunctions pending appeal on Nov. 3, 2026. No merits ruling yet."
+  },
+  "3": {
+   "s": "for",
+   "h": "KalshiEX v. Flaherty (New Jersey), April 6, 2026: sports event contracts are swaps under federal law, so New Jersey can’t enforce its sports betting law against Kalshi. New Jersey has asked the Supreme Court to review."
+  },
+  "4": {
+   "s": "against",
+   "h": "KalshiEX v. Martin (Maryland), Nov. 18, 2026: affirmed the denial of Kalshi’s injunction in a split decision. Kalshi has asked for rehearing; Maryland’s response is due Jan. 4, 2027."
+  },
+  "5": {
+   "s": "none",
+   "h": "No appeal yet. Louisiana’s consolidated cases are in federal district court in New Orleans."
+  },
+  "6": {
+   "s": "against",
+   "h": "KalshiEX v. Schuler (Ohio and Tennessee), Sept. 25, 2026: federal law doesn’t shield Kalshi from state gambling law. Rehearing denied Dec. 1; the court applied the ruling to Michigan on Dec. 5."
+  },
+  "7": {
+   "s": "pending",
+   "h": "Illinois and Wisconsin appeals, including the U.S. government’s, are consolidated for argument on Feb. 16, 2027. The Ho-Chunk Nation’s tribal case is also on appeal here."
+  },
+  "8": {
+   "s": "pending",
+   "h": "Kalshi’s Iowa appeal and the U.S. appeal over Minnesota’s ban are being briefed. Arkansas cases are on hold waiting for the Iowa ruling."
+  },
+  "9": {
+   "s": "against",
+   "h": "KalshiEX v. Assad (Nevada), Aug. 28, 2026: sports contracts aren’t swaps and Nevada gaming law isn’t preempted. Rehearing denied Nov. 4. In Blue Lake Rancheria (Sept. 16), it also sided with California tribes."
+  },
+  "10": {
+   "s": "pending",
+   "h": "KalshiEX v. Cox, Kalshi’s appeal of Utah’s win, is fully briefed. No argument date yet."
+  },
+  "11": {
+   "s": "none",
+   "h": "No appeal yet. The Seminole Tribe’s case against DraftKings is in federal court in Florida."
+  },
+  "DC": {
+   "s": "none",
+   "h": "Kalshi v. CFTC, the 2024 election-contracts case, ended when the CFTC dropped its appeal in May 2025."
+  }
+ },
+ "scotus": [
+  {
+   "n": "Flaherty v. KalshiEX (No. 26-299)",
+   "f": "New Jersey asks the Court to reverse the Third Circuit’s ruling for Kalshi.",
+   "d": "Set for the Jan. 8, 2027 conference"
+  },
+  {
+   "n": "Robinhood v. Dreitzer (No. 26-338)",
+   "f": "Robinhood appeals the Ninth Circuit’s Nevada ruling.",
+   "d": "Set for the Jan. 8, 2027 conference"
+  },
+  {
+   "n": "Crypto.com v. Nevada (No. 26-344)",
+   "f": "Crypto.com’s exchange appeals the same Nevada ruling.",
+   "d": "Set for the Jan. 8, 2027 conference"
+  },
+  {
+   "n": "Kalshi’s petitions in the Nevada and Ohio/Tennessee cases",
+   "f": "Filed Dec. 16, 2026. Kalshi asks the Court to send both cases back in light of new CFTC rules, or to ask the Solicitor General’s views.",
+   "d": "Filed Dec. 16, 2026"
+  }
+ ],
+ "court": {
+  "NV": "against",
+  "MD": "against",
+  "OH": "against",
+  "TN": "against",
+  "MI": "against",
+  "MA": "against",
+  "WA": "against",
+  "IA": "against",
+  "UT": "against",
+  "CT": "against",
+  "NY": "against",
+  "NM": "against",
+  "CA": "against",
+  "NJ": "for",
+  "AZ": "for",
+  "IL": "for",
+  "MN": "for",
+  "WI": "split",
+  "LA": "split",
+  "KY": "pending",
+  "MO": "pending",
+  "AR": "pending",
+  "NE": "pending",
+  "FL": "pending",
+  "RI": "pending",
+  "MT": "pending"
+ },
+ "tribal": [
+  "CA",
+  "NM",
+  "WI",
+  "FL"
+ ],
+ "cases": [
+  {
+   "st": "NJ",
+   "n": "Flaherty v. KalshiEX",
+   "c": "U.S. Supreme Court (No. 26-299)",
+   "l": "scotus",
+   "s": "New Jersey’s petition is set for the Jan. 8, 2027 conference.",
+   "d": "2026-12-22",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "New Jersey v. Kalshi",
+   "dk": [
+    {
+     "ct": "scotus",
+     "no": "26-299"
+    }
+   ]
+  },
+  {
+   "st": "NV",
+   "n": "Robinhood v. Dreitzer",
+   "c": "U.S. Supreme Court (No. 26-338)",
+   "l": "scotus",
+   "s": "Set for the Jan. 8, 2027 conference.",
+   "d": "2026-12-22",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Robinhood v. Nevada",
+   "dk": [
+    {
+     "ct": "scotus",
+     "no": "26-338"
+    }
+   ]
+  },
+  {
+   "st": "NV",
+   "n": "Crypto.com v. Nevada",
+   "c": "U.S. Supreme Court (No. 26-344)",
+   "l": "scotus",
+   "s": "Set for the Jan. 8, 2027 conference.",
+   "d": "2026-12-22",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Crypto.com v. Nevada",
+   "dk": [
+    {
+     "ct": "scotus",
+     "no": "26-344"
+    }
+   ]
+  },
+  {
+   "st": "NV",
+   "n": "KalshiEX petitions (Nevada; Ohio and Tennessee)",
+   "c": "U.S. Supreme Court",
+   "l": "scotus",
+   "s": "Kalshi asks the Court to vacate and send both cases back in light of new CFTC rules.",
+   "d": "2026-12-16",
+   "f": "pending",
+   "u": "https://www.covers.com/industry/kalshi-files-supreme-court-petitions-december-16-2026",
+   "t": false,
+   "p": "Kalshi v. Nevada, Ohio, Tennessee"
+  },
+  {
+   "st": "NJ",
+   "n": "KalshiEX v. Flaherty",
+   "c": "3d Cir. (No. 25-1922)",
+   "l": "circuit",
+   "s": "Ruled for Kalshi: sports contracts are swaps, so New Jersey can’t enforce its betting law against Kalshi.",
+   "d": "2026-04-06",
+   "f": "for",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "Kalshi v. New Jersey",
+   "dk": [
+    {
+     "ct": "ca3",
+     "no": "25-1922"
+    }
+   ]
+  },
+  {
+   "st": "MD",
+   "n": "KalshiEX v. Martin",
+   "c": "4th Cir. (No. 25-1892)",
+   "l": "circuit",
+   "s": "Affirmed denial of Kalshi’s injunction, 2–1. Kalshi has asked for rehearing; Maryland responds by Jan. 4, 2027.",
+   "d": "2026-11-18",
+   "f": "against",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "Kalshi v. Maryland",
+   "dk": [
+    {
+     "ct": "ca4",
+     "no": "25-1892"
+    }
+   ]
+  },
+  {
+   "st": "OH",
+   "n": "KalshiEX v. Schuler; KalshiEX v. Orgel",
+   "c": "6th Cir. (Nos. 26-3196, 26-5235)",
+   "l": "circuit",
+   "s": "Ruled for Ohio and Tennessee and vacated Kalshi’s Tennessee injunction. Rehearing denied Dec. 1; Kalshi has asked to delay the mandate.",
+   "d": "2026-12-01",
+   "f": "against",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Kalshi v. Ohio, Tennessee",
+   "dk": [
+    {
+     "ct": "ca6",
+     "no": "26-3196"
+    },
+    {
+     "ct": "ca6",
+     "no": "26-5235"
+    }
+   ]
+  },
+  {
+   "st": "TN",
+   "n": "KalshiEX v. Orgel",
+   "c": "6th Cir. (No. 26-5235)",
+   "l": "circuit",
+   "s": "Vacated Kalshi’s injunction against Tennessee, so the state can enforce.",
+   "d": "2026-09-25",
+   "f": "against",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "Kalshi v. Tennessee",
+   "dk": [
+    {
+     "ct": "ca6",
+     "no": "26-5235"
+    }
+   ]
+  },
+  {
+   "st": "MI",
+   "n": "Robinhood v. Nessel; QCX (Polymarket) v. Nessel",
+   "c": "6th Cir. (Nos. 26-1542, 26-1552)",
+   "l": "circuit",
+   "s": "Affirmed denials of injunctions for Robinhood and Polymarket, applying Schuler.",
+   "d": "2026-12-05",
+   "f": "against",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Robinhood, Polymarket v. Michigan",
+   "dk": [
+    {
+     "ct": "ca6",
+     "no": "26-1542"
+    },
+    {
+     "ct": "ca6",
+     "no": "26-1552"
+    }
+   ]
+  },
+  {
+   "st": "NV",
+   "n": "KalshiEX v. Assad (Hendrick)",
+   "c": "9th Cir. (No. 25-7516)",
+   "l": "circuit",
+   "s": "Ruled for Nevada: sports contracts aren’t swaps and state gaming law isn’t preempted. Rehearing denied Nov. 4; stay of mandate denied Dec. 14.",
+   "d": "2026-12-14",
+   "f": "against",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Kalshi v. Nevada",
+   "dk": [
+    {
+     "ct": "ca9",
+     "no": "25-7516"
+    }
+   ]
+  },
+  {
+   "st": "AZ",
+   "n": "CFTC v. Johnson",
+   "c": "9th Cir. (No. 26-4281)",
+   "l": "circuit",
+   "s": "Arizona’s appeal of the CFTC’s injunction is on hold while the Nevada case finishes.",
+   "d": "2026-07-21",
+   "f": "pending",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "CFTC v. Arizona",
+   "dk": [
+    {
+     "ct": "ca9",
+     "no": "26-4281"
+    }
+   ]
+  },
+  {
+   "st": "MA",
+   "n": "Robinhood v. Campbell (with Polymarket, Underdog)",
+   "c": "1st Cir. (No. 26-1257)",
+   "l": "circuit",
+   "s": "Argued Nov. 4, 2026, on ripeness and standing only. No decision.",
+   "d": "2026-11-04",
+   "f": "pending",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "Platforms v. Massachusetts",
+   "dk": [
+    {
+     "ct": "ca1",
+     "no": "26-1257"
+    }
+   ]
+  },
+  {
+   "st": "CT",
+   "n": "KalshiEX v. Cafferelli; Coinbase v. Tong; KalshiEX v. Williams",
+   "c": "2d Cir. (Nos. 26-2239, 26-2297, 26-1835)",
+   "l": "circuit",
+   "s": "Injunctions pending appeal denied on Nov. 3, 2026; merits appeal continues.",
+   "d": "2026-11-20",
+   "f": "against",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Kalshi, Coinbase v. Connecticut, New York",
+   "dk": [
+    {
+     "ct": "ca2",
+     "no": "26-2239"
+    },
+    {
+     "ct": "ca2",
+     "no": "26-2297"
+    },
+    {
+     "ct": "ca2",
+     "no": "26-1835"
+    }
+   ]
+  },
+  {
+   "st": "CT",
+   "n": "United States v. Connecticut",
+   "c": "2d Cir. (No. 26-2648)",
+   "l": "circuit",
+   "s": "U.S. seeks a ruling that federal law preempts Connecticut’s sports wagering law. Pending.",
+   "d": "2026-10-30",
+   "f": "pending",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "U.S. v. Connecticut",
+   "dk": [
+    {
+     "ct": "ca2",
+     "no": "26-2648"
+    }
+   ]
+  },
+  {
+   "st": "NY",
+   "n": "Ludlow (Novig) v. James",
+   "c": "2d Cir. (No. 26-3263)",
+   "l": "circuit",
+   "s": "Appeal of the Nov. 10 denial of Novig’s injunction. Pending.",
+   "d": "2026-11-12",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Novig v. New York",
+   "dk": [
+    {
+     "ct": "ca2",
+     "no": "26-3263"
+    }
+   ]
+  },
+  {
+   "st": "IL",
+   "n": "Coinbase v. Raoul; U.S. v. Illinois; KalshiEX v. Raoul",
+   "c": "7th Cir. (Nos. 26-3265–67)",
+   "l": "circuit",
+   "s": "Illinois appeals the Oct. 30 injunctions. Consolidated with the Wisconsin appeals; argument Feb. 16, 2027.",
+   "d": "2026-12-14",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Platforms, U.S. v. Illinois",
+   "dk": [
+    {
+     "ct": "ca7",
+     "no": "26-3265"
+    },
+    {
+     "ct": "ca7",
+     "no": "26-3266"
+    },
+    {
+     "ct": "ca7",
+     "no": "26-3267"
+    }
+   ]
+  },
+  {
+   "st": "WI",
+   "n": "United States v. Wisconsin",
+   "c": "7th Cir. (Nos. 26-2636 et al.)",
+   "l": "circuit",
+   "s": "U.S. appeal; consolidated with Illinois for argument Feb. 16, 2027.",
+   "d": "2026-12-22",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "U.S. v. Wisconsin",
+   "dk": [
+    {
+     "ct": "ca7",
+     "no": "26-2636"
+    }
+   ]
+  },
+  {
+   "st": "IA",
+   "n": "KalshiEX v. Bird",
+   "c": "8th Cir. (No. 26-2874)",
+   "l": "circuit",
+   "s": "Kalshi appeals the denial of its injunction. Opening brief filed Dec. 7; Polymarket filed a supporting brief Dec. 17.",
+   "d": "2026-12-17",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Kalshi v. Iowa",
+   "dk": [
+    {
+     "ct": "ca8",
+     "no": "26-2874"
+    }
+   ]
+  },
+  {
+   "st": "MN",
+   "n": "United States v. Minnesota",
+   "c": "8th Cir. (No. 26-2905)",
+   "l": "circuit",
+   "s": "Minnesota appeals the order barring enforcement of its ban against CFTC-registered exchanges.",
+   "d": "2026-12-10",
+   "f": "pending",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "U.S. v. Minnesota",
+   "dk": [
+    {
+     "ct": "ca8",
+     "no": "26-2905"
+    }
+   ]
+  },
+  {
+   "st": "UT",
+   "n": "KalshiEX v. Cox",
+   "c": "10th Cir. (No. 26-4100)",
+   "l": "circuit",
+   "s": "Kalshi appeals Utah’s district court win. Fully briefed; no argument date.",
+   "d": "2026-11-12",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Kalshi v. Utah",
+   "dk": [
+    {
+     "ct": "ca10",
+     "no": "26-4100"
+    }
+   ]
+  },
+  {
+   "st": "CA",
+   "n": "Blue Lake Rancheria v. Kalshi",
+   "c": "N.D. Cal. (No. 3:25-cv-06162); 9th Cir. (No. 25-7504)",
+   "l": "district",
+   "s": "Ninth Circuit said the tribes are likely to win (Sept. 16); the district court then barred Kalshi’s sports contracts on the tribes’ lands. Motions to dismiss set for April 8, 2027.",
+   "d": "2026-10-08",
+   "f": "against",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": true,
+   "p": "California tribes v. Kalshi, Robinhood",
+   "dk": [
+    {
+     "ct": "cand",
+     "no": "3:25-cv-06162"
+    },
+    {
+     "ct": "ca9",
+     "no": "25-7504"
+    }
+   ]
+  },
+  {
+   "st": "NM",
+   "n": "Mescalero Apache Tribe v. Kalshi",
+   "c": "D.N.M. (No. 2:26-cv-01517)",
+   "l": "district",
+   "s": "Injunction granted and motion to dismiss denied: sports contracts are class III gaming under the Indian Gaming Regulatory Act. Kalshi had 14 days to geofence the four tribes’ lands.",
+   "d": "2026-11-23",
+   "f": "against",
+   "u": "https://www.pillsburylaw.com/en/news-and-insights/indian-gaming-prediction-markets-kalshi-sports-betting-tribal-lands.html",
+   "t": true,
+   "p": "Mescalero Apache and the Pueblos of Isleta, Pojoaque and Sandia v. Kalshi",
+   "dk": [
+    {
+     "ct": "nmd",
+     "no": "2:26-cv-01517"
+    }
+   ]
+  },
+  {
+   "st": "WI",
+   "n": "Ho-Chunk Nation v. Kalshi",
+   "c": "W.D. Wis.; 7th Cir. (Nos. 26-8020, 26-3339)",
+   "l": "district",
+   "s": "Judge let the tribe’s gaming claim go forward in May but denied an injunction on Sept. 11. The Seventh Circuit agreed on Oct. 27 to hear an early appeal.",
+   "d": "2026-11-10",
+   "f": "for",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": true,
+   "p": "Ho-Chunk Nation v. Kalshi",
+   "dk": [
+    {
+     "ct": "ca7",
+     "no": "26-8020"
+    },
+    {
+     "ct": "ca7",
+     "no": "26-3339"
+    }
+   ]
+  },
+  {
+   "st": "FL",
+   "n": "Seminole Tribe v. DraftKings",
+   "c": "S.D. Fla. (No. 0:26-cv-63156)",
+   "l": "district",
+   "s": "Tribe says DraftKings Predictions, Pick6 and other products are illegal gambling. Moved to federal court Nov. 9; Florida’s attorney general has asked to join on the tribe’s side.",
+   "d": "2026-11-24",
+   "f": "pending",
+   "u": "https://rg.org/news/gambling-industry/florida-attorney-general-intervene-seminole-tribe-draftkings-predictions-lawsuit",
+   "t": true,
+   "p": "Seminole Tribe v. DraftKings",
+   "dk": [
+    {
+     "ct": "flsd",
+     "no": "0:26-cv-63156"
+    }
+   ]
+  },
+  {
+   "st": "AZ",
+   "n": "KalshiEX v. Johnson; CFTC v. Johnson",
+   "c": "D. Ariz.",
+   "l": "district",
+   "s": "Judge barred Arizona’s criminal case against Kalshi, finding federal law preempts state gambling law for CFTC-regulated exchanges.",
+   "d": "2026-07-06",
+   "f": "for",
+   "u": "https://www.newsfromthestates.com/article/arizonas-criminal-case-against-kalshi-permanently-blocked-federal-judge",
+   "t": false,
+   "p": "Kalshi, CFTC v. Arizona"
+  },
+  {
+   "st": "IL",
+   "n": "KalshiEX v. Raoul; Coinbase v. Raoul; U.S. v. Illinois",
+   "c": "N.D. Ill.",
+   "l": "district",
+   "s": "Injunctions bar Illinois from enforcing licensing, fees, taxes (including SB 3019) and criminal law against CFTC-regulated exchanges and brokers. On appeal.",
+   "d": "2026-10-30",
+   "f": "for",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Platforms, U.S. v. Illinois",
+   "dk": [
+    {
+     "ct": "ilnd",
+     "no": "1:26-cv-07363"
+    },
+    {
+     "ct": "ilnd",
+     "no": "1:25-cv-15406"
+    },
+    {
+     "ct": "ilnd",
+     "no": "1:26-cv-03659"
+    }
+   ]
+  },
+  {
+   "st": "MN",
+   "n": "United States v. Minnesota",
+   "c": "D. Minn. (No. 0:26-cv-02661)",
+   "l": "district",
+   "s": "July injunction bars Minnesota from enforcing its ban against CFTC-registered exchanges. Still in force.",
+   "d": "2026-11-17",
+   "f": "for",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "U.S. v. Minnesota",
+   "dk": [
+    {
+     "ct": "mnd",
+     "no": "0:26-cv-02661"
+    }
+   ]
+  },
+  {
+   "st": "NJ",
+   "n": "KalshiEX v. Flaherty",
+   "c": "D.N.J.",
+   "l": "district",
+   "s": "Injunction for Kalshi, upheld by the Third Circuit.",
+   "d": "2026-04-06",
+   "f": "for",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "Kalshi v. New Jersey"
+  },
+  {
+   "st": "NV",
+   "n": "Nevada v. KalshiEX; Nevada v. Blockratize (Polymarket)",
+   "c": "D. Nev.; 9th Cir. (Nos. 26-1304, 26-1343)",
+   "l": "district",
+   "s": "Nevada’s enforcement suits against Kalshi and Polymarket. Stay pending appeal denied; briefing continues.",
+   "d": "2026-11-12",
+   "f": "against",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "Nevada v. Kalshi, Polymarket",
+   "dk": [
+    {
+     "ct": "ca9",
+     "no": "26-1304"
+    },
+    {
+     "ct": "ca9",
+     "no": "26-1343"
+    }
+   ]
+  },
+  {
+   "st": "MA",
+   "n": "Commonwealth v. KalshiEX",
+   "c": "Mass. Supreme Judicial Court (SJC-13906)",
+   "l": "state",
+   "s": "Unanimously upheld the order barring Kalshi’s sports contracts without a state license, and lifted the stay. Back to Superior Court.",
+   "d": "2026-12-14",
+   "f": "against",
+   "u": "https://www.covers.com/industry/massachusetts-top-court-blocks-kalshi-sports-contracts-december-14-2026",
+   "t": false,
+   "p": "Massachusetts v. Kalshi"
+  },
+  {
+   "st": "WA",
+   "n": "Washington v. KalshiEX",
+   "c": "King County Superior Court",
+   "l": "state",
+   "s": "Preliminary injunction bars Kalshi’s sports and election contracts in Washington. Kalshi’s appeal is on hold.",
+   "d": "2026-07-21",
+   "f": "against",
+   "u": "https://www.theblock.co/news/regulation/2026-07-21-washington-kalshi-preliminary-injunction-409011",
+   "t": false,
+   "p": "Washington v. Kalshi"
+  },
+  {
+   "st": "WA",
+   "n": "Underdog, Robinhood, Crypto.com, Novig v. Washington",
+   "c": "W.D. Wash.",
+   "l": "district",
+   "s": "Four platform suits seeking to block Washington. Briefing runs into March 2027.",
+   "d": "2026-12-01",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Platforms v. Washington",
+   "dk": [
+    {
+     "ct": "wawd",
+     "no": "2:26-cv-03200"
+    },
+    {
+     "ct": "wawd",
+     "no": "3:26-cv-05311"
+    },
+    {
+     "ct": "wawd",
+     "no": "2:26-cv-02579"
+    },
+    {
+     "ct": "wawd",
+     "no": "3:26-cv-05888"
+    }
+   ]
+  },
+  {
+   "st": "MI",
+   "n": "Nessel v. KalshiEX",
+   "c": "Ingham County Circuit Court",
+   "l": "state",
+   "s": "Restraining orders against Kalshi (June 29 and Sept. 2). Show-cause hearings on Nov. 24 and Dec. 15 over compliance.",
+   "d": "2026-12-15",
+   "f": "against",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Michigan v. Kalshi"
+  },
+  {
+   "st": "NY",
+   "n": "People v. KalshiEX",
+   "c": "N.Y. Supreme Court (Justice Crane)",
+   "l": "state",
+   "s": "Partial restraining order bars Kalshi’s sports contracts for users under 21. Injunction argument Jan. 8, 2027.",
+   "d": "2026-12-01",
+   "f": "against",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "New York v. Kalshi"
+  },
+  {
+   "st": "NY",
+   "n": "United States v. New York",
+   "c": "S.D.N.Y. (No. 1:26-cv-03404)",
+   "l": "district",
+   "s": "Injunction argued Sept. 14 and still undecided; the court denied the CFTC’s renewed restraining order.",
+   "d": "2026-11-20",
+   "f": "against",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "U.S. v. New York",
+   "dk": [
+    {
+     "ct": "nysd",
+     "no": "1:26-cv-03404"
+    }
+   ]
+  },
+  {
+   "st": "NY",
+   "n": "Ludlow (Novig) v. James; QCX (Polymarket) v. James",
+   "c": "S.D.N.Y.",
+   "l": "district",
+   "s": "Novig’s injunction denied Nov. 10; Polymarket’s is fully briefed.",
+   "d": "2026-11-23",
+   "f": "against",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Novig, Polymarket v. New York",
+   "dk": [
+    {
+     "ct": "nysd",
+     "no": "1:26-cv-06676"
+    },
+    {
+     "ct": "nysd",
+     "no": "1:26-cv-08345"
+    }
+   ]
+  },
+  {
+   "st": "CT",
+   "n": "United States v. Connecticut; Coinbase v. Tong; KalshiEX v. Cafferelli",
+   "c": "D. Conn.",
+   "l": "district",
+   "s": "Platform injunctions denied in August; appeals pending at the Second Circuit.",
+   "d": "2026-12-21",
+   "f": "against",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "U.S., platforms v. Connecticut",
+   "dk": [
+    {
+     "ct": "ctd",
+     "no": "3:26-cv-00498"
+    }
+   ]
+  },
+  {
+   "st": "UT",
+   "n": "KalshiEX v. Cox",
+   "c": "D. Utah",
+   "l": "district",
+   "s": "Court ruled for Utah: federal law doesn’t preempt its gaming law. On appeal.",
+   "d": "2026-10-14",
+   "f": "against",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "Kalshi v. Utah"
+  },
+  {
+   "st": "UT",
+   "n": "United States v. Utah; Crypto.com v. Brown; QCX v. Brown",
+   "c": "D. Utah",
+   "l": "district",
+   "s": "Restraining order denied for the U.S. on Dec. 5. Platform injunction requests undecided.",
+   "d": "2026-12-10",
+   "f": "against",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "U.S., platforms v. Utah",
+   "dk": [
+    {
+     "ct": "utd",
+     "no": "2:26-cv-01055"
+    },
+    {
+     "ct": "utd",
+     "no": "2:26-cv-01221"
+    }
+   ]
+  },
+  {
+   "st": "UT",
+   "n": "Utah v. KalshiEX (civil and criminal)",
+   "c": "Utah Third District Court",
+   "l": "state",
+   "s": "State’s injunction request submitted Nov. 13. Criminal charges dismissed without prejudice Nov. 24.",
+   "d": "2026-11-24",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Utah v. Kalshi"
+  },
+  {
+   "st": "IA",
+   "n": "KalshiEX v. Bird",
+   "c": "S.D. Iowa",
+   "l": "district",
+   "s": "Injunction denied Sept. 8; case on hold pending appeal.",
+   "d": "2026-11-04",
+   "f": "against",
+   "u": "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+   "t": false,
+   "p": "Kalshi v. Iowa",
+   "dk": [
+    {
+     "ct": "iasd",
+     "no": "4:26-cv-00109"
+    }
+   ]
+  },
+  {
+   "st": "MD",
+   "n": "Baltimore v. QCX (Polymarket); Crypto.com v. Martin",
+   "c": "D. Md.",
+   "l": "district",
+   "s": "Baltimore’s suit awaits a ruling on sending it back to state court. Crypto.com’s case is on hold.",
+   "d": "2026-11-24",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Baltimore v. Polymarket; Crypto.com v. Maryland",
+   "dk": [
+    {
+     "ct": "mdd",
+     "no": "1:26-cv-03253"
+    },
+    {
+     "ct": "mdd",
+     "no": "1:25-cv-01285"
+    }
+   ]
+  },
+  {
+   "st": "OH",
+   "n": "KalshiEX v. Morrison",
+   "c": "Franklin County Court of Common Pleas",
+   "l": "state",
+   "s": "Kalshi challenges a proposed $5 million fine. Injunction heard Sept. 29; no decision.",
+   "d": "2026-11-05",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Kalshi v. Ohio Casino Control Commission"
+  },
+  {
+   "st": "OH",
+   "n": "QCX (Polymarket) v. Wilson; Ludlow (Novig) v. Wilson",
+   "c": "S.D. Ohio; N.D. Ohio",
+   "l": "district",
+   "s": "Polymarket’s injunction request is fully briefed. Bound by the Sixth Circuit’s Schuler ruling.",
+   "d": "2026-12-10",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Polymarket, Novig v. Ohio",
+   "dk": [
+    {
+     "ct": "ohsd",
+     "no": "2:26-cv-01502"
+    },
+    {
+     "ct": "ohnd",
+     "no": "1:26-cv-03009"
+    }
+   ]
+  },
+  {
+   "st": "OH",
+   "n": "Ohio et al. v. CFTC",
+   "c": "S.D. Ohio (No. 2:26-cv-01847)",
+   "l": "district",
+   "s": "Twenty-four states challenge the CFTC’s new event contracts rule.",
+   "d": "2026-12-14",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "24 states v. CFTC",
+   "dk": [
+    {
+     "ct": "ohsd",
+     "no": "2:26-cv-01847"
+    }
+   ]
+  },
+  {
+   "st": "KY",
+   "n": "United States v. Kentucky",
+   "c": "E.D. Ky. (No. 3:26-cv-00049)",
+   "l": "district",
+   "s": "U.S. challenges Kentucky’s gambling laws and its HB 757 tax. Argued Dec. 18; under advisement.",
+   "d": "2026-12-18",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "U.S. v. Kentucky",
+   "dk": [
+    {
+     "ct": "kyed",
+     "no": "3:26-cv-00049"
+    }
+   ]
+  },
+  {
+   "st": "KY",
+   "n": "Commonwealth v. KalshiEX (and Polymarket, Robinhood, Webull)",
+   "c": "E.D. Ky. (No. 3:26-cv-00048); Franklin Circuit Court",
+   "l": "district",
+   "s": "A magistrate judge recommended sending the cases back to state court; objections are before Judge Wier.",
+   "d": "2026-11-12",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Kentucky v. platforms",
+   "dk": [
+    {
+     "ct": "kyed",
+     "no": "3:26-cv-00048"
+    }
+   ]
+  },
+  {
+   "st": "KY",
+   "n": "Coalition for Fair Markets v. Kentucky",
+   "c": "Franklin Circuit Court",
+   "l": "state",
+   "s": "Kalshi, Crypto.com and Polymarket challenge the HB 757 tax. Summary judgment briefing done Sept. 21; no ruling.",
+   "d": "2026-09-21",
+   "f": "pending",
+   "u": "https://defirate.com/news/kalshi-crypto-com-polymarket-us-sue-kentucky-prediction-market-tax/",
+   "t": false,
+   "p": "Platforms v. Kentucky"
+  },
+  {
+   "st": "MO",
+   "n": "KalshiEX, Novig, Polymarket, Robinhood v. Hanaway",
+   "c": "E.D. Mo. (coordinated)",
+   "l": "district",
+   "s": "Cases coordinated before Judge Perry; injunction hearing March 24, 2027.",
+   "d": "2026-12-18",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Platforms v. Missouri",
+   "dk": [
+    {
+     "ct": "moed",
+     "no": "4:26-cv-01860"
+    },
+    {
+     "ct": "moed",
+     "no": "4:26-cv-01780"
+    },
+    {
+     "ct": "moed",
+     "no": "4:26-cv-01930"
+    },
+    {
+     "ct": "moed",
+     "no": "4:26-cv-01932"
+    }
+   ]
+  },
+  {
+   "st": "MO",
+   "n": "Crypto.com v. Hanaway (with Underdog)",
+   "c": "W.D. Mo. (No. 4:26-cv-00969)",
+   "l": "district",
+   "s": "Injunction requests fully briefed.",
+   "d": "2026-11-23",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Crypto.com, Underdog v. Missouri",
+   "dk": [
+    {
+     "ct": "mowd",
+     "no": "4:26-cv-00969"
+    },
+    {
+     "ct": "mowd",
+     "no": "2:26-cv-04300"
+    }
+   ]
+  },
+  {
+   "st": "AR",
+   "n": "Arkansas v. KalshiEX; U.S. v. Arkansas; Polymarket, Crypto.com, Novig v. Griffin",
+   "c": "E.D. Ark.; W.D. Ark.",
+   "l": "district",
+   "s": "State’s suit moved to federal court Dec. 8. Platform suits are on hold pending the Eighth Circuit’s Iowa ruling.",
+   "d": "2026-12-22",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Arkansas, U.S., platforms",
+   "dk": [
+    {
+     "ct": "ared",
+     "no": "3:26-cv-00331"
+    },
+    {
+     "ct": "ared",
+     "no": "4:26-cv-01255"
+    },
+    {
+     "ct": "ared",
+     "no": "4:26-cv-01226"
+    },
+    {
+     "ct": "ared",
+     "no": "4:26-cv-01259"
+    },
+    {
+     "ct": "arwd",
+     "no": "1:26-cv-01076"
+    }
+   ]
+  },
+  {
+   "st": "NE",
+   "n": "Nebraska v. Kalshi; v. Crypto.com; v. Underdog",
+   "c": "Lancaster County District Court",
+   "l": "state",
+   "s": "Attorney General Hilgers sued Kalshi on Dec. 11 and Crypto.com and Underdog on Dec. 16.",
+   "d": "2026-12-16",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Nebraska v. platforms"
+  },
+  {
+   "st": "NE",
+   "n": "Crypto.com v. Hilgers; Underdog v. Hilgers",
+   "c": "D. Neb.",
+   "l": "district",
+   "s": "Platforms filed preemption suits Dec. 14.",
+   "d": "2026-12-14",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Platforms v. Nebraska"
+  },
+  {
+   "st": "CA",
+   "n": "People v. KalshiEX",
+   "c": "Sacramento Superior Court; E.D. Cal.",
+   "l": "district",
+   "s": "Attorney General Bonta sued Dec. 2; Kalshi moved the case to federal court Dec. 17. Injunction motion filed Dec. 15.",
+   "d": "2026-12-17",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "California v. Kalshi"
+  },
+  {
+   "st": "CA",
+   "n": "United States v. California; Underdog, Crypto.com v. Bonta",
+   "c": "E.D. Cal.; S.D. Cal.",
+   "l": "district",
+   "s": "U.S. sued California Dec. 21; Underdog and Crypto.com sued Dec. 2–3.",
+   "d": "2026-12-21",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "U.S., platforms v. California",
+   "dk": [
+    {
+     "ct": "casd",
+     "no": "3:26-cv-06858"
+    },
+    {
+     "ct": "casd",
+     "no": "3:26-cv-06846"
+    }
+   ]
+  },
+  {
+   "st": "NM",
+   "n": "United States v. New Mexico; Underdog v. Torrez",
+   "c": "D.N.M.",
+   "l": "district",
+   "s": "Hearing Jan. 28, 2027.",
+   "d": "2026-12-15",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "U.S., Underdog v. New Mexico",
+   "dk": [
+    {
+     "ct": "nmd",
+     "no": "1:26-cv-01912"
+    },
+    {
+     "ct": "nmd",
+     "no": "1:26-cv-02935"
+    }
+   ]
+  },
+  {
+   "st": "LA",
+   "n": "Louisiana v. KalshiEX et al.; U.S. v. Louisiana",
+   "c": "E.D. La. (No. 2:26-cv-02482, consolidated)",
+   "l": "district",
+   "s": "A state judge’s Nov. 12 restraining order hit 10 platforms. After removal, Judge Africk denied all pending restraining orders and ordered new briefing; hearing expected January or February 2027.",
+   "d": "2026-11-21",
+   "f": "split",
+   "u": "https://rg.org/news/prediction-markets/africk-order-louisiana-prediction-market-cases-tro-denied-new-briefing",
+   "t": false,
+   "p": "Louisiana, U.S. v. platforms",
+   "dk": [
+    {
+     "ct": "laed",
+     "no": "2:26-cv-02482"
+    }
+   ]
+  },
+  {
+   "st": "WI",
+   "n": "Underdog v. Kaul; Ludlow v. Kaul; Wisconsin v. platforms",
+   "c": "W.D. Wis.; state court",
+   "l": "district",
+   "s": "Stayed pending the Seventh Circuit.",
+   "d": "2026-12-22",
+   "f": "pending",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Wisconsin and platforms"
+  },
+  {
+   "st": "MT",
+   "n": "KalshiEX v. Knudsen",
+   "c": "D. Mont. (No. 6:26-cv-00028)",
+   "l": "district",
+   "s": "Dismissed by agreement; Montana must give 30 days’ notice before enforcing.",
+   "d": "2026-09-17",
+   "f": "closed",
+   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "t": false,
+   "p": "Kalshi v. Montana",
+   "dk": [
+    {
+     "ct": "mtd",
+     "no": "6:26-cv-00028"
+    }
+   ]
+  },
+  {
+   "st": "RI",
+   "n": "Rhode Island v. KalshiEX",
+   "c": "State court",
+   "l": "state",
+   "s": "State sued in May 2026. No ruling reported.",
+   "d": "",
+   "f": "pending",
+   "u": "",
+   "t": false,
+   "p": "Rhode Island v. Kalshi"
+  }
+ ],
+ "sources": [
+  "https://ticker-tracker.com/legal/litigation-tracker",
+  "https://www.foley.com/sectors/sports/prediction-markets-litigation-tracker-district/",
+  "https://predictionscout.com/research/prediction-market-lawsuit-tracker/",
+  "https://www.covers.com/industry/kalshi-files-supreme-court-petitions-december-16-2026"
+ ]
+}
