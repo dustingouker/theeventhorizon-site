@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "circuitStates": {
   "1": "ME NH MA RI",
   "2": "NY CT VT",
@@ -308,10 +308,10 @@
    "n": "KalshiEX v. Assad (Hendrick)",
    "c": "9th Cir. (No. 25-7516)",
    "l": "circuit",
-   "s": "Ruled for Nevada: sports contracts aren’t swaps and state gaming law isn’t preempted. Rehearing denied Nov. 4; stay of mandate denied Dec. 14.",
-   "d": "2026-12-14",
+   "s": "Ruled for Nevada: sports contracts aren’t swaps and state gaming law isn’t preempted. Rehearing denied Nov. 4; stay of mandate denied Dec. 14; mandate issued Dec. 22. Kalshi has petitioned the Supreme Court.",
+   "d": "2026-12-22",
    "f": "against",
-   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "u": "https://www.courtlistener.com/docket/72237443/241/kalshiex-llc-v-assad-et-al/",
    "t": false,
    "p": "Kalshi v. Nevada",
    "dk": [
@@ -573,10 +573,10 @@
    "n": "Mescalero Apache Tribe v. Kalshi",
    "c": "D.N.M. (No. 2:26-cv-01517)",
    "l": "district",
-   "s": "Injunction granted and motion to dismiss denied: sports contracts are class III gaming under the Indian Gaming Regulatory Act. Kalshi had 14 days to geofence the four tribes’ lands.",
-   "d": "2026-11-23",
+   "s": "Injunction granted and motion to dismiss denied: sports contracts are class III gaming under the Indian Gaming Regulatory Act. Kalshi appealed to the Tenth Circuit Dec. 23, and the district court paused its schedule.",
+   "d": "2026-12-23",
    "f": "against",
-   "u": "https://www.pillsburylaw.com/en/news-and-insights/indian-gaming-prediction-markets-kalshi-sports-betting-tribal-lands.html",
+   "u": "https://www.courtlistener.com/docket/73332277/72/mescalero-apache-tribe-v-kalshi-inc/",
    "t": true,
    "p": "Mescalero Apache and the Pueblos of Isleta, Pojoaque and Sandia v. Kalshi",
    "dk": [
