@@ -19,7 +19,7 @@
     "sb"
    ],
    "nt": "Same definition states fought out of the intelligence bill. Whether it survives in the final NDAA decides whether sports and elections appear in a federal prediction market definition.",
-   "u": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/11244/all-info",
    "lid": 2167272,
    "ls": "https://legiscan.com/US/bill/HB11244/2025",
    "i": "2026-12-08",
@@ -46,7 +46,6 @@
     "pm"
    ],
    "nt": "Introduced weeks before the 119th Congress ends, so effectively a marker for 2027. Bill numbers not yet assigned in our records.",
-   "u": "https://www.lawcommentary.com/articles/aoc-kalshi-polymarket-ban-drug-trial-betting-bill",
    "im": "targeted"
   },
   {
@@ -96,7 +95,7 @@
     "sb"
    ],
    "nt": "Dies with the 119th Congress on Jan. 3, 2027 unless acted on.",
-   "u": "https://brightsideofnews.com/gambling/prediction-markets-bill-hr-9856/",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/9856/all-info",
    "lid": 2156246,
    "ls": "https://legiscan.com/US/bill/HB9856/2025",
    "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9856/all-info",
@@ -124,7 +123,7 @@
     "pm"
    ],
    "nt": "The industry-friendly framework bill. Dies Jan. 3, 2027.",
-   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026",
+   "u": "https://www.congress.gov/bill/119th-congress/senate-bill/4469/all-info",
    "lid": 2147313,
    "ls": "https://legiscan.com/US/bill/SB4469/2025",
    "sl": "https://www.congress.gov/bill/119th-congress/senate-bill/4469/all-info",
@@ -149,7 +148,7 @@
     "pm"
    ],
    "nt": "House bill number not yet captured.",
-   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/8076/all-info",
    "lid": 2138493,
    "ls": "https://legiscan.com/US/bill/HB8076/2025",
    "c": "Oversight And Government Reform",
@@ -175,7 +174,7 @@
     "pm"
    ],
    "nt": "Bill numbers not yet captured.",
-   "u": "https://www.marketswiki.com/wiki/The_Prediction_Market_Act_of_2026",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/8123/all-info",
    "lid": 2138981,
    "ls": "https://legiscan.com/US/bill/HB8123/2025",
    "c": "Agriculture",
@@ -203,7 +202,7 @@
     "sb"
    ],
    "nt": "States, led by Pennsylvania regulators, warned the definition could be read as federal blessing of sports and election contracts. The same language then surfaced in the NDAA. Dies Jan. 3, 2027 unless enacted.",
-   "u": "https://www.legalsportsreport.com/290663/prediction-market-definition-removed-from-one-unrelated-federal-bill-pops-up-in-another/",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/9624/all-info",
    "sp": "Rep. Rick Crawford (R-AR); Senate version Sen. Tom Cotton (R-AR)",
    "c": "House and Senate Intelligence committees (reported)",
    "lid": 2155637,
@@ -237,7 +236,7 @@
     "sb"
    ],
    "nt": "The Legislature adjourns Dec. 18 and bills do not carry over. Expect a 2027 refile.",
-   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/",
+   "u": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1252",
    "lid": 2166929,
    "ls": "https://legiscan.com/MI/bill/SB1252/2025",
    "sl": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1252",
@@ -266,7 +265,7 @@
     "sb"
    ],
    "nt": "New York's 2025–26 session ends Dec. 31, so this version dies. Asm. Pamela Hunter has prefiled the Assembly version for 2027 (A 161).",
-   "u": "https://sbcamericas.com/2026/11/25/ny-or-prediction-markets-taxes/",
+   "u": "https://www.nysenate.gov/legislation/bills/2025/S10748",
    "lid": 2164468,
    "ls": "https://legiscan.com/NY/bill/S10748/2025",
    "sl": "https://www.nysenate.gov/legislation/bills/2025/S10748",
@@ -346,7 +345,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.nysenate.gov/legislation/bills/2025/A9251",
    "lid": 2051964,
    "ls": "https://legiscan.com/NY/bill/A09251/2025",
    "ld": "2026-08-17",
@@ -375,9 +374,10 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "im": "targeted",
-   "nt": "Part of a wave of state copies of the federal insider-trading bills, aimed at lawmakers and their staff rather than the platforms."
+   "nt": "Part of a wave of state copies of the federal insider-trading bills, aimed at lawmakers and their staff rather than the platforms.",
+   "sl": "https://www.nysenate.gov/legislation/bills/2025/S10410",
+   "u": "https://www.nysenate.gov/legislation/bills/2025/S10410"
   },
   {
    "j": "NJ",
@@ -397,7 +397,7 @@
     "sb"
    ],
    "nt": "New Jersey runs a two-year session, so this stays alive in 2027.",
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.njleg.state.nj.us/bill-search/2026/A4689",
    "lid": 2131673,
    "ls": "https://legiscan.com/NJ/bill/A4689/2026",
    "sl": "https://www.njleg.state.nj.us/bill-search/2026/A4689",
@@ -425,7 +425,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.njleg.state.nj.us/bill-search/2026/A5336",
    "lid": 2154532,
    "ls": "https://legiscan.com/NJ/bill/A5336/2026",
    "sl": "https://www.njleg.state.nj.us/bill-search/2026/A5336",
@@ -455,7 +455,7 @@
     "pm",
     "sb"
    ],
-   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/",
+   "u": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3019&GAID=18&DocTypeID=SB&LegId=165557&SessionID=114",
    "lid": 2102117,
    "ld": "2026-06-30",
    "i": "2026-01-29",
@@ -482,7 +482,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5059&GAID=18&DocTypeID=HB&LegId=166546&SessionID=114",
    "lid": 2107526,
    "ls": "https://legiscan.com/IL/bill/HB5059/2025",
    "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5059&GAID=18&DocTypeID=HB&LegId=166546&SessionID=114",
@@ -509,7 +509,7 @@
     "pm",
     "sb"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5142&GAID=18&DocTypeID=HB&LegId=166744&SessionID=114",
    "lid": 2108558,
    "ls": "https://legiscan.com/IL/bill/HB5142/2025",
    "sl": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5142&GAID=18&DocTypeID=HB&LegId=166744&SessionID=114",
@@ -536,7 +536,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://apps.legislature.ky.gov/record/26RS/hb757.html",
    "lid": 2124229,
    "ls": "https://legiscan.com/KY/bill/HB757/2026",
    "sl": "https://apps.legislature.ky.gov/record/26RS/hb757.html",
@@ -564,7 +564,7 @@
     "pm",
     "sb"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://apps.legislature.ky.gov/record/26RS/hb904.html",
    "lid": 2129364,
    "ls": "https://legiscan.com/KY/bill/HB904/2026",
    "sl": "https://apps.legislature.ky.gov/record/26RS/hb904.html",
@@ -592,7 +592,7 @@
     "pm"
    ],
    "nt": "The model other states (Oregon, Colorado) say they will copy in 2027.",
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.ncleg.gov/BillLookUp/2025/S257",
    "lid": 1996111,
    "ls": "https://legiscan.com/NC/bill/S257/2025",
    "ld": "2026-07-07",
@@ -617,7 +617,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.ncleg.gov/BillLookUp/2025/H1171",
    "lid": 2147127,
    "ls": "https://legiscan.com/NC/bill/H1171/2025",
    "ld": "2026-05-04",
@@ -643,7 +643,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3432/",
    "lid": 2026174,
    "ls": "https://legiscan.com/MN/bill/SF3432/2025",
    "sl": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3432/",
@@ -669,7 +669,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4240/",
    "lid": 2132982,
    "ls": "https://legiscan.com/MN/bill/HF4240/2025",
    "sl": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4240/",
@@ -695,7 +695,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1992&ga=114",
    "lid": 2089777,
    "ls": "https://legiscan.com/TN/bill/SB1992/2025",
    "sl": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1992&ga=114",
@@ -723,7 +723,7 @@
     "pm",
     "sb"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB05229&which_year=2026",
    "lid": 2118439,
    "ls": "https://legiscan.com/CT/bill/HB05229/2026",
    "ld": "2026-05-19",
@@ -755,7 +755,7 @@
     "sb"
    ],
    "nt": "Dies when the 136th General Assembly ends. DeMora says he will refile in 2027.",
-   "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/",
+   "u": "https://www.legislature.ohio.gov/legislation/136/sb430",
    "lid": 2145879,
    "ls": "https://legiscan.com/OH/bill/SB430/2025",
    "sl": "https://www.legislature.ohio.gov/legislation/136/sb430",
@@ -779,7 +779,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/",
+   "u": "https://www.legislature.ohio.gov/legislation/136/sb479",
    "lid": 2160318,
    "ls": "https://legiscan.com/OH/bill/SB479/2025",
    "sl": "https://www.legislature.ohio.gov/legislation/136/sb479",
@@ -802,7 +802,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.legislature.ohio.gov/legislation/136/hb887",
    "lid": 2149468,
    "ls": "https://legiscan.com/OH/bill/HB887/2025",
    "sl": "https://www.legislature.ohio.gov/legislation/136/hb887",
@@ -857,7 +857,7 @@
     "pm",
     "sb"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://lis.virginia.gov/bill-details/20261/HB271",
    "lid": 2069903,
    "ls": "https://legiscan.com/VA/bill/HB271/2026",
    "sl": "https://lis.virginia.gov/bill-details/20261/HB271",
@@ -886,7 +886,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.palegis.us/legislation/bills/2025/hb2497",
    "lid": 2148504,
    "ls": "https://legiscan.com/PA/bill/HB2497/2025",
    "sl": "https://www.palegis.us/legislation/bills/2025/hb2497",
@@ -912,7 +912,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.palegis.us/legislation/bills/2025/hb2711",
    "lid": 2156209,
    "ls": "https://legiscan.com/PA/bill/HB2711/2025",
    "sl": "https://www.palegis.us/legislation/bills/2025/hb2711",
@@ -938,7 +938,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2198&year=2026",
    "ld": "2026-03-10",
    "sp": "Rep. Scot Matayoshi (D) and 15 House Democrats",
    "nt": "A legislative gaming working group reports before the 2027 session, so expect the issue back.",
@@ -965,7 +965,7 @@
     "pm",
     "sb"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
+   "u": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2617",
    "lid": 2121694,
    "ls": "https://legiscan.com/CA/bill/AB2617/2025",
    "sl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2617",
@@ -992,9 +992,10 @@
    "tp": [
     "pm"
    ],
-   "u": "https://www.ncsl.org/financial-services/prediction-markets-2026-state-legislation",
    "im": "market",
-   "nt": "An early attempt to make platforms get a state permit and pay state taxes even though they're federally regulated."
+   "nt": "An early attempt to make platforms get a state permit and pay state taxes even though they're federally regulated.",
+   "sl": "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=SF2085",
+   "u": "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=SF2085"
   },
   {
    "j": "US",
@@ -2705,7 +2706,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://defirate.com/news/united-states-senate-passes-amended-death-bets-act/",
+   "u": "https://www.congress.gov/bill/119th-congress/senate-bill/4035/all-info",
    "nt": "The first prediction market bill to pass either chamber. Now in the House, where the companion is H.R. 7942. Dies Jan. 3, 2027 unless the House acts.",
    "lid": 2132278,
    "i": "2026-03-10",
@@ -2730,7 +2731,7 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/7942/all-info",
    "lid": 2134705,
    "i": "2026-03-16",
    "c": "Subcommittee on Commodity Markets, Digital Assets, and Rural Development",
@@ -2784,8 +2785,9 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
-   "nt": "House companion of Murphy's BETS OFF Act."
+   "nt": "House companion of Murphy's BETS OFF Act.",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/7955/all-info",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/7955/all-info"
   },
   {
    "j": "US",
@@ -2806,7 +2808,7 @@
     "pm",
     "sb"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/7477/all-info",
    "lid": 2113857,
    "i": "2026-02-10",
    "c": "Subcommittee on General Farm Commodities, Risk Management, and Credit",
@@ -2832,8 +2834,9 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
-   "nt": "Sen. Ruben Gallego (D-AZ) has announced a Senate version that has not been filed."
+   "nt": "Sen. Ruben Gallego (D-AZ) has announced a Senate version that has not been filed.",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/10125/all-info",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/10125/all-info"
   },
   {
    "j": "US",
@@ -2853,8 +2856,9 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
-   "nt": "A narrow bill prompted by trading around military and national security events."
+   "nt": "A narrow bill prompted by trading around military and national security events.",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/10137/all-info",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/10137/all-info"
   },
   {
    "j": "US",
@@ -2874,8 +2878,9 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
-   "nt": "Includes families and all three branches, and makes violators give up their profits."
+   "nt": "Includes families and all three branches, and makes violators give up their profits.",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/9429/all-info",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/9429/all-info"
   },
   {
    "j": "US",
@@ -2895,8 +2900,9 @@
    "tp": [
     "pm"
    ],
-   "u": "https://mickbransfield.com/2026/02/28/prediction-market-2026-legislation-tracker/",
-   "nt": "Got a floor vote, which most of these bills never do, and lost. That vote shows how far Congress is from passing an officials' trading ban."
+   "nt": "Got a floor vote, which most of these bills never do, and lost. That vote shows how far Congress is from passing an officials' trading ban.",
+   "sl": "https://www.congress.gov/bill/119th-congress/house-bill/11236/all-info",
+   "u": "https://www.congress.gov/bill/119th-congress/house-bill/11236/all-info"
   },
   {
    "j": "MO",
@@ -2998,50 +3004,43 @@
    "j": "US",
    "h": "Cruz bill on state authority",
    "w": "Sen. Ted Cruz (R-TX), Senate Commerce chair",
-   "p": "Would stop federally regulated markets from offering gambling-type event contracts, including sports, unless a state or tribe authorizes them. Announced for after the midterms.",
-   "u": "https://news.bgov.com/securities-law/cruz-bill-would-allow-state-jurisdiction-over-prediction-markets"
+   "p": "Would stop federally regulated markets from offering gambling-type event contracts, including sports, unless a state or tribe authorizes them. Announced for after the midterms."
   },
   {
    "j": "OR",
    "h": "Prediction market tax",
    "w": "Senate Majority Leader Anthony Broadman (D), Rep. Lisa Fragala (D)",
-   "p": "A tax of about 8% modeled on North Carolina's, aimed at wildfire costs, plus possible penalties for manipulating a market you trade on. Session opens Jan. 19.",
-   "u": "https://sbcamericas.com/2026/11/25/ny-or-prediction-markets-taxes/"
+   "p": "A tax of about 8% modeled on North Carolina's, aimed at wildfire costs, plus possible penalties for manipulating a market you trade on. Session opens Jan. 19."
   },
   {
    "j": "CO",
    "h": "Prediction market tax",
    "w": "Sen. Matt Ball",
-   "p": "Plans a 2027 bill that may copy North Carolina's 6% tax.",
-   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/"
+   "p": "Plans a 2027 bill that may copy North Carolina's 6% tax."
   },
   {
    "j": "SC",
    "h": "Prediction market tax and protections",
    "w": "Rep. Heath Sessions (R)",
-   "p": "A tax on federally regulated operators with age limits and other protections, filed alongside a bill to legalize sports betting at 18% to 18.5%.",
-   "u": "https://www.covers.com/industry/south-carolina-lawmaker-eyes-sports-betting-legalization-prediction-market-tax-in-2027-dec-15-2026"
+   "p": "A tax on federally regulated operators with age limits and other protections, filed alongside a bill to legalize sports betting at 18% to 18.5%."
   },
   {
    "j": "OH",
    "h": "Refiling SB 430 and SB 479",
    "w": "Sen. Bill DeMora (D)",
-   "p": "Says he will bring back his sports-contract licensing and election betting bills when the new General Assembly opens in January.",
-   "u": "https://sbcamericas.com/2026/11/03/ohio-senator-prediction-markets-bill/"
+   "p": "Says he will bring back his sports-contract licensing and election betting bills when the new General Assembly opens in January."
   },
   {
    "j": "MI",
    "h": "Refiling SB 1252",
    "w": "Sen. Jeff Irwin (D)",
-   "p": "Michigan bills do not carry over past Dec. 18, so the sports-betting definition bill needs a new number in 2027.",
-   "u": "https://sbcamericas.com/2026/12/11/michigan-prediction-markets-bill/"
+   "p": "Michigan bills do not carry over past Dec. 18, so the sports-betting definition bill needs a new number in 2027."
   },
   {
    "j": "HI",
    "h": "Return of the prediction market ban",
    "w": "Rep. Scot Matayoshi (D); gaming working group co-chaired by Sen. Lynn DeCoite (D)",
-   "p": "HB 2198 passed the House 49-0 in 2026 but died in the Senate. A legislative working group on gaming reports before the 2027 session.",
-   "u": "https://www.civilbeat.org/2026/11/beth-fukumoto-hawaii-legislature-gambling/"
+   "p": "HB 2198 passed the House 49-0 in 2026 but died in the Senate. A legislative working group on gaming reports before the 2027 session."
   }
  ]
 }
