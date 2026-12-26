@@ -1319,7 +1319,7 @@
    "s": "State’s suit moved to federal court Dec. 8. Platform suits are on hold pending the Eighth Circuit’s Iowa ruling.",
    "d": "2026-12-22",
    "f": "pending",
-   "u": "https://ticker-tracker.com/legal/litigation-tracker",
+   "u": "https://arkansasag.gov/news-release/attorney-general-griffin-sues-prediction-market-kalshi-for-providing-illegal-gambling-platform-in-arkansas/",
    "t": false,
    "p": "Arkansas, U.S., platforms",
    "dk": [
@@ -1353,9 +1353,10 @@
    "s": "Attorney General Hilgers sued Kalshi on Dec. 11 and Crypto.com and Underdog on Dec. 16.",
    "d": "2026-12-16",
    "f": "pending",
-   "u": "https://ago.nebraska.gov/sites/default/files/doc/crypto%20release.pdf",
+   "u": "https://ago.nebraska.gov/news/attorney-general-hilgers-sues-kalshi-stop-illegal-online-gambling-nebraska",
    "t": false,
-   "p": "Nebraska v. platforms"
+   "p": "Nebraska v. platforms",
+   "u2": "https://ago.nebraska.gov/attorney-general-hilgers-sues-two-more-prediction-markets-stop-illegal-online-gambling-nebraska"
   },
   {
    "st": "NE",
