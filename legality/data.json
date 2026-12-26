@@ -48,9 +48,8 @@
  },
  "sources": {
   "pm": [
-   "https://www.covers.com/industry/kalshi-files-supreme-court-petitions-december-16-2026",
-   "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts",
-   "https://predictionscout.com/research/prediction-market-lawsuit-tracker/"
+   "https://www.courtlistener.com/",
+   "https://www.supremecourt.gov/docket/docket.aspx"
   ],
   "sb": [
    "https://www.gamingtoday.com/states/"
@@ -112,7 +111,7 @@
    "pm": {
     "s": "fight",
     "n": "The attorney general sued Kalshi in state court in November 2026. The U.S. and CFTC sued Arkansas, arguing federal law preempts state enforcement.",
-    "u": "https://theblock.co/news/regulation/2026-11-05-arkansas-sues-kalshi-434407"
+    "u": "https://arkansasag.gov/news-release/attorney-general-griffin-sues-prediction-market-kalshi-for-providing-illegal-gambling-platform-in-arkansas/"
    },
    "sw": {
     "s": "enforce",
@@ -131,7 +130,14 @@
    },
    "pm": {
     "s": "shield",
-    "n": "A federal injunction blocked the state’s criminal case against a CFTC-registered platform. Kalshi’s suit against the Department of Gaming is on appeal at the Ninth Circuit."
+    "n": "A federal injunction blocked the state’s criminal case against a CFTC-registered platform. Kalshi’s suit against the Department of Gaming is on appeal at the Ninth Circuit.",
+    "u": "https://www.courtlistener.com/docket/73585802/commodity-futures-trading-commission-et-al-v-johnson-et-al/",
+    "eh": [
+     [
+      "2026-03-17",
+      "https://www.theeventhorizon.news/p/news-arizona-ag-files-criminal-charges-kalshi"
+     ]
+    ]
    },
    "sw": {
     "s": "enforce",
@@ -152,7 +158,17 @@
    "pm": {
     "s": "fight",
     "n": "Attorney General Bonta sued Kalshi on Dec. 2, 2026, the 14th state to sue, and the U.S. sued California on Dec. 21. A federal injunction bars Kalshi’s sports contracts on the lands of the tribes suing it, but not statewide.",
-    "u": "https://oag.ca.gov/node/633691"
+    "u": "https://oag.ca.gov/node/633691",
+    "eh": [
+     [
+      "2025-07-24",
+      "https://www.theeventhorizon.news/p/analyzing-tribes-vs-kalshi"
+     ],
+     [
+      "2025-07-23",
+      "https://www.theeventhorizon.news/p/three-tribes-sue-kalshi-and-robinhood"
+     ]
+    ]
    },
    "sw": {
     "s": "banned",
@@ -190,7 +206,14 @@
    },
    "pm": {
     "s": "fight",
-    "n": "The state sued Kalshi in August 2026; Kalshi’s Second Circuit appeal is pending. A 2026 law (HB 5229) also addresses prediction markets."
+    "n": "The state sued Kalshi in August 2026; Kalshi’s Second Circuit appeal is pending. A 2026 law (HB 5229) also addresses prediction markets.",
+    "u": "https://www.courtlistener.com/docket/73133778/usa-v-state-of-connecticut/",
+    "eh": [
+     [
+      "2026-08-27",
+      "https://www.theeventhorizon.news/p/connecticut-sues-kalshi"
+     ]
+    ]
    },
    "sw": {
     "s": "banned",
@@ -249,7 +272,13 @@
    "pm": {
     "s": "fight",
     "n": "The Seminole Tribe sued DraftKings over DraftKings Predictions and other products, and Florida’s attorney general has asked to join on the tribe’s side.",
-    "u": "https://rg.org/news/gambling-industry/florida-attorney-general-intervene-seminole-tribe-draftkings-predictions-lawsuit"
+    "u": "https://www.courtlistener.com/docket/75094358/the-seminole-tribe-of-florida-v-draftkings-inc-et-al/",
+    "eh": [
+     [
+      "2026-10-09",
+      "https://www.theeventhorizon.news/p/seminoles-sue-draftkings-nfl-aga-scotus-briefs"
+     ]
+    ]
    },
    "sw": {
     "s": "enforce",
@@ -305,7 +334,8 @@
    },
    "pm": {
     "s": "fight",
-    "n": "Kalshi sued to stop Iowa from enforcing and lost; its Eighth Circuit appeal is pending."
+    "n": "Kalshi sued to stop Iowa from enforcing and lost; its Eighth Circuit appeal is pending.",
+    "u": "https://www.courtlistener.com/docket/74814423/kalshiex-llc-v-brenna-bird/"
    },
    "sw": {
     "s": "enforce",
@@ -343,7 +373,14 @@
    },
    "pm": {
     "s": "shield",
-    "n": "A federal judge partly blocked the state’s new rules in October 2026, and its prediction market tax (SB 3019) was blocked on Oct. 30. Illinois has appealed."
+    "n": "A federal judge partly blocked the state’s new rules in October 2026, and its prediction market tax (SB 3019) was blocked on Oct. 30. Illinois has appealed.",
+    "u": "https://www.courtlistener.com/docket/75066415/coinbase-financial-markets-inc-v-kwame-raoul/",
+    "eh": [
+     [
+      "2026-04-02",
+      "https://www.theeventhorizon.news/p/doj-cftc-sue-illinois-over-prediction"
+     ]
+    ]
    },
    "sw": {
     "s": "enforce",
@@ -440,7 +477,17 @@
    "pm": {
     "s": "blocked",
     "n": "Injunction in force: on Dec. 14, 2026, the Supreme Judicial Court unanimously upheld the order barring Kalshi’s sports contracts without a state license and lifted the stay. Kalshi appears to have until about Jan. 13, 2027 to block Massachusetts users; we haven’t confirmed it has stopped yet.",
-    "u": "https://www.mass.gov/news/ag-campbell-issues-statement-after-sjc-upholds-order-temporarily-blocking-kalshi-from-offering-unlawful-sports-wagers-in-massachusetts"
+    "u": "https://www.mass.gov/news/ag-campbell-issues-statement-after-sjc-upholds-order-temporarily-blocking-kalshi-from-offering-unlawful-sports-wagers-in-massachusetts",
+    "eh": [
+     [
+      "2025-10-28",
+      "https://www.theeventhorizon.news/p/federal-court-sends-massachusetts-case-back"
+     ],
+     [
+      "2025-09-12",
+      "https://www.theeventhorizon.news/p/the-closing-bell-massachusetts-ag-sues-kalshi"
+     ]
+    ]
    },
    "sw": {
     "s": "none",
@@ -460,7 +507,18 @@
    },
    "pm": {
     "s": "fight",
-    "n": "The Fourth Circuit upheld the denial of Kalshi’s injunction on Nov. 17, 2026, so the state can enforce. Baltimore has sued Kalshi and Polymarket."
+    "n": "The Fourth Circuit upheld the denial of Kalshi’s injunction on Nov. 17, 2026, so the state can enforce. Baltimore has sued Kalshi and Polymarket.",
+    "u": "https://www.courtlistener.com/docket/74661421/city-of-baltimore-v-qcx-llc/",
+    "eh": [
+     [
+      "2025-06-09",
+      "https://www.theeventhorizon.news/p/kalshis-maryland-fight"
+     ],
+     [
+      "2025-04-22",
+      "https://www.theeventhorizon.news/p/kalshi-files-suit-against-maryland"
+     ]
+    ]
    },
    "sw": {
     "s": "enforce",
@@ -500,7 +558,13 @@
    "pm": {
     "s": "blocked",
     "n": "Sports contracts are blocked. Attorney General Nessel won restraining orders against Kalshi on June 29 and Sept. 2, 2026, and on Dec. 5 the Sixth Circuit upheld the denial of Robinhood’s and Polymarket’s requests to block the state.",
-    "u": "https://www.michigan.gov/ag/news/press-releases/2026/09/02/ag-nessel-secures-second-order-halting-unlawful-kalshi-sports-wagers-in-michigan"
+    "u": "https://www.michigan.gov/ag/news/press-releases/2026/09/02/ag-nessel-secures-second-order-halting-unlawful-kalshi-sports-wagers-in-michigan",
+    "eh": [
+     [
+      "2026-06-29",
+      "https://www.theeventhorizon.news/p/michigan-court-orders-kalshi-to-stop-sports-events"
+     ]
+    ]
    },
    "sw": {
     "s": "enforce",
@@ -520,7 +584,8 @@
    },
    "pm": {
     "s": "shield",
-    "n": "A 2026 law bans prediction markets, but a federal court has barred enforcement against Kalshi while the case proceeds."
+    "n": "A 2026 law bans prediction markets, but a federal court has barred enforcement against Kalshi while the case proceeds.",
+    "u": "https://www.courtlistener.com/docket/74832611/united-states-v-state-of-minnesota/"
    },
    "sw": {
     "s": "enforce",
@@ -599,7 +664,13 @@
    "pm": {
     "s": "legal",
     "n": "Legal by state law. The 2026 budget (SB 257, signed July 7) recognizes the CFTC’s exclusive federal authority over prediction markets, so CFTC-registered platforms can operate in North Carolina without a state gaming license. A 6% tax on their North Carolina trading-fee revenue starts Jan. 1, 2027.",
-    "u": "https://www.ncleg.gov/BillLookUp/2025/S257"
+    "u": "https://www.ncleg.gov/BillLookUp/2025/S257",
+    "eh": [
+     [
+      "2026-07-07",
+      "https://www.theeventhorizon.news/p/north-carolinas-prediction-market-budget-process-unserious"
+     ]
+    ]
    },
    "sw": {
     "s": "none",
@@ -639,7 +710,7 @@
    "pm": {
     "s": "fight",
     "n": "Attorney General Hilgers sued Kalshi on Dec. 11, 2026, and Crypto.com and Underdog on Dec. 16. Crypto.com and Underdog have sued in federal court to block him.",
-    "u": "https://ticker-tracker.com/legal/litigation-tracker"
+    "u": "https://ago.nebraska.gov/news/attorney-general-hilgers-sues-kalshi-stop-illegal-online-gambling-nebraska"
    },
    "sw": {
     "s": "none",
@@ -678,7 +749,21 @@
    "pm": {
     "s": "shield",
     "n": "The Third Circuit ruled for Kalshi on April 6, 2026, so the state cannot enforce its sports betting law against Kalshi. New Jersey has asked the Supreme Court to take the case.",
-    "u": "https://www.covers.com/industry/kalshi-files-supreme-court-petitions-december-16-2026"
+    "u": "https://www.courtlistener.com/docket/70317348/kalshiex-llc-v-mary-jo-flaherty/",
+    "eh": [
+     [
+      "2026-12-23",
+      "https://www.theeventhorizon.news/p/scotus-to-consider-prediction-markets"
+     ],
+     [
+      "2026-10-08",
+      "https://www.theeventhorizon.news/p/39-states-side-with-new-jersey-against-prediction-markets"
+     ],
+     [
+      "2026-09-03",
+      "https://www.theeventhorizon.news/p/four-questions-and-answers-about-nj-kalshi-scotus"
+     ]
+    ]
    },
    "sw": {
     "s": "banned",
@@ -699,7 +784,7 @@
    "pm": {
     "s": "fight",
     "n": "The state sued Kalshi in June 2026. A federal injunction from Nov. 23 bars Kalshi’s sports contracts on four tribes’ lands, but not statewide. The U.S. suit against New Mexico has a hearing Jan. 28, 2027.",
-    "u": "https://sourcenm.com/2026/11/24/federal-judge-orders-kalshi-to-stop-allowing-sports-gambling-on-some-new-mexico-tribal-lands/"
+    "u": "https://www.courtlistener.com/docket/73332277/72/mescalero-apache-tribe-v-kalshi-inc/"
    },
    "sw": {
     "s": "none",
@@ -720,7 +805,21 @@
    "pm": {
     "s": "blocked",
     "n": "Sports contracts are blocked. The Ninth Circuit ruled against Kalshi on Aug. 28, 2026, and the state has suits against Kalshi and Polymarket. Kalshi has asked the Supreme Court to send the case back.",
-    "u": "https://www.theblock.co/news/regulation/2026-08-28-ninth-circuit-deals-blow-to-kalshi-in-nevada-sports-betting-fight-challenging-cftcs-exclusive-jurisdiction-claim-413046"
+    "u": "https://www.courtlistener.com/docket/72237443/241/kalshiex-llc-v-assad-et-al/",
+    "eh": [
+     [
+      "2026-12-23",
+      "https://www.theeventhorizon.news/p/scotus-to-consider-prediction-markets"
+     ],
+     [
+      "2026-12-16",
+      "https://www.theeventhorizon.news/p/kalshi-scotus-brief"
+     ],
+     [
+      "2026-12-03",
+      "https://www.theeventhorizon.news/p/kalshi-needs-scotus-to-take-its-case"
+     ]
+    ]
    },
    "sw": {
     "s": "enforce",
@@ -740,7 +839,14 @@
    },
    "pm": {
     "s": "fight",
-    "n": "The attorney general sued Kalshi (July 2026) and Polymarket (September 2026). A partial restraining order bars sports contracts for New York users under 21; the injunction hearing is Jan. 8, 2027."
+    "n": "The attorney general sued Kalshi (July 2026) and Polymarket (September 2026). A partial restraining order bars sports contracts for New York users under 21; the injunction hearing is Jan. 8, 2027.",
+    "u": "https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-secure-court-order-banning-kalshi",
+    "eh": [
+     [
+      "2026-07-31",
+      "https://www.theeventhorizon.news/p/new-york-ag-sues-kalshi-in-state-court"
+     ]
+    ]
    },
    "sw": {
     "s": "banned",
@@ -760,7 +866,18 @@
    },
    "pm": {
     "s": "fight",
-    "n": "The Sixth Circuit ruled against Kalshi on Sept. 25, 2026, and denied rehearing on Dec. 1. The Casino Control Commission sent cease-and-desist letters to 10 platforms on Oct. 2."
+    "n": "The Sixth Circuit ruled against Kalshi on Sept. 25, 2026, and denied rehearing on Dec. 1. The Casino Control Commission sent cease-and-desist letters to 10 platforms on Oct. 2.",
+    "u": "https://www.courtlistener.com/docket/72451572/kalshiex-llc-v-matthew-schuler/",
+    "eh": [
+     [
+      "2026-12-15",
+      "https://www.theeventhorizon.news/p/states-sue-cftc"
+     ],
+     [
+      "2026-10-21",
+      "https://www.theeventhorizon.news/p/ohio-vs-prediction-markets-escalates"
+     ]
+    ]
    },
    "sw": {
     "s": "enforce",
@@ -836,7 +953,14 @@
    },
    "pm": {
     "s": "fight",
-    "n": "The state sued Kalshi in May 2026."
+    "n": "The state sued Kalshi in May 2026.",
+    "u": "https://riag.ri.gov/press-releases/attorney-general-neronha-sues-kalshi-and-polymarket-unlawfully-conducting-sports",
+    "eh": [
+     [
+      "2026-05-22",
+      "https://www.theeventhorizon.news/p/rhode-island-attorney-general-sues-kalshi-polymarket"
+     ]
+    ]
    },
    "sw": {
     "s": "none",
@@ -894,7 +1018,14 @@
    },
    "pm": {
     "s": "fight",
-    "n": "The Sixth Circuit vacated Kalshi’s injunction on Sept. 25, 2026, so the state can enforce. A 2026 law bars influencing an event you hold a contract on."
+    "n": "The Sixth Circuit vacated Kalshi’s injunction on Sept. 25, 2026, so the state can enforce. A 2026 law bars influencing an event you hold a contract on.",
+    "u": "https://www.courtlistener.com/docket/72811702/kalshiex-llc-v-william-orgel/",
+    "eh": [
+     [
+      "2026-01-12",
+      "https://www.theeventhorizon.news/p/tennessee-regulator-tells-prediction-markets"
+     ]
+    ]
    },
    "sw": {
     "s": "banned",
@@ -933,7 +1064,22 @@
    },
    "pm": {
     "s": "fight",
-    "n": "A federal court ruled for Utah, and Kalshi’s Tenth Circuit appeal is fully briefed. The court refused the U.S. a restraining order against Utah on Dec. 5. Criminal charges against Kalshi were dismissed without prejudice on Nov. 24."
+    "n": "A federal court ruled for Utah, and Kalshi’s Tenth Circuit appeal is fully briefed. The court refused the U.S. a restraining order against Utah on Dec. 5. Kalshi has geofenced Utah; the state moved Nov. 24 to drop its criminal charges without prejudice and says it will refile if Kalshi returns.",
+    "u": "https://www.courtlistener.com/docket/75022786/united-states-of-america-v-state-of-utah/",
+    "eh": [
+     [
+      "2026-11-20",
+      "https://www.theeventhorizon.news/p/kalshi-utah-and-playing-chicken-with-states"
+     ],
+     [
+      "2026-10-28",
+      "https://www.theeventhorizon.news/p/utah-files-criminal-charges-kalshi"
+     ],
+     [
+      "2026-02-24",
+      "https://www.theeventhorizon.news/p/news-kalshi-sues-utah-in-federal-court"
+     ]
+    ]
    },
    "sw": {
     "s": "enforce",
@@ -992,7 +1138,13 @@
    "pm": {
     "s": "blocked",
     "n": "Sports and election contracts are blocked. A King County judge granted the state a preliminary injunction against Kalshi on July 21, 2026.",
-    "u": "https://opb.org/article/2026/08/14/kalshi-ordered-sharply-curtail-operations-washington-state"
+    "u": "https://www.atg.wa.gov/news/news-releases/judge-orders-kalshi-cease-numerous-washington-operations",
+    "eh": [
+     [
+      "2026-03-27",
+      "https://www.theeventhorizon.news/p/washington-attorney-general-sues-kalshi"
+     ]
+    ]
    },
    "sw": {
     "s": "banned",
@@ -1012,7 +1164,14 @@
    },
    "pm": {
     "s": "fight",
-    "n": "The state sued Kalshi, Polymarket and Crypto.com in April 2026. The Seventh Circuit hears the U.S. appeal on Feb. 16, 2027. The Ho-Chunk Nation’s suit against Kalshi is also on appeal."
+    "n": "The state sued Kalshi, Polymarket and Crypto.com in April 2026. The Seventh Circuit hears the U.S. appeal on Feb. 16, 2027. The Ho-Chunk Nation’s suit against Kalshi is also on appeal.",
+    "u": "https://www.courtlistener.com/docket/74220800/usa-v-state-of-wisconsin/",
+    "eh": [
+     [
+      "2026-07-22",
+      "https://www.theeventhorizon.news/p/wisconsin-warns-election-bettors"
+     ]
+    ]
    },
    "sw": {
     "s": "none",

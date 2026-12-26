@@ -155,6 +155,16 @@ def courtlistener(ct, no, st):
     return {"url": st["url"], "last": last}, new
 
 
+# Sources we replace with the case's own docket once we have it.
+SECONDARY = ("ticker-tracker.com", "foley.com", "predictionscout.com", "covers.com", "theblock.co", "defirate.com",
+             "newsfromthestates.com", "rg.org", "cointelegraph.com")
+
+
+def secondary(u):
+    host = urllib.parse.urlparse(u).netloc.lower() if u else ""
+    return not u or any(host == h or host.endswith("." + h) for h in SECONDARY)
+
+
 def main():
     if not TOKEN:
         print("::warning::COURTLISTENER_TOKEN is not set; checking Supreme Court dockets only.")
@@ -195,12 +205,33 @@ def main():
             if info.get("url") and dk.get("url") != info["url"]:
                 dk["url"] = info["url"]
                 changed += 1
+            # cite the court record instead of another tracker or news story
+            if dk.get("url") and secondary(c.get("u", "")):
+                c["u"] = dk["url"]
+                changed += 1
             if info.get("last") and info["last"] > (c.get("da") or ""):
                 c["da"] = info["last"]
                 changed += 1
             if new:
                 report.append((c, dk, new))
             print(f"{k}: {len(new)} new", flush=True)
+    # Legality map: a state still citing a tracker or news story gets its newest case's court record instead
+    LEGAL = DATA.parent.parent / "legality" / "data.json"
+    if LEGAL.exists():
+        legal = json.loads(LEGAL.read_text())
+        lchanged = 0
+        for j, v in legal["states"].items():
+            pm = v.get("pm", {})
+            if pm.get("s") == "none" or not secondary(pm.get("u", "")):
+                continue
+            cs = sorted((c for c in data["cases"] if c["st"] == j and not secondary(c.get("u", ""))),
+                        key=lambda c: c.get("d", ""), reverse=True)
+            if cs:
+                pm["u"] = cs[0]["u"]
+                lchanged += 1
+        if lchanged:
+            LEGAL.write_text(json.dumps(legal, indent=1, ensure_ascii=False) + "\n")
+            print(f"legality map: {lchanged} state sources now cite court records")
     keyn = sum(1 for _, _, new in report for e in new if KEY.search(e["text"]))
     if changed:
         data["checked"] = time.strftime("%Y-%m-%d")
