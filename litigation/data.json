@@ -602,13 +602,16 @@
    "dk": [
     {
      "ct": "ca7",
-     "no": "26-8020"
+     "no": "26-8020",
+     "url": "https://www.courtlistener.com/docket/74837057/kalshi-inc-v-ho-chunk-nation/"
     },
     {
      "ct": "ca7",
-     "no": "26-3339"
+     "no": "26-3339",
+     "url": "https://www.courtlistener.com/docket/75491550/ho-chunk-nation-v-kalshi-inc/"
     }
-   ]
+   ],
+   "da": "2026-12-15"
   },
   {
    "st": "FL",
@@ -624,9 +627,11 @@
    "dk": [
     {
      "ct": "flsd",
-     "no": "0:26-cv-63156"
+     "no": "0:26-cv-63156",
+     "url": "https://www.courtlistener.com/docket/75094358/the-seminole-tribe-of-florida-v-draftkings-inc-et-al/"
     }
-   ]
+   ],
+   "da": "2026-12-16"
   },
   {
    "st": "AZ",
@@ -654,17 +659,21 @@
    "dk": [
     {
      "ct": "ilnd",
-     "no": "1:26-cv-07363"
+     "no": "1:26-cv-07363",
+     "url": "https://www.courtlistener.com/docket/73522956/kalshiex-llc-v-raoul/"
     },
     {
      "ct": "ilnd",
-     "no": "1:25-cv-15406"
+     "no": "1:25-cv-15406",
+     "url": "https://www.courtlistener.com/docket/72057229/coinbase-financial-markets-inc-v-raoul/"
     },
     {
      "ct": "ilnd",
-     "no": "1:26-cv-03659"
+     "no": "1:26-cv-03659",
+     "url": "https://www.courtlistener.com/docket/73133459/united-states-of-america-v-state-of-illinois/"
     }
-   ]
+   ],
+   "da": "2026-11-17"
   },
   {
    "st": "MN",
@@ -680,9 +689,11 @@
    "dk": [
     {
      "ct": "mnd",
-     "no": "0:26-cv-02661"
+     "no": "0:26-cv-02661",
+     "url": "https://www.courtlistener.com/docket/73361329/united-states-of-america-the-v-state-of-minnesota/"
     }
-   ]
+   ],
+   "da": "2026-12-23"
   },
   {
    "st": "NJ",
@@ -710,13 +721,16 @@
    "dk": [
     {
      "ct": "ca9",
-     "no": "26-1304"
+     "no": "26-1304",
+     "url": "https://www.courtlistener.com/docket/72376508/state-of-nevada-v-kalshiex-llc/"
     },
     {
      "ct": "ca9",
-     "no": "26-1343"
+     "no": "26-1343",
+     "url": "https://www.courtlistener.com/docket/72376505/state-of-nevada-v-blockratize-inc-et-al/"
     }
-   ]
+   ],
+   "da": "2026-09-23"
   },
   {
    "st": "MA",
@@ -756,21 +770,26 @@
    "dk": [
     {
      "ct": "wawd",
-     "no": "2:26-cv-03200"
+     "no": "2:26-cv-03200",
+     "url": "https://www.courtlistener.com/docket/74758080/underdog-exchange-dcm-inc-v-brown/"
     },
     {
      "ct": "wawd",
-     "no": "3:26-cv-05311"
+     "no": "3:26-cv-05311",
+     "url": "https://www.courtlistener.com/docket/73116627/robinhood-derivatives-llc-v-griffin/"
     },
     {
      "ct": "wawd",
-     "no": "2:26-cv-02579"
+     "no": "2:26-cv-02579",
+     "url": "https://www.courtlistener.com/docket/73655227/north-american-derivatives-exchange-inc-v-brown/"
     },
     {
      "ct": "wawd",
-     "no": "3:26-cv-05888"
+     "no": "3:26-cv-05888",
+     "url": "https://www.courtlistener.com/docket/73732904/ludlow-exchange-llc-v-brown/"
     }
-   ]
+   ],
+   "da": "2026-12-23"
   },
   {
    "st": "MI",
@@ -810,9 +829,11 @@
    "dk": [
     {
      "ct": "nysd",
-     "no": "1:26-cv-03404"
+     "no": "1:26-cv-03404",
+     "url": "https://www.courtlistener.com/docket/73242633/united-states-v-state-of-new-york/"
     }
-   ]
+   ],
+   "da": "2026-12-04"
   },
   {
    "st": "NY",
@@ -828,13 +849,16 @@
    "dk": [
     {
      "ct": "nysd",
-     "no": "1:26-cv-06676"
+     "no": "1:26-cv-06676",
+     "url": "https://www.courtlistener.com/docket/73720612/ludlow-exchange-llc-v-james/"
     },
     {
      "ct": "nysd",
-     "no": "1:26-cv-08345"
+     "no": "1:26-cv-08345",
+     "url": "https://www.courtlistener.com/docket/74849372/qcx-llc-v-james/"
     }
-   ]
+   ],
+   "da": "2026-12-15"
   },
   {
    "st": "CT",
@@ -850,9 +874,11 @@
    "dk": [
     {
      "ct": "ctd",
-     "no": "3:26-cv-00498"
+     "no": "3:26-cv-00498",
+     "url": "https://www.courtlistener.com/docket/73133778/usa-v-state-of-connecticut/"
     }
-   ]
+   ],
+   "da": "2026-12-21"
   },
   {
    "st": "UT",
@@ -880,13 +906,16 @@
    "dk": [
     {
      "ct": "utd",
-     "no": "2:26-cv-01055"
+     "no": "2:26-cv-01055",
+     "url": "https://www.courtlistener.com/docket/75022786/united-states-of-america-v-state-of-utah/"
     },
     {
      "ct": "utd",
-     "no": "2:26-cv-01221"
+     "no": "2:26-cv-01221",
+     "url": "https://www.courtlistener.com/docket/75477085/qcx-llc-v-brown/"
     }
-   ]
+   ],
+   "da": "2026-12-14"
   },
   {
    "st": "UT",
@@ -914,9 +943,11 @@
    "dk": [
     {
      "ct": "iasd",
-     "no": "4:26-cv-00109"
+     "no": "4:26-cv-00109",
+     "url": "https://www.courtlistener.com/docket/72413689/kalshiex-llc-v-bird/"
     }
-   ]
+   ],
+   "da": "2026-11-04"
   },
   {
    "st": "MD",
@@ -932,13 +963,16 @@
    "dk": [
     {
      "ct": "mdd",
-     "no": "1:26-cv-03253"
+     "no": "1:26-cv-03253",
+     "url": "https://www.courtlistener.com/docket/74661421/city-of-baltimore-v-qcx-llc/"
     },
     {
      "ct": "mdd",
-     "no": "1:25-cv-01285"
+     "no": "1:25-cv-01285",
+     "url": "https://www.courtlistener.com/docket/69929723/north-american-derivatives-exchange-inc-v-martin/"
     }
-   ]
+   ],
+   "da": "2026-11-24"
   },
   {
    "st": "OH",
@@ -966,13 +1000,16 @@
    "dk": [
     {
      "ct": "ohsd",
-     "no": "2:26-cv-01502"
+     "no": "2:26-cv-01502",
+     "url": "https://www.courtlistener.com/docket/74979090/qcx-llc-v-wilson/"
     },
     {
      "ct": "ohnd",
-     "no": "1:26-cv-03009"
+     "no": "1:26-cv-03009",
+     "url": "https://www.courtlistener.com/docket/75122519/ludlow-exchange-llc-v-wilson/"
     }
-   ]
+   ],
+   "da": "2026-12-18"
   },
   {
    "st": "OH",
@@ -988,9 +1025,11 @@
    "dk": [
     {
      "ct": "ohsd",
-     "no": "2:26-cv-01847"
+     "no": "2:26-cv-01847",
+     "url": "https://www.courtlistener.com/docket/75508849/state-of-ohio-v-commodity-futures-trading-commission/"
     }
-   ]
+   ],
+   "da": "2026-12-23"
   },
   {
    "st": "KY",
@@ -1273,5 +1312,5 @@
   "https://predictionscout.com/research/prediction-market-lawsuit-tracker/",
   "https://www.covers.com/industry/kalshi-files-supreme-court-petitions-december-16-2026"
  ],
- "checked": "2026-12-25"
+ "checked": "2026-12-26"
 }
