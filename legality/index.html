@@ -175,7 +175,7 @@ function drawTable(){
 function open(j){
  S.j=j;drawMap();
  const pm=PMB[j]?`<p><a href="../legislation/${slug(j)}/">${PMB[j]} prediction market bill${PMB[j]>1?'s':''} tracked in ${esc(NAMES[j])} →</a></p>`:'';
- $('drawer').innerHTML=`<button class="x" id="dx" aria-label="Close">×</button><h2>${esc(NAMES[j])}</h2>`+ORDER.map(c=>{const x=D.states[j][c];return`<div class="cat"><h3>${esc(D.cats[c].name)}</h3>${pill(c,j)}${x.n?`<p>${esc(x.n)}</p>`:''}${c=='pm'?pm+'<p><a href="../litigation/">Lawsuits and court rulings in '+esc(NAMES[j])+' →</a></p>':''}${x.u?`<p class="src">Source: <a href="${esc(x.u)}">${esc(host(x.u))}</a></p>`:''}</div>`}).join('');
+ $('drawer').innerHTML=`<button class="x" id="dx" aria-label="Close">×</button><h2>${esc(NAMES[j])}</h2>`+ORDER.map(c=>{const x=D.states[j][c];return`<div class="cat"><h3>${esc(D.cats[c].name)}</h3>${pill(c,j)}${x.n?`<p>${esc(x.n)}</p>`:''}${c=='pm'?pm+'<p><a href="../litigation/">Lawsuits and court rulings in '+esc(NAMES[j])+' →</a></p>':''}${x.u?`<p class="src">Source: <a href="${esc(x.u)}">${esc(host(x.u))}</a></p>`:''}${(x.eh||[]).length?`<p class="src">Our coverage: ${x.eh.map(([d,u])=>`<a href="${esc(u)}">${fmt(d)}</a>`).join(', ')}</p>`:''}</div>`}).join('');
  $('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');$('scrim').classList.add('open');$('dx').focus();
 }
 function shut(){$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');$('scrim').classList.remove('open');S.j='';if(D)drawMap()}
@@ -194,7 +194,7 @@ addEventListener('hashchange',()=>D&&fromHash());
 
 fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
  D=d;$('upd').textContent='Updated '+fmt(d.updated)+'. Click a state for details and sources.';
- $('srcs').innerHTML='Main sources: '+ORDER.flatMap(c=>d.sources[c].map(u=>`<a href="${esc(u)}">${esc(host(u))}</a>`)).filter((v,i,a)=>a.indexOf(v)==i).join(', ')+', plus court filings, attorney general releases and news coverage linked on each state.';
+ $('srcs').innerHTML='Main sources: '+ORDER.flatMap(c=>d.sources[c].map(u=>`<a href="${esc(u)}">${esc(host(u))}</a>`)).filter((v,i,a)=>a.indexOf(v)==i).join(', ')+', plus attorney general releases, state laws and The Event Horizon’s own reporting, linked on each state.';
  fromHash();drawTable();
  fetch('../legislation/data.json').then(r=>r.ok?r.json():null).then(l=>{if(!l)return;for(const b of l.bills)if((b.tp||[]).includes('pm')&&NAMES[b.j])PMB[b.j]=(PMB[b.j]||0)+1}).catch(()=>{});
 }).catch(()=>{$('upd').textContent='The map could not load. Refresh to try again.'});

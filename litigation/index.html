@@ -224,6 +224,7 @@ function drawMap(){
  $('lede').textContent=LEDE[S.v];
 }
 const CTN={scotus:'Supreme Court docket'};
+const ehl=x=>(x.eh||[]).length?`<span class="eh">Our coverage: ${x.eh.map(([d,u])=>`<a href="${esc(u)}" onclick="event.stopPropagation()">${fmt(d)}</a>`).join(', ')}</span>`:'';
 const dkl=c=>(c.dk||[]).filter(k=>k.url).map(k=>`<a href="${esc(k.url)}" onclick="event.stopPropagation()">${esc(CTN[k.ct]||'Docket '+k.no)}</a>`).join(' \u00b7 ');
 function drawFigs(){
  const st=new Set(D.cases.map(c=>c.st));const cs=Object.values(D.circuits);
@@ -242,7 +243,7 @@ function rows(){
 }
 function drawTable(){
  const r=rows();const sh=S.all?r:r.slice(0,25);
- $('tbl').innerHTML=r.length?`<table class="stack"><thead><tr><th>Latest</th><th>Case</th><th>State</th><th>Rulings so far</th><th>Where it stands</th></tr></thead><tbody>${sh.map(c=>`<tr data-j="${c.st}" tabindex="0"><td class="dt" data-l="Latest">${fmt(c.d)||'—'}</td><td data-l="Case"><b>${esc(c.n)}</b><span class="ct">${esc(c.c)}${c.t?' · tribal':''}</span></td><td data-l="State">${esc(NAMES[c.st])}</td><td data-l="Rulings so far">${pill(FAV,c.f,1)}</td><td data-l="Where it stands">${esc(c.s)}${c.u?` <a href="${esc(c.u)}" onclick="event.stopPropagation()">Source</a>`:''}${dkl(c)?' \u00b7 '+dkl(c):''}${c.da&&c.da>(c.d||'')?`<span class="ct">Docket activity ${fmt(c.da)}</span>`:''}</td></tr>`).join('')}</tbody></table>${r.length>sh.length?`<div class="more"><button id="all">Show all ${r.length} cases</button></div>`:''}`:'<p>No case matches those filters.</p>';
+ $('tbl').innerHTML=r.length?`<table class="stack"><thead><tr><th>Latest</th><th>Case</th><th>State</th><th>Rulings so far</th><th>Where it stands</th></tr></thead><tbody>${sh.map(c=>`<tr data-j="${c.st}" tabindex="0"><td class="dt" data-l="Latest">${fmt(c.d)||'—'}</td><td data-l="Case"><b>${esc(c.n)}</b><span class="ct">${esc(c.c)}${c.t?' · tribal':''}</span></td><td data-l="State">${esc(NAMES[c.st])}</td><td data-l="Rulings so far">${pill(FAV,c.f,1)}</td><td data-l="Where it stands">${esc(c.s)}${c.u?` <a href="${esc(c.u)}" onclick="event.stopPropagation()">Source</a>`:''}${dkl(c)?' \u00b7 '+dkl(c):''}${c.da&&c.da>(c.d||'')?`<span class="ct">Docket activity ${fmt(c.da)}</span>`:''}${ehl(c)?`<span class="ct">${ehl(c)}</span>`:''}</td></tr>`).join('')}</tbody></table>${r.length>sh.length?`<div class="more"><button id="all">Show all ${r.length} cases</button></div>`:''}`:'<p>No case matches those filters.</p>';
 }
 function open(j){
  S.j=j;drawMap();const lg=legal(j);const ci=D.circuits[CI[j]];
@@ -251,7 +252,7 @@ function open(j){
  <div class="cat"><h3>Legal status</h3>${pill(LEG,lg.s)}${lg.n?`<p>${esc(lg.n)}</p>`:''}<p class="src"><a href="../legality/#prediction-markets">Legality map →</a></p></div>
  <div class="cat"><h3>Court rulings</h3>${pill(CRT,D.court[j]||'none')}</div>
  <div class="cat"><h3>${ord(CI[j])}</h3>${pill(CIRS,ci.s)}<p>${esc(ci.h)}</p></div>
- <div class="cat"><h3>Cases (${cs.length})</h3>${cs.length?cs.map(c=>`<div class="case"><h4>${esc(c.n)}${c.t?' (tribal)':''}</h4><span class="ct">${esc(c.c)}${c.d?' · '+fmt(c.d):''}</span><p>${pill(FAV,c.f,1)} ${esc(c.s)}</p>${c.u||dkl(c)?`<p class="src">${c.u?`Source: <a href="${esc(c.u)}">${esc(host(c.u))}</a>`:''}${c.u&&dkl(c)?' \u00b7 ':''}${dkl(c)}${c.da?` \u00b7 last docket activity ${fmt(c.da)}`:''}</p>`:''}</div>`).join(''):'<p>No prediction market lawsuits tracked here yet.</p>'}</div>`;
+ <div class="cat"><h3>Cases (${cs.length})</h3>${cs.length?cs.map(c=>`<div class="case"><h4>${esc(c.n)}${c.t?' (tribal)':''}</h4><span class="ct">${esc(c.c)}${c.d?' · '+fmt(c.d):''}</span><p>${pill(FAV,c.f,1)} ${esc(c.s)}</p>${c.u||dkl(c)?`<p class="src">${c.u?`Source: <a href="${esc(c.u)}">${esc(host(c.u))}</a>`:''}${c.u&&dkl(c)?' \u00b7 ':''}${dkl(c)}${c.da?` \u00b7 last docket activity ${fmt(c.da)}`:''}</p>`:''}${ehl(c)?`<p class="src">${ehl(c)}</p>`:''}</div>`).join(''):'<p>No prediction market lawsuits tracked here yet.</p>'}</div>`;
  $('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');$('scrim').classList.add('open');$('dx').focus();
 }
 function shut(){$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');$('scrim').classList.remove('open');S.j='';if(D)drawMap()}
@@ -273,7 +274,7 @@ addEventListener('hashchange',()=>D&&fromHash());
 Promise.all([fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('../legality/data.json').then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,l])=>{
  D=d;L=l;for(const[c,s]of Object.entries(d.circuitStates))for(const j of s.split(' '))CI[j]=c;
  $('upd').textContent='Updated '+fmt(d.updated)+'. Click a state for its cases, circuit and sources.';
- $('srcs').innerHTML='Main sources: '+d.sources.map(u=>`<a href="${esc(u)}">${esc(host(u))}</a>`).join(', ')+', plus court orders and news coverage linked on each case. Case tracking draws especially on <a href="https://ticker-tracker.com/legal/litigation-tracker">TickerTracker</a>.';
+ $('srcs').innerHTML='Main sources: '+d.sources.map(u=>`<a href="${esc(u)}">${esc(host(u))}</a>`).join(', ')+', plus attorney general releases and The Event Horizon’s own reporting, linked on each case. Each case cites its court docket wherever one is available.';
  fromHash();drawFigs();drawScotus();drawCir();drawTribal();drawTable();
 }).catch(()=>{$('upd').textContent='The tracker could not load. Refresh to try again.'});
 }
