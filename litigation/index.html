@@ -5,8 +5,8 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WF7BWG3P34',{content_group:'litigation-tracker'});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Prediction markets litigation tracker: Kalshi and Polymarket lawsuits by state, circuit and tribe | The Event Horizon</title>
-<meta name="description" content="Map of every major prediction market lawsuit: federal appeals court rulings, state court orders, tribal suits and Supreme Court petitions, with each state's legal status. From The Event Horizon.">
+<title>Prediction Markets Litigation Tracker | The Event Horizon</title>
+<meta name="description" content="Every major Kalshi and Polymarket lawsuit in one map: appeals court rulings, state court orders, tribal suits and Supreme Court petitions, checked daily.">
 <meta property="og:title" content="Prediction markets litigation tracker: rulings by state, circuit and tribe">
 <meta property="og:description" content="Where Kalshi, Polymarket and other platforms are winning and losing in court, from the Supreme Court to tribal suits.">
 <meta property="og:url" content="https://data.theeventhorizon.news/litigation/">
@@ -196,7 +196,7 @@ const VIEWS=['legal','court','circuit'];
 const HASH={legal:'legal-status',court:'court-rulings',circuit:'circuits'};
 const VN={legal:'Legal status',court:'Court rulings',circuit:'Federal circuits'};
 const LEDE={legal:'Can CFTC-regulated platforms offer sports contracts in each state? This view uses the same classifications as our legality map.',court:'Where the latest rulings in each state have gone for or against the platforms, counting federal, state and tribal cases.',circuit:'Each state colored by its federal appeals court. Three circuits have ruled against the platforms and one for them, so the Supreme Court is being asked to settle it.'};
-const LEG={blocked:['Sports contracts blocked by court','red'],fight:['State enforcement or lawsuit underway','yel'],shield:['Court has stopped state enforcement','blu'],none:['No state action','non']};
+const LEG={blocked:['Sports contracts blocked by court','red'],fight:['State enforcement or lawsuit underway','yel'],shield:['Legal: allowed by state law or court order','grn'],none:['No state action','non']};
 const CRT={against:['Rulings against platforms','red'],for:['Rulings for platforms','blu'],split:['Split rulings','yel'],pending:['Cases pending, no ruling yet','out'],none:['No cases','non']};
 const CIRS={against:['Circuit ruled against platforms','red'],for:['Circuit ruled for platforms','blu'],pending:['Appeal pending','out'],none:['No appeal yet','non']};
 const FAV={against:['Against platforms','red'],for:['For platforms','blu'],split:['Split','yel'],pending:['No ruling yet','out'],closed:['Closed','non']};

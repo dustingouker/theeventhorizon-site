@@ -5,8 +5,8 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WF7BWG3P34',{content_group:'legality-map'});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Is Kalshi legal in my state? Prediction markets legality map | The Event Horizon</title>
-<meta name="description" content="State-by-state map of where Kalshi, Polymarket and other prediction markets can offer sports contracts: blocked by courts, under legal fire or shielded from state enforcement. From The Event Horizon.">
+<title>Is Kalshi Legal in My State? 2027 Map | The Event Horizon</title>
+<meta name="description" content="See where Kalshi, Polymarket and other prediction markets can offer sports contracts in every state: legal, blocked by courts or under legal fire.">
 <meta property="og:title" content="Prediction markets legality map: where Kalshi and Polymarket stand in every state">
 <meta property="og:description" content="Where prediction market sports contracts stand in every state, from The Event Horizon.">
 <meta property="og:url" content="https://data.theeventhorizon.news/legality/">
@@ -145,7 +145,7 @@ const T='AK00 ME100 VT91 NH101 WA02 ID12 MT22 ND32 MN42 IL52 WI62 MI72 NY82 RI92
 // Sports betting (sb), online casinos (ig) and sweepstakes (sw) stay in data.json for The Closing Line; this site shows prediction markets only.
 const ORDER=['pm'];
 const HASH={pm:'prediction-markets',sb:'sports-betting',ig:'online-casinos',sw:'sweepstakes-casinos'};
-const COL={pm:{blocked:'red',fight:'yel',shield:'blu',none:'non'},sb:{online:'grn',retail:'blu',pending:'yel',no:'non'},ig:{live:'grn',poker:'blu',pending:'yel',no:'non'},sw:{banned:'red',enforce:'yel',none:'non'}};
+const COL={pm:{blocked:'red',fight:'yel',shield:'grn',none:'non'},sb:{online:'grn',retail:'blu',pending:'yel',no:'non'},ig:{live:'grn',poker:'blu',pending:'yel',no:'non'},sw:{banned:'red',enforce:'yel',none:'non'}};
 const NOTE={pm:'Massachusetts became the fourth state where courts have blocked sports contracts on Dec. 14. The Third Circuit sided with Kalshi; the Fourth, Sixth and Ninth sided with states.',sb:'No state legalized sports betting in 2026. Wisconsin signed a mobile law, but a lawsuit has frozen the launch.',ig:'No new state legalized online casinos in 2026 beyond Maine, whose tribal-run market is targeted for early 2027.',sw:'Twelve states have a ban in place, 10 of them passed since 2025. Statuses follow Sweepsy’s tracker.'};
 const MO=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
 const fmt=d=>{const[y,m,dd]=d.split('-');return `${MO[m-1]} ${+dd}, ${y}`};
@@ -154,7 +154,7 @@ const slug=j=>NAMES[j].toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,''
 const host=u=>new URL(u).hostname.replace('www.','');
 const $=id=>document.getElementById(id);
 let D=null,PMB={},S={c:'pm',j:'',q:''};
-const SHORT={pm:{blocked:'Blocked by court',fight:'Lawsuit underway',shield:'State enforcement stopped',none:'No state action'},sb:{online:'Online and retail',retail:'Retail only',pending:'Not yet launched',no:'Not legal'},ig:{live:'Live',pending:'Launch pending',poker:'Poker only',no:'Not legal'},sw:{banned:'Banned',enforce:'Bill or enforcement',none:'No ban'}};
+const SHORT={pm:{blocked:'Blocked by court',fight:'Lawsuit underway',shield:'Legal',none:'No state action'},sb:{online:'Online and retail',retail:'Retail only',pending:'Not yet launched',no:'Not legal'},ig:{live:'Live',pending:'Launch pending',poker:'Poker only',no:'Not legal'},sw:{banned:'Banned',enforce:'Bill or enforcement',none:'No ban'}};
 const pill=(c,j,sh)=>{const x=D.states[j][c],l=D.cats[c].st[x.s];return sh?`<span class="pill sh c-${COL[c][x.s]}" title="${esc(l)}">${esc(SHORT[c][x.s]||l)}</span>`:`<span class="pill c-${COL[c][x.s]}">${esc(l)}</span>`};
 
 function drawTabs(){$('tabs').style.display=ORDER.length<2?'none':'';$('tabs').innerHTML=ORDER.map(c=>`<button data-c="${c}" aria-pressed="${S.c==c}">${esc(D.cats[c].name)}</button>`).join('')}

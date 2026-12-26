@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "cats": {
   "pm": {
    "name": "Prediction markets",
    "h": "Prediction markets",
-   "lede": "Kalshi, Polymarket and other CFTC-regulated platforms say federal law lets them offer sports contracts everywhere. This map shows where states are fighting back, where courts have shut sports contracts off, and where courts have stopped the state.",
+   "lede": "Kalshi, Polymarket and other CFTC-regulated platforms say federal law lets them offer sports contracts everywhere. This map shows where states are fighting back, where courts have shut sports contracts off, and where they are legal, either by state law or because a court has stopped the state.",
    "st": {
     "blocked": "Sports contracts blocked by court",
     "fight": "State enforcement or lawsuit underway",
-    "shield": "Court has stopped state enforcement",
+    "shield": "Legal: allowed by state law or court order",
     "none": "No state action"
    }
   },
@@ -596,8 +596,9 @@
     "u": "https://www.legalsportsreport.com/online-casinos/states/"
    },
    "pm": {
-    "s": "none",
-    "n": "No enforcement action. A 2026 law (SB 257) taxes prediction market sports revenue starting in 2027."
+    "s": "shield",
+    "n": "Legal by state law. The 2026 budget (SB 257, signed July 7) recognizes the CFTC’s exclusive federal authority over prediction markets, so CFTC-registered platforms can operate in North Carolina without a state gaming license. A 6% tax on their North Carolina trading-fee revenue starts Jan. 1, 2027.",
+    "u": "https://www.ncleg.gov/BillLookUp/2025/S257"
    },
    "sw": {
     "s": "none",
