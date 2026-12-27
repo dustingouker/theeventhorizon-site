@@ -436,7 +436,8 @@
    },
    "pm": {
     "s": "fight",
-    "n": "The state sued Kalshi and Polymarket in June 2026. The U.S. suit over Kentucky’s laws and its HB 757 tax was argued Dec. 18 and is under advisement; the tax is due to start Jan. 1, 2027."
+    "n": "The state sued Kalshi and Polymarket in June 2026. The U.S. suit over Kentucky’s laws and its HB 757 tax was argued Dec. 18 and is under advisement; the tax is due to start Jan. 1, 2027.",
+    "u": "https://www.cftc.gov/media/14271/OGC_KentuckyComplaint062326/download"
    },
    "sw": {
     "s": "enforce",
@@ -455,7 +456,8 @@
    },
    "pm": {
     "s": "fight",
-    "n": "A state judge restrained Kalshi, Polymarket and eight other platforms on Nov. 12, 2026. After the cases moved to federal court, Judge Africk denied all pending restraining orders on Nov. 21 and ordered new briefing; a hearing is expected in January or February 2027."
+    "n": "A state judge restrained Kalshi, Polymarket and eight other platforms on Nov. 12, 2026. After the cases moved to federal court, Judge Africk denied all pending restraining orders on Nov. 21 and ordered new briefing; a hearing is expected in January or February 2027.",
+    "u": "https://www.courtlistener.com/docket/75029907/qcx-llc-v-murrill/"
    },
    "sw": {
     "s": "banned",
@@ -604,7 +606,8 @@
    },
    "pm": {
     "s": "fight",
-    "n": "The attorney general sent a cease-and-desist on Sept. 16, 2026. Officials agreed not to enforce while Kalshi’s federal suit is pending."
+    "n": "The attorney general sent a cease-and-desist on Sept. 16, 2026. Officials agreed not to enforce while Kalshi’s federal suit is pending.",
+    "u": "https://www.courtlistener.com/docket/75029832/kalshiex-llc-v-hanaway/"
    },
    "sw": {
     "s": "none",
@@ -643,7 +646,8 @@
    },
    "pm": {
     "s": "fight",
-    "n": "Kalshi sued the attorney general; enforcement is paused by agreement."
+    "n": "Kalshi sued the attorney general; enforcement is paused by agreement.",
+    "u": "https://www.courtlistener.com/docket/73181283/kalshiex-llc-v-knudsen/"
    },
    "sw": {
     "s": "banned",
