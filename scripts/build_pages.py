@@ -99,6 +99,7 @@ header{border-bottom:1px solid var(--line)}header .in{display:flex;justify-conte
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:700 18px Montserrat,sans-serif}.brand span{color:#808080}
 h1,h2{text-wrap:balance}
 .brand,header .sub{white-space:nowrap}
+header{position:sticky;top:0;z-index:5;background:var(--bg)}header .in{flex-wrap:wrap}header .tn{display:flex;gap:20px;margin:0 auto 0 24px}header .tn a{font-size:15px;font-weight:600;color:var(--mut);padding:6px 0;border-bottom:2px solid transparent;text-decoration:none}header .tn a[aria-current]{color:var(--ink);border-bottom-color:#2f5bff}@media(max-width:820px){header .tn{order:3;width:100%;margin:0;gap:14px;overflow-x:auto}header .tn a{font-size:13.5px;white-space:nowrap}}
 @media(max-width:480px){.brand{font-size:16px}.fr{display:none}}
 .sub{background:#2f5bff;color:#fff;border-radius:999px;padding:8px 16px;font-weight:600;text-decoration:none}
 nav.crumbs{font-size:14px;color:var(--mut);margin:24px 0 8px}nav.crumbs a{color:var(--mut)}
@@ -177,7 +178,7 @@ def page(j, bills, watch, all_js, updated):
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
-<header><div class="in"><a class="brand" href="../../"><img src="../../mark.png" alt="" width="32" height="32" style="background:#000;border-radius:6px;padding:3px"><b style="font:inherit"><span>The</span> Event Horizon</b></a><a class="sub" href="{NEWS}/subscribe">Subscribe<span class="fr"> free</span></a></div></header>
+<header><div class="in"><a class="brand" href="../../"><img src="../../mark.png" alt="" width="32" height="32" style="background:#000;border-radius:6px;padding:3px"><b style="font:inherit"><span>The</span> Event Horizon</b></a><nav class="tn" aria-label="Site"><a href="../" aria-current="page">Legislation</a><a href="../../legality/">Legality map</a><a href="../../litigation/">Litigation</a><a href="{NEWS}/">Newsletter</a></nav><a class="sub" href="{NEWS}/subscribe">Subscribe<span class="fr"> free</span></a></div></header>
 <main class="in">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Data</a> › <a href="../">Legislation tracker</a> › {e(name)}</nav>
 <h1>{e(title)}</h1>
