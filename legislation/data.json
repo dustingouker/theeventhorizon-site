@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-30",
  "bills": [
   {
    "j": "US",
@@ -2997,6 +2997,30 @@
    "sp": "Rep. Phillip Steck (D) and 4 cosponsors",
    "ls": "https://legiscan.com/NY/bill/A00150/2027",
    "sl": "https://www.nysenate.gov/legislation/bills/2027/A150"
+  },
+  {
+   "j": "NY",
+   "n": "A 258",
+   "t": "Provides for requirements and restrictions on prediction markets.",
+   "s": "Provides for requirements and restrictions on prediction markets.",
+   "ty": [],
+   "st": 1,
+   "o": "pre",
+   "y": "2027-2028 General Assembly",
+   "tp": [
+    "pm"
+   ],
+   "lid": 2172359,
+   "u": "https://legiscan.com/NY/bill/A00258/2027",
+   "im": "unrated",
+   "nt": "Added automatically by the daily LegiScan search. Summary is the official description until we write our own.",
+   "la": "referred to consumer affairs and protection",
+   "ld": "2027-01-06",
+   "i": "2027-01-06",
+   "c": "Consumer Affairs and Protection",
+   "sp": "Rep. Clyde Vanel (D) and 2 cosponsors",
+   "ls": "https://legiscan.com/NY/bill/A00258/2027",
+   "sl": "https://www.nysenate.gov/legislation/bills/2027/A258"
   }
  ],
  "watch": [
