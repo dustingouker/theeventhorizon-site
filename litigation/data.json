@@ -240,7 +240,7 @@
      "https://www.theeventhorizon.news/p/kalshi-needs-scotus-to-take-its-case"
     ]
    ],
-   "da": "2026-12-30"
+   "da": "2026-12-31"
   },
   {
    "st": "NJ",
@@ -942,7 +942,7 @@
      "url": "https://www.courtlistener.com/docket/73732904/ludlow-exchange-llc-v-brown/"
     }
    ],
-   "da": "2026-12-23"
+   "da": "2026-12-30"
   },
   {
    "st": "MI",
@@ -1216,7 +1216,7 @@
      "url": "https://www.courtlistener.com/docket/75508849/state-of-ohio-v-commodity-futures-trading-commission/"
     }
    ],
-   "da": "2026-12-29",
+   "da": "2026-12-31",
    "eh": [
     [
      "2026-12-15",
@@ -1538,5 +1538,5 @@
   "https://www.courtlistener.com/",
   "https://www.supremecourt.gov/docket/docket.aspx"
  ],
- "checked": "2026-12-31"
+ "checked": "2027-01-01"
 }
